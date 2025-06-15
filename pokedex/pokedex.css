@@ -53,6 +53,15 @@
     transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
 
+.camera:hover {
+    /* On hover, make it look like it's being pressed or raised further */
+    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.3), /* Stronger shadow on hover */
+                -6px -6px 12px rgba(255, 255, 255, 0.5); /* Stronger highlight on hover */
+    transform: scale(1.05); /* Slightly scale up to enhance 3D effect */
+}
+
+
+
 .light-container{
     display: flex;
     margin: 8px;
@@ -218,10 +227,6 @@
     padding: 10px;
     font-family: Arial, sans-serif;
     font-size: 16px; 
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
 }
 
 #screen::-webkit-scrollbar {
@@ -427,7 +432,6 @@
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.15); 
     transform: translateY(2px); 
 }
-
 
 .misc-container{
     height: 120px;
