@@ -1,6 +1,12 @@
 import React from "react";
+import { useState } from "react";
 
 export default function RightPanel() {
+  // State to toggle between classic and ai mode when mode is changed
+  const [isClassicMode, setIsClassicMode] = useState(true);
+  const apiColor = isClassicMode ? "green" : "black";
+  const llmColor = isClassicMode ? "black" : "green";
+  
   return (
     <div className="red-right-cover">
       <div className="red-right-cover-spacing"></div>
@@ -26,20 +32,21 @@ export default function RightPanel() {
 
           <div className="misc-container">
             <div className="gray-button-container">
-              <div className="gray-button" id="api-toggle-button"></div>
-              <div className="gray-button" id="llm-toggle-button"></div>
+              {/* allow the user to toggle the mode the pokedex is in */}
+              <div className="gray-button" id="api-toggle-button" onClick={()=> setIsClassicMode(true)}></div>
+              <div className="gray-button" id="llm-toggle-button" onClick={()=> setIsClassicMode(false)}></div>
             </div>
             <div className="black-buttons-yellow-button">
               <div style={{ display: "flex" }}>
                 <div
                   className="oval-button"
                   id="api-toggle-button-indicator"
-                  style={{ backgroundColor: "black", marginRight: "1px" }}
+                  style={{ backgroundColor: apiColor, marginRight: "1px" }}
                 ></div>
                 <div
                   className="oval-button"
                   id="llm-toggle-button-indicator"
-                  style={{ backgroundColor: "black", marginLeft: "1px" }}
+                  style={{ backgroundColor: llmColor, marginLeft: "1px" }}
                 ></div>
               </div>
               <div className="yellow-button" id="yellow-enter-button"></div>

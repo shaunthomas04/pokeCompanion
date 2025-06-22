@@ -170,15 +170,16 @@
     height: 2rem;
 }
 .middle-dpad {
-    width: 100%; /* Stretch across the full width */
+    width: 6rem; /* Stretch across the full width */
     height: 2rem; /* Middle section height */
-    background-color: #777; /* Middle section color */
+    background-color: #1f1e1e; /* Middle section color */
+    display: flex;
 }
 
 .dpad-arrow{
     width: 2rem;
     height: 2rem;
-    background-color: #777;
+    background-color: #1f1e1e;
 }
 
 .middle-section {
