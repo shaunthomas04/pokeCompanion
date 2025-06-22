@@ -40,37 +40,29 @@ export default function LeftPanel() {
         <div className="bottom-section-right">
           <div className="dpad">
             <div className="top-dpad">
-              <div className="dpad-arrow"></div>
+              <div className="dpad-arrow" style={{ borderTopRightRadius: '5px', borderTopLeftRadius: '5px'}}>
+                <div className="triangle-up"></div>
+              </div>
             </div>
             <div className="middle-dpad">
 
-              <div style={{backgroundColor:"#1f1e1e", height:"2rem", width:"2rem"}}></div>
-              <div
-                style={{
-                  backgroundColor: "#1f1e1e", // dark gunmetal black
-                  height: "2rem",
-                  width: "2rem",
-                  display: "flex",
-                  justifyContent: "center",
-                  alignItems: "center",
-                  borderRadius: "4px",           // subtle rounding on the square container
-                  boxShadow: "0 0 5px rgba(0,0,0,0.5)",  // slight shadow for depth
-                }}
-              >
-                <div
-                  style={{
-                    backgroundColor: "rgba(0,0,0,0.5)",
-                    width: "1.3rem",
-                    height: "1.3rem",
-                    borderRadius: "50%",        // perfect circle
-                    boxShadow: "0 0 4px rgba(255, 255, 255, 0.39)",  // soft glow for the circle
-                  }}
-                />
+              {/* left arrow */}
+              <div className="nested-dpad-button" style={{ borderTopLeftRadius: '5px', borderBottomLeftRadius: '5px'}}>
+                <div className="triangle-left "></div>
               </div>
-              <div style={{backgroundColor:"#1f1e1e", height:"2rem", width:"2rem"}}></div>
+              <div className="dpad-center-div">
+                <div className="dpad-enter-button" />
+
+              </div>
+              {/* right arrow */}
+              <div className="nested-dpad-button" style={{ borderTopRightRadius: '5px', borderBottomRightRadius: '5px'}}>
+                <div className="triangle-right"></div>
+              </div>
             </div>
             <div className="bottom-dpad">
-              <div className="dpad-arrow"></div>
+              <div className="dpad-arrow" style={{ borderBottomRightRadius: '5px', borderBottomLeftRadius: '5px'}}>
+                <div className="triangle-down"></div>
+              </div>
             </div>
           </div>
         </div>

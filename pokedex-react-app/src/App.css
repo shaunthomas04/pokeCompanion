@@ -168,6 +168,10 @@
     justify-content: center;
     align-items: center;
     height: 2rem;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
 }
 .middle-dpad {
     width: 6rem; /* Stretch across the full width */
@@ -180,6 +184,74 @@
     width: 2rem;
     height: 2rem;
     background-color: #1f1e1e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dpad-center-div {
+  background-color: #1f1e1e; /* dark gunmetal black */
+  height: 2rem;
+  width: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px; /* subtle rounding */
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); /* slight shadow for depth */
+}
+
+
+.nested-dpad-button {
+  background-color: #1f1e1e;
+  height: 2rem;
+  width: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.triangle-up {
+  width: 0;
+  height: 0;
+  border-left: 11px solid transparent;
+  border-right: 11px solid transparent;
+  border-bottom: 13px solid rgba(0, 0, 0, 0.381);
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.274));
+}
+
+.triangle-down {
+  width: 0;
+  height: 0;
+  border-left: 11px solid transparent;
+  border-right: 11px solid transparent;
+  border-top: 13px solid rgba(0, 0, 0, 0.381);
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.274));
+}
+
+.triangle-right {
+  width: 0;
+  height: 0;
+  border-top: 11px solid transparent;
+  border-bottom: 11px solid transparent;
+  border-left: 13px solid rgba(0, 0, 0, 0.381);
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.274));
+}
+
+.triangle-left {
+  width: 0;
+  height: 0;
+  border-top: 11px solid transparent;
+  border-bottom: 11px solid transparent;
+  border-right: 13px solid rgba(0, 0, 0, 0.381);
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.274));
+}
+
+.dpad-enter-button {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.39);
 }
 
 .middle-section {
