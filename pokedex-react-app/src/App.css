@@ -172,6 +172,7 @@
     border-top-left-radius: 5px;
     border-bottom-right-radius: 5px;
     border-top-right-radius: 5px;
+    cursor: pointer;
 }
 .middle-dpad {
     width: 6rem; /* Stretch across the full width */
@@ -300,6 +301,10 @@
     padding: 10px;
     font-family: Arial, sans-serif;
     font-size: 16px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 #screen::-webkit-scrollbar {

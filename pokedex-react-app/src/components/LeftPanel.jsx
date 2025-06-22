@@ -1,6 +1,14 @@
 import React from "react";
+import SpritesDisplay from "../screens/SpritesDisplay"
+import{ pikachuJson }  from "../functions/classic_mode"
+import { useState } from "react";
 
-export default function LeftPanel() {
+
+export default function LeftPanel( {pokemonJson} ) {
+  // get the sprite image data from the pokemonJson
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const totalSprites = Object.keys(pokemonJson.sprites.normal).length + Object.keys(pokemonJson.sprites.shiny).length;
+
   return (
     <div className="outer-left-red-shell">
       <div className="top-section">
@@ -19,7 +27,9 @@ export default function LeftPanel() {
             <div className="red-light"></div>
             <div className="red-light"></div>
           </div>
-          <div className="screen" id="screen"></div>
+          <div className="screen" id="screen">
+            <SpritesDisplay sprites={pokemonJson.sprites} currentSpriteIndex={currentIndex}/>
+          </div>
           <div className="bottom-screen-container">
             <div className="bottom-screen-button" id="bottom-screen-button"></div>
             <div className="pattern-lines"></div>
@@ -47,7 +57,7 @@ export default function LeftPanel() {
             <div className="middle-dpad">
 
               {/* left arrow */}
-              <div className="nested-dpad-button" style={{ borderTopLeftRadius: '5px', borderBottomLeftRadius: '5px'}}>
+              <div className="nested-dpad-button" style={{ borderTopLeftRadius: '5px', borderBottomLeftRadius: '5px'}} onClick={() => setCurrentIndex(prev => (prev - 1 + totalSprites) % totalSprites)}>
                 <div className="triangle-left "></div>
               </div>
               <div className="dpad-center-div">
@@ -55,7 +65,7 @@ export default function LeftPanel() {
 
               </div>
               {/* right arrow */}
-              <div className="nested-dpad-button" style={{ borderTopRightRadius: '5px', borderBottomRightRadius: '5px'}}>
+              <div className="nested-dpad-button" style={{ borderTopRightRadius: '5px', borderBottomRightRadius: '5px'}} onClick={() => setCurrentIndex(prev => (prev + 1) % totalSprites)}>
                 <div className="triangle-right"></div>
               </div>
             </div>

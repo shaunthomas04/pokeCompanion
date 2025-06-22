@@ -1,4 +1,4 @@
-const pikachu = {
+const pikachuJson = {
   description: `Pikachu (Japanese: ピカチュウ Pikachu) is an Electric-type Pokémon introduced in Generation I.
 
 It evolves from Pichu when leveled up with high friendship and evolves into Raichu when exposed to a Thunder Stone.
@@ -153,11 +153,32 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
 
   sprites: {
     normal: {
-      gen1: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
-      gen2: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-ii/crystal/25.png",
+      gen1: "https://img.pokemondb.net/sprites/red-blue/normal/pikachu.png",
+      gen2: "https://img.pokemondb.net/sprites/silver/normal/pikachu.png",
+      gen6: "https://img.pokemondb.net/sprites/x-y/normal/pikachu-f.png"
     },
     shiny: {
       gen2: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/25.png",
+      gen6: "https://img.pokemondb.net/sprites/x-y/shiny/pikachu-f.png"
     },
   },
 };
+
+// Function to convert sprite data into a list format
+function convertSpritesToList(sprites) {
+    const spriteList = [];
+    Object.entries(sprites).forEach(([category, gens]) => {
+        const isShiny = category === "shiny";
+
+        Object.entries(gens).forEach(([generation, url]) => {
+            spriteList.push({
+                generation,
+                isShiny,
+                url,
+            });
+        });
+    });
+    return spriteList;
+}
+
+export { pikachuJson, convertSpritesToList };
