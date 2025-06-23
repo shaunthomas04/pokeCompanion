@@ -1,13 +1,35 @@
 import React from "react";
 import SpritesDisplay from "../screens/SpritesDisplay"
+import CardsDisplay from "../screens/CardsDisplay";
 import{ pikachuJson }  from "../functions/classic_mode"
-import { useState } from "react";
+import { useState, useRef } from "react";
+
+// map for screen components
+const screenComponents = {
+  sprites: SpritesDisplay,
+  cards: CardsDisplay,
+
+}
 
 
 export default function LeftPanel( {pokemonJson} ) {
+  //Set state to get the current screen component needed to be displayed
+  const [currentScreen, setCurrentScreen] = useState("sprites");
+  const ScreenComponent = screenComponents[currentScreen] || SpritesDisplay;
+
+
+
   // get the sprite image data from the pokemonJson
-  const [currentIndex, setCurrentIndex] = useState(0);
   const totalSprites = Object.keys(pokemonJson.sprites.normal).length + Object.keys(pokemonJson.sprites.shiny).length;
+  const [currentIndexSprites, setCurrentIndexSprites] = useState(0);
+
+  // get the card data from the pokemonJson
+  const totalCards = pokemonJson.cards.length;
+  const [currentIndexCards, setCurrentIndexCards] = useState(0);
+
+
+
+
 
   return (
     <div className="outer-left-red-shell">
@@ -28,7 +50,7 @@ export default function LeftPanel( {pokemonJson} ) {
             <div className="red-light"></div>
           </div>
           <div className="screen" id="screen">
-            <SpritesDisplay sprites={pokemonJson.sprites} currentSpriteIndex={currentIndex}/>
+            <CardsDisplay cards={pokemonJson.cards} currentCardIndex={currentIndexCards}/>
           </div>
           <div className="bottom-screen-container">
             <div className="bottom-screen-button" id="bottom-screen-button"></div>
@@ -57,7 +79,7 @@ export default function LeftPanel( {pokemonJson} ) {
             <div className="middle-dpad">
 
               {/* left arrow */}
-              <div className="nested-dpad-button" style={{ borderTopLeftRadius: '5px', borderBottomLeftRadius: '5px'}} onClick={() => setCurrentIndex(prev => (prev - 1 + totalSprites) % totalSprites)}>
+              <div className="nested-dpad-button" style={{ borderTopLeftRadius: '5px', borderBottomLeftRadius: '5px'}} onClick={() => {setCurrentIndexSprites(prev => (prev - 1 + totalSprites) % totalSprites); setCurrentIndexCards(prev => (prev - 1 + totalCards) % totalCards)}}>
                 <div className="triangle-left "></div>
               </div>
               <div className="dpad-center-div">
@@ -65,7 +87,7 @@ export default function LeftPanel( {pokemonJson} ) {
 
               </div>
               {/* right arrow */}
-              <div className="nested-dpad-button" style={{ borderTopRightRadius: '5px', borderBottomRightRadius: '5px'}} onClick={() => setCurrentIndex(prev => (prev + 1) % totalSprites)}>
+              <div className="nested-dpad-button" style={{ borderTopRightRadius: '5px', borderBottomRightRadius: '5px'}} onClick={() => {setCurrentIndexSprites(prev => (prev + 1) % totalSprites); setCurrentIndexCards(prev => (prev + 1) % totalCards)}}>
                 <div className="triangle-right"></div>
               </div>
             </div>

@@ -146,10 +146,124 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
     { game: "Gold/Silver", locations: ["Route 2"] },
   ],
 
-  cards: [
-    { set: " Scarlet & Violet Promos", imageUrl: "https://pkmncards.com/wp-content/uploads/svbsp_en_214_std.jpg" },
-    { set: "Surging Sparks", rarity: "Rare", imageUrl: "https://pkmncards.com/wp-content/uploads/sv8_en_219_std.jpg" },
-  ],
+cards: [
+  {
+    id: "basep-1",
+    name: "Pikachu",
+    hp: "60",
+    types: ["Lightning"],
+    subtypes: ["Basic"],
+    evolvesTo: ["Raichu"],
+    attacks: [
+      {
+        name: "Growl",
+        cost: ["Colorless"],
+        damage: "",
+        text: "If the Defending Pokémon attacks Pikachu during your opponent's next turn, any damage done by the attack is reduced by 10 (after applying Weakness and Resistance). (Benching either Pokémon ends this effect.)"
+      },
+      {
+        name: "Thundershock",
+        cost: ["Lightning", "Lightning"],
+        damage: "20",
+        text: "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    weaknesses: [{ type: "Fighting", value: "×2" }],
+    retreatCost: ["Colorless"],
+    set: {
+      name: "Wizards Black Star Promos",
+      id: "basep",
+      series: "Base",
+      printedTotal: 53,
+      releaseDate: "1999/07/01"
+    },
+    number: "1",
+    rarity: "Promo",
+    artist: "Keiji Kinebuchi",
+    flavorText: "When several of these Pokémon gather, their electricity could build and cause lightning storms.",
+    imageUrl: "https://images.pokemontcg.io/basep/1_hires.png",
+    market: {
+      trendPrice: 9.34,
+      url: "https://prices.pokemontcg.io/cardmarket/basep-1"
+    }
+  },
+  {
+    id: "mcd19-6",
+    name: "Pikachu",
+    hp: "60",
+    types: ["Lightning"],
+    subtypes: ["Basic"],
+    evolvesTo: ["Raichu"],
+    attacks: [
+      {
+        name: "Iron Tail",
+        cost: ["Lightning"],
+        damage: "20",
+        text: "Flip a coin until you get tails. This attack does 20 damage for each heads."
+      }
+    ],
+    weaknesses: [{ type: "Fighting", value: "×2" }],
+    resistances: [{ type: "Metal", value: "-20" }],
+    retreatCost: ["Colorless"],
+    set: {
+      name: "McDonald's Collection 2019",
+      id: "mcd19",
+      series: "Other",
+      printedTotal: 12,
+      releaseDate: "2019/10/15"
+    },
+    number: "6",
+    artist: "Kagemaru Himeno",
+    flavorText: "A plan was recently announced to gather many Pikachu and make an electric power plant.",
+    rarity: "Promo",
+    imageUrl: "https://images.pokemontcg.io/mcd19/6_hires.png",
+    market: {
+      trendPrice: 8.48,
+      url: "https://prices.pokemontcg.io/cardmarket/mcd19-6"
+    }
+  },
+  {
+    id: "basep-4",
+    name: "Pikachu",
+    hp: "50",
+    types: ["Lightning"],
+    subtypes: ["Basic"],
+    evolvesTo: ["Raichu"],
+    attacks: [
+      {
+        name: "Recharge",
+        cost: ["Lightning"],
+        damage: "",
+        text: "Search your deck for a Lightning Energy card and attach it to Pikachu. Shuffle your deck afterward."
+      },
+      {
+        name: "Thunderbolt",
+        cost: ["Lightning", "Lightning", "Lightning"],
+        damage: "50",
+        text: "Discard all Energy cards attached to Pikachu in order to use this attack."
+      }
+    ],
+    weaknesses: [{ type: "Fighting", value: "×2" }],
+    retreatCost: ["Colorless"],
+    set: {
+      name: "Wizards Black Star Promos",
+      id: "basep",
+      series: "Base",
+      printedTotal: 53,
+      releaseDate: "1999/07/01"
+    },
+    number: "4",
+    rarity: "Promo",
+    artist: "Ken Sugimori",
+    flavorText: "When several of these Pokémon gather, they attract so much electricity that they can cause lightning to strike.",
+    imageUrl: "https://images.pokemontcg.io/basep/4_hires.png",
+    market: {
+      trendPrice: 11.94,
+      url: "https://prices.pokemontcg.io/cardmarket/basep-4"
+    }
+  }
+]
+,
 
   sprites: {
     normal: {
