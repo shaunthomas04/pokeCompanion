@@ -1,14 +1,15 @@
 import React from "react";
 import SpritesDisplay from "../screens/SpritesDisplay"
 import CardsDisplay from "../screens/CardsDisplay";
+import EntriesDisplay from "../screens/EntriesDisplay";
 import{ pikachuJson }  from "../functions/classic_mode"
 import { useState, useRef } from "react";
 
 // map for screen components
 const screenComponents = {
   sprites: SpritesDisplay,
-  cards: CardsDisplay,
-
+  cards: CardsDisplay, //Not finished yet
+  entries: EntriesDisplay
 }
 
 
@@ -50,7 +51,8 @@ export default function LeftPanel( {pokemonJson} ) {
             <div className="red-light"></div>
           </div>
           <div className="screen" id="screen">
-            <CardsDisplay cards={pokemonJson.cards} currentCardIndex={currentIndexCards}/>
+            {/* <CardsDisplay cards={pokemonJson.cards} currentCardIndex={currentIndexCards}/> */}
+            <EntriesDisplay pokemonJson={pokemonJson}/>
           </div>
           <div className="bottom-screen-container">
             <div className="bottom-screen-button" id="bottom-screen-button"></div>
