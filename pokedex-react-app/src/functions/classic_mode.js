@@ -141,9 +141,11 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
   },
 
   locations: [
-    { game: "Red/Blue", locations: ["Power Plant", "Viridian Forest"] },
+    { game: "Red", locations: ["Power Plant", "Viridian Forest"] },
+    { game: "Blue", locations: ["Power Plant", "Viridian Forest"] },
     { game: "Yellow", locations: ["Pallet Town"] },
-    { game: "Gold/Silver", locations: ["Route 2"] },
+    { game: "Gold", locations: ["Route 2"] },
+    { game: "Silver", locations: ["Route 2"] }
   ],
 
 cards: [
