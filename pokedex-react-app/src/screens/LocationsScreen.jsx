@@ -169,7 +169,7 @@ export default function LocationsScreen({ pokemonJson }) {
         {/* Location list */}
         <div
         style={{
-            maxWidth: "600px",
+            width: "200px",
             margin: "0 auto",
             padding: "0 10px",
             fontSize: "1.1rem",
@@ -181,7 +181,7 @@ export default function LocationsScreen({ pokemonJson }) {
             color: "#212121",
         }}
         >
-        <ul style={{ paddingLeft: "20px", }}>
+        <ul style={{ paddingLeft: "20px"}}>
             {locations
             .find((entry) => entry.game === selectedGame)
             ?.locations.map((loc, idx) => (

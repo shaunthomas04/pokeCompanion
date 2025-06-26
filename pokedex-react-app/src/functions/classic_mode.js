@@ -124,21 +124,41 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
   },
 
   movesLearnt: {
-    levelUp: [
-      { level: 1, move: "Thunder Shock", type: "Electric", category: "Special", power: 40, accuracy: 100 },
-      { level: 4, move: "Thunder Wave", type: "Electric", category: "Status", power: null, accuracy: 90 },
-      { level: 8, move: "Double Team", type: "Normal", category: "Status", power: null, accuracy: null },
-    ],
-    eggMoves: [
-      "Charge",
-      "Disarming Voice",
-      "Fake Out",
-    ],
-    tmMoves: [
-      { tm: 1, move: "Take Down", type: "Normal", category: "Physical", power: 90, accuracy: 85 },
-      { tm: 2, move: "Charm", type: "Fairy", category: "Status", power: null, accuracy: 100 },
-    ],
-  },
+  levelUp: [
+    { level: 1, move: "Thunder Shock", type: "Electric", category: "Special", power: 40, accuracy: 100 },
+    { level: 4, move: "Thunder Wave", type: "Electric", category: "Status", power: null, accuracy: 90 },
+  ],
+  eggMoves: [
+    "Charge",
+    "Fake Out",
+    "Disarming Voice",
+  ],
+  tmMoves: [
+    { tm: 1, move: "Take Down", type: "Normal", category: "Physical", power: 90, accuracy: 85 },
+    { tm: 2, move: "Charm", type: "Fairy", category: "Status", power: null, accuracy: 100 },
+  ],
+  hmMoves: [
+    { move: "Surf", type: "Water", category: "Special", power: 90, accuracy: 100 },
+    { move: "Fly", type: "Flying", category: "Physical", power: 90, accuracy: 95 },
+  ],
+  tutorMoves: [
+    { move: "Signal Beam", type: "Bug", category: "Special", power: 75, accuracy: 100 },
+    { move: "Covet", type: "Normal", category: "Physical", power: 60, accuracy: 100 },
+  ],
+  transferMoves: [
+    { move: "Headbutt", type: "Normal", category: "Physical", power: 70, accuracy: 100 },
+  ],
+  eventMoves: [
+    { move: "Celebrate", type: "Normal", category: "Status", power: null, accuracy: null },
+  ],
+  formMoves: [
+    { move: "Shadow Force", type: "Ghost", category: "Physical", power: 120, accuracy: 100 },
+  ],
+  specialMoves: [
+    { move: "Volt Tackle", type: "Electric", category: "Physical", power: 120, accuracy: 100 },
+  ]
+}
+,
 
   locations: [
     { game: "Red", locations: ["Power Plant", "Viridian Forest"] },
