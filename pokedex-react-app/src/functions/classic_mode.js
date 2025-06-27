@@ -67,24 +67,53 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
   },
 
   typeDefenses: {
-    normal: 1,
-    fire: 1,
-    water: 1,
-    electric: 0.5,
-    grass: 1,
-    ice: 1,
-    fighting: 1,
-    poison: 1,
-    ground: 2,
-    flying: 0.5,
-    psychic: 1,
-    bug: 1,
-    rock: 1,
-    ghost: 1,
-    dragon: 1,
-    dark: 1,
-    steel: 0.5,
-    fairy: 0.5,
+    "types": ["Electric"],
+    "abilities": {
+      "static_ability": {
+        "type_effectiveness": {
+          "Normal": 1,
+          "Fire": 1,
+          "Water": 1,
+          "Electric": 0.5,
+          "Grass": 1,
+          "Ice": 1,
+          "Fighting": 1,
+          "Poison": 1,
+          "Ground": 2,
+          "Flying": 0.5,
+          "Psychic": 1,
+          "Bug": 1,
+          "Rock": 1,
+          "Ghost": 1,
+          "Dragon": 1,
+          "Dark": 1,
+          "Steel": 0.5,
+          "Fairy": 1
+        }
+      },
+      "lightning_rod_ability": {
+        "type_effectiveness": {
+          "Normal": 1,
+          "Fire": 1,
+          "Water": 1,
+          "Electric": 0,
+          "Grass": 1,
+          "Ice": 1,
+          "Fighting": 1,
+          "Poison": 1,
+          "Ground": 2,
+          "Flying": 0.5,
+          "Psychic": 1,
+          "Bug": 1,
+          "Rock": 1,
+          "Ghost": 1,
+          "Dragon": 1,
+          "Dark": 1,
+          "Steel": 0.5,
+          "Fairy": 1
+        }
+      }
+    }
   },
 
   evolution: [

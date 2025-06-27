@@ -4,6 +4,8 @@ import CardsDisplay from "../screens/CardsDisplay";
 import EntriesDisplay from "../screens/EntriesDisplay";
 import LocationsScreen from "../screens/LocationsScreen"; 
 import MovesScreen from "../screens/MovesScreen";
+import EffectivenessDisplay from "../screens/EffectivenessDisplay";
+
 import{ pikachuJson }  from "../functions/classic_mode"
 import { useState, useRef } from "react";
 
@@ -56,7 +58,7 @@ export default function LeftPanel( {pokemonJson} ) {
           <div className="screen" id="screen">
             {/* <CardsDisplay cards={pokemonJson.cards} currentCardIndex={currentIndexCards}/> */}
             {/* <LocationsScreen pokemonJson={pokemonJson}/> */}
-            <MovesScreen pokemonJson={pokemonJson}/>
+            <EffectivenessDisplay pokemonJson={pokemonJson}/>
           </div>
           <div className="bottom-screen-container">
             <div className="bottom-screen-button" id="bottom-screen-button"></div>
