@@ -4,9 +4,10 @@ import { useState } from "react";
 const selectScreenClick = (index, setScreenType, isClassic) => {
   switch (index) {
     case 0:
-      console.log("Pokémon Data / Training / Breeding button clicked");
+      console.log("Pokémon Data / Training / Breeding button clicked" + index);
       // This should be the button that is essentiall the first one that is seen by user with splash image of the pokemon
       // and all the corresponding data
+      break;
     case 1:
       console.log("Base Stats Button clicked");
       isClassic && setScreenType("stats");
@@ -18,6 +19,7 @@ const selectScreenClick = (index, setScreenType, isClassic) => {
       break;
     case 3:
       console.log("Evolution Button clicked");
+      isClassic && setScreenType("evolution");
       break;
     case 4:
       console.log("Moves Learnt Button clicked");

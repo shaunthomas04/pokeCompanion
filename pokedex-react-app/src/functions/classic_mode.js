@@ -117,30 +117,34 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
   },
 
   evolution: [
-    {
-      name: "Pichu",
-      number: "0172",
-      type: ["Electric"],
-      method: "High Friendship",
-    },
-    {
-      name: "Pikachu",
-      number: "0025",
-      type: ["Electric"],
-      method: "Use Thunder Stone (outside Alola)",
-    },
-    {
-      name: "Raichu",
-      number: "0026",
-      type: ["Electric"],
-      method: "Use Thunder Stone (in Alola)",
-    },
-    {
-      name: "Alolan Raichu",
-      number: "0026",
-      type: ["Electric", "Psychic"],
-      method: "Use Thunder Stone (in Alola)",
-    },
+     {
+    name: "Pichu",
+    number: "0172",
+    type: ["Electric"],
+    method: "– (Base form)",
+    url: "https://img.pokemondb.net/sprites/home/normal/2x/pichu.jpg"
+  },
+  {
+    name: "Pikachu",
+    number: "0025",
+    type: ["Electric"],
+    method: "High Friendship",
+    url: "https://img.pokemondb.net/sprites/home/normal/2x/pikachu.jpg"
+  },
+  {
+    name: "Raichu",
+    number: "0026",
+    type: ["Electric"],
+    method: "use Thunder Stone, outside Alola",
+    url: "https://img.pokemondb.net/sprites/home/normal/2x/raichu.jpg"
+  },
+  {
+    name: "Alolan Raichu",
+    number: "0026",
+    type: ["Electric", "Psychic"],
+    method: "use Thunder Stone, in Alola",
+    url: "https://img.pokemondb.net/sprites/home/normal/2x/alolan-raichu.jpg"
+  },
   ],
 
   pokedexEntries: {
