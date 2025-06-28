@@ -9,6 +9,7 @@ const selectScreenClick = (index, setScreenType, isClassic) => {
       // and all the corresponding data
     case 1:
       console.log("Base Stats Button clicked");
+      isClassic && setScreenType("stats");
       break;
     case 2:
 
