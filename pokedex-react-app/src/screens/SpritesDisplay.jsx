@@ -2,7 +2,9 @@ import "./screens.css"
 import { genToFullName } from "../functions/general";
 import { convertSpritesToList } from "../functions/classic_mode";
 
-export default function SpritesDisplay({ sprites, currentSpriteIndex }) {
+export default function SpritesDisplay({ pokemonJson, currentSpriteIndex }) {
+
+    const sprites = pokemonJson.sprites;
 
     // Convert the sprites object to a list format and get current sprite
     const spriteList = convertSpritesToList(sprites);

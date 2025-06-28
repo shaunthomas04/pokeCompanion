@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-export default function LocationsScreen({ pokemonJson }) {
+export default function LocationsDisplay({ pokemonJson }) {
   const entries = pokemonJson.pokedexEntries || [];
   const locations = pokemonJson.locations || [];
 

@@ -33,7 +33,7 @@ const moveCategories = [
   { key: "specialMoves", label: "Special Moves" },
 ];
 
-export default function MovesScreen({ pokemonJson }) {
+export default function MovesDisplay({ pokemonJson }) {
   const [selectedCategory, setSelectedCategory] = useState(null);
 
   const movesData = pokemonJson.movesLearnt || {};

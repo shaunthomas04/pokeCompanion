@@ -3,15 +3,16 @@ import LeftPanel from "./LeftPanel";
 import MiddlePanel from "./MiddlePanel";
 import RightPanel from "./RightPanel";
 import{ pikachuJson }  from "../functions/classic_mode"
+import { useState } from "react"; 
 
 export default function PokedexShell() {
-  // allow changing the mode of the pokedex
-    
+  // allow changing the screen of the pokedex
+  const [screenType, setScreenType] = useState(null);
   return (
     <div className="outer-shell">
-      <LeftPanel pokemonJson={pikachuJson}/>
+      <LeftPanel pokemonJson={pikachuJson} currentScreen={screenType}/>
       <MiddlePanel />
-      <RightPanel />
+      <RightPanel setScreenType={setScreenType}/>
     </div>
   );
 }

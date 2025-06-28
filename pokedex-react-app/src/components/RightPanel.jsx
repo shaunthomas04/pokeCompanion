@@ -1,7 +1,55 @@
 import React from "react";
 import { useState } from "react";
 
-export default function RightPanel() {
+const selectScreenClick = (index, setScreenType, isClassic) => {
+  switch (index) {
+    case 0:
+      console.log("Pokémon Data / Training / Breeding button clicked");
+      // This should be the button that is essentiall the first one that is seen by user with splash image of the pokemon
+      // and all the corresponding data
+    case 1:
+      console.log("Base Stats Button clicked");
+      break;
+    case 2:
+
+      console.log("Type Defenses button clicked");
+      isClassic && setScreenType("effectiveness");
+      break;
+    case 3:
+      console.log("Evolution Button clicked");
+      break;
+    case 4:
+      console.log("Moves Learnt Button clicked");
+      isClassic && setScreenType("moves");
+      break;
+    case 5:
+      console.log("Locations Button clicked");
+      isClassic && setScreenType("locations");
+      break;
+    case 6:
+      console.log("Held Items Button clicked");
+      break;
+    case 7:
+      console.log("Entries Button clicked");
+      isClassic && setScreenType("entries");
+      break;
+    case 8:
+      console.log("Sprites Button clicked");
+      isClassic && setScreenType("sprites");
+      break;
+    case 9:
+      console.log("Cards Button clicked");
+      isClassic && setScreenType("cards");
+      break;
+    default:
+      console.log("Somehow you managed to click a button that doesn't exist");
+  }
+}
+
+
+
+
+export default function RightPanel({setScreenType}) {
   // State to toggle between classic and ai mode when mode is changed
   const [isClassicMode, setIsClassicMode] = useState(true);
   const apiColor = isClassicMode ? "green" : "black";
@@ -26,7 +74,7 @@ export default function RightPanel() {
 
           <div className="blue-button-container">
             {[...Array(10)].map((_, i) => (
-              <div className="blue-button" id={`blue-button-${i + 1}`} key={i}></div>
+              <div className="blue-button" id={`blue-button-${i + 1}`} key={i} onClick={() => selectScreenClick(i, setScreenType, isClassicMode)}></div>
             ))}
           </div>
 

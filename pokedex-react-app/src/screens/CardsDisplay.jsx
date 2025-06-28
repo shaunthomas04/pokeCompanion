@@ -17,10 +17,10 @@ const energyTypeImages = {
 };
 
 
-export default function CardsDisplay({ cards, currentCardIndex }) {
+export default function CardsDisplay({ pokemonJson, currentCardIndex }) {
 
     // Get the current card data
-    const currentCard = cards[currentCardIndex];
+    const currentCard = pokemonJson.cards[currentCardIndex];
 
     return (
         <div className="card-display-container">

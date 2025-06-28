@@ -48,19 +48,7 @@
     
     /* Optional: Adding gradient to simulate light reflection */
     background: radial-gradient(circle, rgba(0, 174, 255, 1) 30%, rgba(0, 124, 179, 1) 70%);
-
-    /* Adding smooth transitions for hover effect */
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
 }
-
-.camera:hover {
-    /* On hover, make it look like it's being pressed or raised further */
-    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.3), /* Stronger shadow on hover */
-                -6px -6px 12px rgba(255, 255, 255, 0.5); /* Stronger highlight on hover */
-    transform: scale(1.05); /* Slightly scale up to enhance 3D effect */
-}
-
-
 
 .light-container{
     display: flex;
