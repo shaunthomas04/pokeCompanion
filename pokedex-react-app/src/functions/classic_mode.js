@@ -1,4 +1,5 @@
 const pikachuJson = {
+  name: "Pikachu",
   description: `Pikachu (Japanese: ピカチュウ Pikachu) is an Electric-type Pokémon introduced in Generation I.
 
 It evolves from Pichu when leveled up with high friendship and evolves into Raichu when exposed to a Thunder Stone.
@@ -15,6 +16,7 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
     nationalNumber: "0025",
     type: ["Electric"],
     species: "Mouse Pokémon",
+    url: "https://img.pokemondb.net/artwork/pikachu.jpg",
     height: "0.4 m (1′04″)",
     weight: "6.0 kg (13.2 lbs)",
     abilities: [
@@ -143,7 +145,7 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
     number: "0026",
     type: ["Electric", "Psychic"],
     method: "use Thunder Stone, in Alola",
-    url: "https://img.pokemondb.net/sprites/home/normal/2x/alolan-raichu.jpg"
+    url: "https://img.pokemondb.net/sprites/home/normal/2x/raichu-alolan.jp"
   },
   ],
 

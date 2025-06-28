@@ -5,8 +5,7 @@ const selectScreenClick = (index, setScreenType, isClassic) => {
   switch (index) {
     case 0:
       console.log("Pokémon Data / Training / Breeding button clicked" + index);
-      // This should be the button that is essentiall the first one that is seen by user with splash image of the pokemon
-      // and all the corresponding data
+      isClassic && setScreenType("generalInfo");
       break;
     case 1:
       console.log("Base Stats Button clicked");

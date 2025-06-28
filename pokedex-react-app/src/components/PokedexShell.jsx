@@ -7,7 +7,7 @@ import { useState } from "react";
 
 export default function PokedexShell() {
   // allow changing the screen of the pokedex
-  const [screenType, setScreenType] = useState(null);
+  const [screenType, setScreenType] = useState("generalInfo");
   return (
     <div className="outer-shell">
       <LeftPanel pokemonJson={pikachuJson} currentScreen={screenType}/>
