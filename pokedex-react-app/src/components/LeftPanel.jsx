@@ -8,6 +8,7 @@ import EffectivenessDisplay from "../screens/EffectivenessDisplay";
 import StatsDisplay from "../screens/StatsDisplay";
 import EvolutionDisplay from "../screens/EvolutionDisplay";
 import GeneralInfoDisplay from "../screens/GeneralInfoDisplay";
+import TrainingDisplay from "../screens/TrainingDisplay";
 
 import{ pikachuJson }  from "../functions/classic_mode"
 import { useState, useRef } from "react";
@@ -23,6 +24,7 @@ const screenComponents = {
   stats: StatsDisplay,
   evolution: EvolutionDisplay,
   generalInfo: GeneralInfoDisplay,
+  training: TrainingDisplay,
 }
 
 

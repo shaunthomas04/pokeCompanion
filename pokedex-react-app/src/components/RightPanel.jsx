@@ -29,7 +29,8 @@ const selectScreenClick = (index, setScreenType, isClassic) => {
       isClassic && setScreenType("locations");
       break;
     case 6:
-      console.log("Held Items Button clicked");
+      console.log("Training Button clicked");
+      isClassic && setScreenType("training");
       break;
     case 7:
       console.log("Entries Button clicked");
