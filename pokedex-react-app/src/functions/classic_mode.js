@@ -145,7 +145,7 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
     number: "0026",
     type: ["Electric", "Psychic"],
     method: "use Thunder Stone, in Alola",
-    url: "https://img.pokemondb.net/sprites/home/normal/2x/raichu-alolan.jp"
+    url: "https://img.pokemondb.net/sprites/home/normal/2x/raichu-alolan.jpg"
   },
   ],
 

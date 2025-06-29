@@ -57,6 +57,16 @@ export default function RightPanel({setScreenType}) {
   const [isClassicMode, setIsClassicMode] = useState(true);
   const apiColor = isClassicMode ? "green" : "black";
   const llmColor = isClassicMode ? "black" : "green";
+  var buttonLabels = [];
+
+  if(isClassicMode){
+    buttonLabels = ["General", "Stats", "Defense", "Evolution", "Moves", "Locations", "Training", "Entries", "Sprites", "Cards"];
+
+  }
+  else {
+    buttonLabels = ["Ai", "Ai", "Ai", "Ai", "Ai", "Ai", "Ai", "Ai", "Ai", "Ai"];
+  }
+
   
   return (
     <div className="red-right-cover">
@@ -76,16 +86,23 @@ export default function RightPanel({setScreenType}) {
           ></textarea>
 
           <div className="blue-button-container">
-            {[...Array(10)].map((_, i) => (
-              <div className="blue-button" id={`blue-button-${i + 1}`} key={i} onClick={() => selectScreenClick(i, setScreenType, isClassicMode)}></div>
+            {buttonLabels.map((label, i) => (
+              <div
+                className="blue-button"
+                id={`blue-button-${i + 1}`}
+                key={i}
+                onClick={() => selectScreenClick(i, setScreenType, isClassicMode)}
+              >
+                <span>{label}</span>
+              </div>
             ))}
           </div>
 
           <div className="misc-container">
             <div className="gray-button-container">
               {/* allow the user to toggle the mode the pokedex is in */}
-              <div className="gray-button" id="api-toggle-button" onClick={()=> setIsClassicMode(true)}></div>
-              <div className="gray-button" id="llm-toggle-button" onClick={()=> setIsClassicMode(false)}></div>
+              <div className="gray-button" id="api-toggle-button" onClick={()=> setIsClassicMode(true)}><span>Classic</span></div>
+              <div className="gray-button" id="llm-toggle-button" onClick={()=> setIsClassicMode(false)}><span>AI</span></div>
             </div>
             <div className="black-buttons-yellow-button">
               <div style={{ display: "flex" }}>
