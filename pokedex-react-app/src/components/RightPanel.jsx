@@ -1,47 +1,37 @@
 import React from "react";
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { queryLlm } from "../functions/ai_mode"
 
-const selectScreenClick = (index, setScreenType, isClassic) => {
+const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
   switch (index) {
     case 0:
-      console.log("Pokémon Data / Training / Breeding button clicked" + index);
       isClassic && setScreenType("generalInfo");
       break;
     case 1:
-      console.log("Base Stats Button clicked");
       isClassic && setScreenType("stats");
       break;
     case 2:
-
-      console.log("Type Defenses button clicked");
       isClassic && setScreenType("effectiveness");
       break;
     case 3:
-      console.log("Evolution Button clicked");
       isClassic && setScreenType("evolution");
       break;
     case 4:
-      console.log("Moves Learnt Button clicked");
       isClassic && setScreenType("moves");
       break;
     case 5:
-      console.log("Locations Button clicked");
       isClassic && setScreenType("locations");
       break;
     case 6:
-      console.log("Training Button clicked");
       isClassic && setScreenType("training");
       break;
     case 7:
-      console.log("Entries Button clicked");
       isClassic && setScreenType("entries");
       break;
     case 8:
-      console.log("Sprites Button clicked");
       isClassic && setScreenType("sprites");
       break;
     case 9:
-      console.log("Cards Button clicked");
       isClassic && setScreenType("cards");
       break;
     default:
@@ -49,10 +39,7 @@ const selectScreenClick = (index, setScreenType, isClassic) => {
   }
 }
 
-
-
-
-export default function RightPanel({setScreenType}) {
+export default function RightPanel({setScreenType, setLlmResponse}) {
   // State to toggle between classic and ai mode when mode is changed
   const [isClassicMode, setIsClassicMode] = useState(true);
   const apiColor = isClassicMode ? "green" : "black";
@@ -64,10 +51,80 @@ export default function RightPanel({setScreenType}) {
 
   }
   else {
-    buttonLabels = ["Ai", "Ai", "Ai", "Ai", "Ai", "Ai", "Ai", "Ai", "Ai", "Ai"];
+    buttonLabels = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
   }
 
+  //States and functions for ai mode
+  const [responseDictionary, setResponseDictionary] = useState({"response": null, "1": null, "2": null, "3": null, "4": null, "5": null, "6": null, "7": null, "8": null, "9": null, "10": null})
+  const [userText, setUserText] = useState("");
+
+  function handleKeyDown(e) {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();   
+      submitText();
+    }
+  }
   
+  // Handler for yellow button click
+  function handleYellowButtonClick() {
+    submitText();
+  }
+
+  // Function to submit the text of LLM function
+  async function submitText() {
+    if (userText.trim() === "" || isClassicMode) return; 
+    const queryText = userText;
+    setUserText("");
+    const responseData = await queryLlm(queryText);   
+    setResponseDictionary({
+      "response": responseData.response,
+      "1": responseData.follow_up_1,
+      "2": responseData.follow_up_2,
+      "3": responseData.follow_up_3,
+      "4": responseData.follow_up_4,
+      "5": responseData.follow_up_5,
+      "6": responseData.follow_up_6,
+      "7": responseData.follow_up_7,
+      "8": responseData.follow_up_8,
+      "9": responseData.follow_up_9,
+      "10": responseData.follow_up_10
+    })
+  }
+
+ async function submitFollowUpQuestion(followUpIndex) {
+  const followUpKey = followUpIndex.toString();
+  const queryText = responseDictionary[followUpKey];
+
+  if (queryText != null && queryText.trim() !== "") {
+    const responseData = await queryLlm(queryText);
+
+    setResponseDictionary({
+      response: responseData.response,
+      "1": responseData.follow_up_1,
+      "2": responseData.follow_up_2,
+      "3": responseData.follow_up_3,
+      "4": responseData.follow_up_4,
+      "5": responseData.follow_up_5,
+      "6": responseData.follow_up_6,
+      "7": responseData.follow_up_7,
+      "8": responseData.follow_up_8,
+      "9": responseData.follow_up_9,
+      "10": responseData.follow_up_10,
+    });
+  }
+}
+
+useEffect(() => {
+  console.log("Updated responseDictionary:", responseDictionary);
+  setLlmResponse(responseDictionary)
+}, [responseDictionary]);
+
+useEffect(() => {
+  if (!isClassicMode) {
+    setScreenType("ai");
+  }
+}, [isClassicMode]);
+
   return (
     <div className="red-right-cover">
       <div className="red-right-cover-spacing"></div>
@@ -83,6 +140,9 @@ export default function RightPanel({setScreenType}) {
             cols="50"
             placeholder="Start typing here..."
             id="text-area"
+            value={userText}
+            onChange={(e) => setUserText(e.target.value)}
+            onKeyDown={handleKeyDown}
           ></textarea>
 
           <div className="blue-button-container">
@@ -91,7 +151,7 @@ export default function RightPanel({setScreenType}) {
                 className="blue-button"
                 id={`blue-button-${i + 1}`}
                 key={i}
-                onClick={() => selectScreenClick(i, setScreenType, isClassicMode)}
+                onClick={() => isClassicMode ? selectScreenClick(i, setScreenType, isClassicMode) : submitFollowUpQuestion(i + 1)}
               >
                 <span>{label}</span>
               </div>
@@ -117,7 +177,7 @@ export default function RightPanel({setScreenType}) {
                   style={{ backgroundColor: llmColor, marginLeft: "1px" }}
                 ></div>
               </div>
-              <div className="yellow-button" id="yellow-enter-button"></div>
+              <div className="yellow-button" id="yellow-enter-button" onClick={handleYellowButtonClick}>^</div>
             </div>
           </div>
 

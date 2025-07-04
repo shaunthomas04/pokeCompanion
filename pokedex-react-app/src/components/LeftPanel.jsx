@@ -9,6 +9,7 @@ import StatsDisplay from "../screens/StatsDisplay";
 import EvolutionDisplay from "../screens/EvolutionDisplay";
 import GeneralInfoDisplay from "../screens/GeneralInfoDisplay";
 import TrainingDisplay from "../screens/TrainingDisplay";
+import LlmDisplay  from "../screens/LlmDisplay";
 
 import{ pikachuJson }  from "../functions/classic_mode"
 import { useState, useRef } from "react";
@@ -25,10 +26,11 @@ const screenComponents = {
   evolution: EvolutionDisplay,
   generalInfo: GeneralInfoDisplay,
   training: TrainingDisplay,
+  ai: LlmDisplay
 }
 
 
-export default function LeftPanel( {pokemonJson, currentScreen} ) {
+export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
   //Set state to get the current screen component needed to be displayed
   const ScreenComponent = screenComponents[currentScreen] || SpritesDisplay;
 
@@ -68,7 +70,7 @@ export default function LeftPanel( {pokemonJson, currentScreen} ) {
             <div className="red-light"></div>
           </div>
           <div className="screen" id="screen">
-            <ScreenComponent pokemonJson={pokemonJson} currentCardIndex={currentIndexCards} currentSpriteIndex={currentIndexSprites} evolutionIndex={currentEvolutionIndex}/>
+            <ScreenComponent AiResponseObject={LlmResponse} pokemonJson={pokemonJson} currentCardIndex={currentIndexCards} currentSpriteIndex={currentIndexSprites} evolutionIndex={currentEvolutionIndex}/>
           </div>
           <div className="bottom-screen-container">
             <div className="bottom-screen-button" id="bottom-screen-button"></div>

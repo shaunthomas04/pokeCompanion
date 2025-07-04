@@ -1,8 +1,22 @@
 # to run locally - fastapi dev backend/app/main.py 
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pokedex_llm import query_pokemon_llm
 
 app = FastAPI()
+
+origins = [
+    "http://localhost:5173",  
+    "http://127.0.0.1:5173",   
+]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,       # or ["*"] to allow all (not recommended for production)
+    allow_credentials=True,
+    allow_methods=["*"],       
+    allow_headers=["*"],         
+)
 
 @app.get("/")
 def root():
