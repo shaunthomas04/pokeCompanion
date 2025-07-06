@@ -16,31 +16,40 @@ export default function TrainingDisplay({ pokemonJson }) {
   return (
     <div
       style={{
-        padding: 16,
+        padding: "10px",
         boxSizing: "border-box",
-        fontFamily: "Arial, sans-serif",
+        fontFamily: "'Fredoka One', cursive",
         height: "100%",
-        overflowY: "scroll",
-        color: "#222",
-        fontSize: 18,
-        lineHeight: 1.8,
-        scrollbarWidth: "none", // Firefox
-        msOverflowStyle: "none", // IE 10+
-        position: "relative",
+        overflowY: "auto",
+        color: "#212121",
+        fontSize: "1.2rem",
+        lineHeight: 1.7,
+        scrollbarWidth: "none",
+        msOverflowStyle: "none",
       }}
     >
       <style>
         {`
           div::-webkit-scrollbar {
-            width: 0px;
-            background: transparent;
+            display: none;
           }
         `}
       </style>
 
       {/* Training Section */}
-      <h1 style={{ fontSize: 28, marginBottom: 12 }}>Training</h1>
-      <div>
+      <h1
+        style={{
+          fontSize: "45px",
+          marginTop: "0px",
+          marginBottom: "15px",
+          textAlign: "center",
+          fontWeight: "900",
+        }}
+      >
+        TRAINING
+      </h1>
+
+      <div style={{ padding: "0 10px" }}>
         <div><strong>EV Yield:</strong> {evYieldText}</div>
         <div><strong>Catch Rate:</strong> {training.catchRate || "—"}</div>
         <div><strong>Base Friendship:</strong> {training.baseFriendship ?? "—"}</div>
@@ -49,8 +58,19 @@ export default function TrainingDisplay({ pokemonJson }) {
       </div>
 
       {/* Breeding Section */}
-      <h1 style={{ fontSize: 28, margin: "24px 0 12px" }}>Breeding</h1>
-      <div>
+      <h1
+        style={{
+          fontSize: "45px",
+          marginTop: "25px",
+          marginBottom: "15px",
+          textAlign: "center",
+          fontWeight: "900",
+        }}
+      >
+        BREEDING
+      </h1>
+
+      <div style={{ padding: "0 10px" }}>
         <div><strong>Egg Groups:</strong> {breeding.eggGroups?.join(", ") || "—"}</div>
         <div>
           <strong>Gender:</strong>{" "}
