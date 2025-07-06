@@ -12,7 +12,7 @@ import TrainingDisplay from "../screens/TrainingDisplay";
 import LlmDisplay  from "../screens/LlmDisplay";
 
 import{ pikachuJson }  from "../functions/classic_mode"
-import { useState, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 
 // map for screen components
 const screenComponents = {
@@ -49,7 +49,10 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
   const totalEvolution = pokemonJson.evolution.length;
   const [currentEvolutionIndex, setEvolutionIndex] = useState(0);
 
-
+  //Effect to turn the state to null when the screen is changed
+  useEffect(() => {
+    setSelectedCategory(null);
+  }, [ScreenComponent]);
 
 
   return (
@@ -75,7 +78,7 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
              currentSpriteIndex={currentIndexSprites} evolutionIndex={currentEvolutionIndex} selectedCategory={selectedCategory} setSelectedCategory={setSelectedCategory}/>
           </div>
           <div className="bottom-screen-container">
-            <div className="bottom-screen-button" id="bottom-screen-button"  onClick={() => setSelectedCategory(null)}></div>
+            <div className="bottom-screen-button" id="bottom-screen-button" onClick={() => setSelectedCategory(null)}></div>
             <div className="pattern-lines"></div>
           </div>
         </div>
