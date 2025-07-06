@@ -1,7 +1,8 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useRef } from "react";
 
 export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelectedCategory }) {
-  const entries = pokemonJson.pokedexEntries || [];
+  const entries = pokemonJson.pokedexEntries || {};
+  const containerRef = useRef(null);
 
   const gameColors = {
     red: "#FF0000",
@@ -43,17 +44,10 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
     violet: "#8A2BE2",
   };
 
-  function getBgColor(name) {
-    const lower = name.toLowerCase();
-    return gameColors[lower] || "#dbdbdb";
-  }
+  const getBgColor = (name) => gameColors[name.toLowerCase()] || "#dbdbdb";
+  const getTextColor = (name) =>
+    ["white", "white 2"].includes(name.toLowerCase()) ? "#000" : "#fff";
 
-  function getTextColor(name) {
-    const lower = name.toLowerCase();
-    return lower === "white" || lower === "white 2" ? "#000" : "#fff";
-  }
-
-  // ESC key closes entry view
   useEffect(() => {
     function handleEsc(e) {
       if (e.key === "Escape" && selectedCategory !== null) {
@@ -64,8 +58,32 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
     return () => window.removeEventListener("keydown", handleEsc);
   }, [selectedCategory]);
 
+  useEffect(() => {
+    if (containerRef.current) {
+      containerRef.current.scrollTo({ top: 0, behavior: "auto" });
+    }
+  }, [selectedCategory]);
+
   return (
-    <>
+    <div
+      ref={containerRef}
+      style={{
+        width: "100%",
+        height: "100%",
+        overflowY: "auto",
+        padding: "10px",
+        boxSizing: "border-box",
+        fontFamily: "'Fredoka One', cursive",
+        color: "#212121",
+        scrollbarWidth: "none", // Firefox
+      }}
+    >
+      <style>{`
+        div::-webkit-scrollbar {
+          display: none;
+        }
+      `}</style>
+
       {!selectedCategory && (
         <>
           <h1
@@ -73,9 +91,8 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
               textAlign: "center",
               fontSize: "45px",
               fontWeight: "900",
-              marginTop: "3px",
+              marginTop: "0",
               marginBottom: "15px",
-              fontFamily: "'Fredoka One', cursive",
               color: "#212121",
             }}
           >
@@ -93,6 +110,7 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
             {Object.entries(entries).map(([key]) => (
               <div
                 key={key}
+                onClick={() => setSelectedCategory(key)}
                 style={{
                   width: "140px",
                   height: "36px",
@@ -105,16 +123,15 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
                   fontWeight: "bold",
                   lineHeight: "1.5rem",
                   textAlign: "center",
-                  textShadow: "1px 1px 2px rgba(0, 0, 0, 0.7)",
                   textTransform: "uppercase",
-                  transition: "opacity 0.3s",
+                  cursor: "pointer",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  cursor: "pointer",
                   boxShadow: "0 1px 3px rgba(0,0,0,0.2)",
+                  textShadow: "1px 1px 2px rgba(0, 0, 0, 0.7)",
+                  userSelect: "none",
                 }}
-                onClick={() => setSelectedCategory(key)}
               >
                 {key}
               </div>
@@ -125,7 +142,6 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
 
       {selectedCategory && (
         <>
-          {/* Game Title */}
           <div
             style={{
               display: "flex",
@@ -147,7 +163,6 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
                 fontWeight: "bold",
                 lineHeight: "2rem",
                 textAlign: "center",
-                textShadow: "1px 1px 2px rgba(0, 0, 0, 0.7)",
                 textTransform: "uppercase",
                 display: "flex",
                 alignItems: "center",
@@ -161,20 +176,17 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
             </div>
           </div>
 
-          {/* Entry Text */}
           <div
             style={{
               maxWidth: "600px",
               margin: "0 auto",
               padding: "0 5px",
-              fontSize: "1.4rem",
+              fontSize: "1.1rem",
               lineHeight: "1.6rem",
               textAlign: "center",
               userSelect: "text",
               height: "140px",
               marginBottom: "20px",
-              fontFamily: "'Fredoka One', cursive",
-              color: "#212121",
               overflowY: "auto",
             }}
           >
@@ -182,6 +194,6 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
           </div>
         </>
       )}
-    </>
+    </div>
   );
 }

@@ -1,8 +1,8 @@
-import React, { useState } from "react";
+import React, { useEffect, useRef } from "react";
 
-export default function LocationsDisplay({ pokemonJson }) {
-  const entries = pokemonJson.pokedexEntries || [];
+export default function LocationsDisplay({ pokemonJson, selectedCategory, setSelectedCategory }) {
   const locations = pokemonJson.locations || [];
+  const containerRef = useRef(null);
 
   const gameColors = {
     red: "#FF0000",
@@ -44,42 +44,55 @@ export default function LocationsDisplay({ pokemonJson }) {
     violet: "#8A2BE2",
   };
 
-  const [selectedGame, setSelectedGame] = useState(null);
+  const getBgColor = (name) => gameColors[name.toLowerCase()] || "#dbdbdb";
+  const getTextColor = (name) =>
+    ["white", "white 2"].includes(name.toLowerCase()) ? "#000" : "#fff";
 
-  // Handle click on game entry
-  function handleSelectGame(key) {
-    setSelectedGame(key);
-  }
+  useEffect(() => {
+    function handleEsc(e) {
+      if (e.key === "Escape" && selectedCategory !== null) {
+        setSelectedCategory(null);
+      }
+    }
+    window.addEventListener("keydown", handleEsc);
+    return () => window.removeEventListener("keydown", handleEsc);
+  }, [selectedCategory]);
 
-  // Handle click on Back button
-  function handleBack() {
-    setSelectedGame(null);
-  }
-
-  // Normalize function for color lookup
-  function getBgColor(name) {
-    const lower = name.toLowerCase();
-    return gameColors[lower] || "#dbdbdb";
-  }
-
-  // Text color helper for contrast
-  function getTextColor(name) {
-    const lower = name.toLowerCase();
-    return lower === "white" || lower === "white 2" ? "#000" : "#fff";
-  }
+  useEffect(() => {
+    if (containerRef.current) {
+      containerRef.current.scrollTo({ top: 0, behavior: "auto" });
+    }
+  }, [selectedCategory]);
 
   return (
-    <>
-      {!selectedGame && (
+    <div
+      ref={containerRef}
+      style={{
+        width: "100%",
+        height: "100%",
+        overflowY: "auto",
+        padding: "10px",
+        boxSizing: "border-box",
+        fontFamily: "'Fredoka One', cursive",
+        color: "#212121",
+        scrollbarWidth: "none",
+      }}
+    >
+      <style>{`
+        div::-webkit-scrollbar {
+          display: none;
+        }
+      `}</style>
+
+      {!selectedCategory && (
         <>
           <h1
             style={{
               textAlign: "center",
               fontSize: "45px",
               fontWeight: "900",
-              marginTop: "3px",
+              marginTop: "0",
               marginBottom: "15px",
-              fontFamily: "'Fredoka One', cursive",
               color: "#212121",
             }}
           >
@@ -95,141 +108,98 @@ export default function LocationsDisplay({ pokemonJson }) {
             }}
           >
             {locations.map(({ game }) => (
-                <div
-                    key={game}
-                    style={{
-                    width: "140px",
-                    height: "36px",
-                    marginBottom: "15px",
-                    background: getBgColor(game),
-                    border: "1px solid rgba(0, 0, 0, 0.2)",
-                    borderRadius: "6px",
-                    color: getTextColor(game),
-                    fontSize: "0.85rem",
-                    fontWeight: "bold",
-                    lineHeight: "1.5rem",
-                    textAlign: "center",
-                    textShadow: "1px 1px 2px rgba(0, 0, 0, 0.7)",
-                    textTransform: "uppercase",
-                    transition: "opacity 0.3s",
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    cursor: "pointer",
-                    boxShadow: "0 1px 3px rgba(0,0,0,0.2)",
-                    }}
-                    onClick={() => handleSelectGame(game)}
-                >
-                    {game}
-                </div>
-                ))}
-
+              <div
+                key={game}
+                onClick={() => setSelectedCategory(game)}
+                style={{
+                  width: "140px",
+                  height: "36px",
+                  marginBottom: "15px",
+                  background: getBgColor(game),
+                  border: "1px solid rgba(0, 0, 0, 0.2)",
+                  borderRadius: "6px",
+                  color: getTextColor(game),
+                  fontSize: "0.85rem",
+                  fontWeight: "bold",
+                  lineHeight: "1.5rem",
+                  textAlign: "center",
+                  textTransform: "uppercase",
+                  textShadow: "1px 1px 2px rgba(0, 0, 0, 0.7)",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  boxShadow: "0 1px 3px rgba(0,0,0,0.2)",
+                  cursor: "pointer",
+                  userSelect: "none",
+                }}
+              >
+                {game}
+              </div>
+            ))}
           </div>
         </>
       )}
 
-    {selectedGame && (
-    <>
-        {/* Game header centered */}
-        <div
-        style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            marginTop: 10,
-            marginBottom: 20,
-        }}
-        >
-        <div
+      {selectedCategory && (
+        <>
+          {/* Game header box */}
+          <div
             style={{
-            minWidth: "160px",
-            height: "40px",
-            background: getBgColor(selectedGame),
-            border: "1px solid rgba(0, 0, 0, 0.2)",
-            borderRadius: "6px",
-            color: getTextColor(selectedGame),
-            fontSize: "1.25rem",
-            fontWeight: "bold",
-            lineHeight: "2rem",
-            textAlign: "center",
-            textShadow: "1px 1px 2px rgba(0, 0, 0, 0.7)",
-            textTransform: "uppercase",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            boxShadow: "0 1px 3px rgba(0,0,0,0.2)",
-            userSelect: "none",
-            padding: "0 10px",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              marginTop: 10,
+              marginBottom: 20,
             }}
-        >
-            {selectedGame}
-        </div>
-        </div>
+          >
+            <div
+              style={{
+                minWidth: "160px",
+                height: "40px",
+                background: getBgColor(selectedCategory),
+                border: "1px solid rgba(0, 0, 0, 0.2)",
+                borderRadius: "6px",
+                color: getTextColor(selectedCategory),
+                fontSize: "1.25rem",
+                fontWeight: "bold",
+                lineHeight: "2rem",
+                textAlign: "center",
+                textTransform: "uppercase",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                boxShadow: "0 1px 3px rgba(0,0,0,0.2)",
+                userSelect: "none",
+                padding: "0 10px",
+              }}
+            >
+              {selectedCategory}
+            </div>
+          </div>
 
-        {/* Location list */}
-        <div
-        style={{
-            width: "200px",
-            margin: "0 auto",
-            padding: "0 10px",
-            fontSize: "1.1rem",
-            lineHeight: "1.6rem",
-            textAlign: "left",
-            userSelect: "text",
-            marginBottom: "20px",
-            fontFamily: "'Fredoka One', cursive",
-            color: "#212121",
-        }}
-        >
-        <ul style={{ paddingLeft: "20px"}}>
-            {locations
-            .find((entry) => entry.game === selectedGame)
-            ?.locations.map((loc, idx) => (
-                <li key={idx}>{loc}</li>
-            ))}
-        </ul>
-        </div>
-
-        {/* Back button below, aligned left */}
-        <div
-        style={{
-            width: "300px",
-            padding: "0 0px",
-            display: "flex",
-            justifyContent: "flex-start",
-        }}
-        >
-        <button
-            onClick={handleBack}
-            aria-label="Go back"
+          {/* Location list */}
+          <div
             style={{
-            backgroundColor: "#555",
-            color: "#fff",
-            border: "none",
-            padding: "10px",
-            borderRadius: "6px",
-            cursor: "pointer",
-            fontSize: "16px",
-            boxShadow: "0 2px 5px rgba(0,0,0,0.3)",
-            transition: "background-color 0.3s",
-            userSelect: "none",
-            width: "30px",
-            height: "30px",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
+              maxWidth: "600px",
+              margin: "0 auto",
+              padding: "0 5px",
+              fontSize: "1.1rem",
+              lineHeight: "1.6rem",
+              textAlign: "left",
+              userSelect: "text",
+              color: "#212121",
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#777")}
-            onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#555")}
-        >
-            ←
-        </button>
-        </div>
-    </>
-    )}
-
-
-
-    </>
+          >
+            <ul style={{ paddingLeft: "20px", marginBottom: "20px" }}>
+              {locations
+                .find((entry) => entry.game === selectedCategory)
+                ?.locations.map((loc, idx) => (
+                  <li key={idx}>{loc}</li>
+                ))}
+            </ul>
+          </div>
+        </>
+      )}
+    </div>
   );
 }
