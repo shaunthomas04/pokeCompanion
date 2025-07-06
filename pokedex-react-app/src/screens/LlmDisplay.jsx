@@ -31,7 +31,7 @@ export default function LlmDisplay({ AiResponseObject }) {
         }}
         ref={containerRef}
       >
-        <p>No response available.</p>
+        <p>Enter a question abuot pokemon!</p>
       </div>
     );
   }

@@ -31,10 +31,11 @@ const screenComponents = {
 
 
 export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
+  //State for the back buttons to work
+  const [selectedCategory, setSelectedCategory] = useState(null);
+
   //Set state to get the current screen component needed to be displayed
   const ScreenComponent = screenComponents[currentScreen] || SpritesDisplay;
-
-
 
   // get the sprite image data from the pokemonJson
   const totalSprites = Object.keys(pokemonJson.sprites.normal).length + Object.keys(pokemonJson.sprites.shiny).length;
@@ -70,10 +71,11 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
             <div className="red-light"></div>
           </div>
           <div className="screen" id="screen">
-            <ScreenComponent AiResponseObject={LlmResponse} pokemonJson={pokemonJson} currentCardIndex={currentIndexCards} currentSpriteIndex={currentIndexSprites} evolutionIndex={currentEvolutionIndex}/>
+            <ScreenComponent AiResponseObject={LlmResponse} pokemonJson={pokemonJson} currentCardIndex={currentIndexCards}
+             currentSpriteIndex={currentIndexSprites} evolutionIndex={currentEvolutionIndex} selectedCategory={selectedCategory} setSelectedCategory={setSelectedCategory}/>
           </div>
           <div className="bottom-screen-container">
-            <div className="bottom-screen-button" id="bottom-screen-button"></div>
+            <div className="bottom-screen-button" id="bottom-screen-button"  onClick={() => setSelectedCategory(null)}></div>
             <div className="pattern-lines"></div>
           </div>
         </div>

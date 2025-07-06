@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 
 const typeColors = {
   Normal: "#A8A77A",
@@ -33,22 +33,46 @@ const moveCategories = [
   { key: "specialMoves", label: "Special Moves" },
 ];
 
-export default function MovesDisplay({ pokemonJson }) {
-  const [selectedCategory, setSelectedCategory] = useState(null);
-
+export default function MovesDisplay({ pokemonJson, selectedCategory, setSelectedCategory}) {
+  // const [selectedCategory, setSelectedCategory] = useState(null);
   const movesData = pokemonJson.movesLearnt || {};
+  const containerRef = useRef(null);
 
   const availableCategories = moveCategories.filter(
     ({ key }) => Array.isArray(movesData[key]) && movesData[key].length > 0
   );
 
-  const handleBack = () => setSelectedCategory(null);
+  // Scroll to top whenever selectedCategory changes
+  useEffect(() => {
+    if (containerRef.current) {
+      containerRef.current.scrollTo({ top: 0, behavior: "auto" });
+    }
+  }, [selectedCategory]);
+
+  // Handle ESC key to clear selected category
+  useEffect(() => {
+    function handleEsc(e) {
+      if (e.key === "Escape" && selectedCategory !== null) {
+        setSelectedCategory(null);
+      }
+    }
+    window.addEventListener("keydown", handleEsc);
+    return () => window.removeEventListener("keydown", handleEsc);
+  }, [selectedCategory]);
 
   function renderMove(move, idx) {
     if (typeof move === "string") {
-      // Egg moves
       return (
-        <li key={idx} style={{ marginBottom: 6, wordBreak: "break-word" }}>
+        <li
+          key={idx}
+          style={{
+            marginBottom: 12,
+            padding: "12px",
+            borderRadius: "8px",
+            backgroundColor: "#f5f5f5",
+            fontWeight: "bold",
+          }}
+        >
           {move}
         </li>
       );
@@ -58,117 +82,170 @@ export default function MovesDisplay({ pokemonJson }) {
       <li
         key={idx}
         style={{
-          marginBottom: 8,
-          display: "flex",
-          gap: 12,
-          flexWrap: "wrap",
-          alignItems: "center",
+          marginBottom: "20px",
+          padding: "16px",
+          borderRadius: "10px",
+          backgroundColor: "#f3f3f3",
+          boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
+          fontSize: "1rem",
           wordBreak: "break-word",
         }}
       >
+        {/* Centered container for Type + Name */}
         <div
           style={{
-            backgroundColor: typeColors[move.type] || "#999",
-            color: "#fff",
-            padding: "2px 8px",
-            borderRadius: 6,
-            fontWeight: "bold",
-            minWidth: 70,
-            textAlign: "center",
-            fontSize: "0.9rem",
-            userSelect: "none",
+            display: "flex",
+            justifyContent: "center",
+            marginBottom: "12px",
           }}
         >
-          {move.type}
-        </div>
-
-        <div style={{ fontWeight: "bold", flexGrow: 1 }}>{move.move}</div>
-
-        {"level" in move && <div><strong>Lvl:</strong> {move.level}</div>}
-        {"tm" in move && <div><strong>TM:</strong> {move.tm}</div>}
-        {"hm" in move && <div><strong>HM:</strong> {move.hm}</div>}
-
-        <div>
-          <strong>Pow:</strong>{" "}
-          {move.power != null ? move.power : "-"}
-        </div>
-
-        <div>
-          <strong>Acc:</strong>{" "}
-          {move.accuracy != null ? move.accuracy : "-"}
-        </div>
-
-        {move.category && (
-          <div>
-            <strong>Cat:</strong> {move.category}
+          <div
+            style={{
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              gap: "1px",
+              width: "100%",
+              maxWidth: "400px",
+            }}
+          >
+            <div
+              style={{
+                backgroundColor: typeColors[move.type] || "#999",
+                color: "#fff",
+                padding: "6px 12px",
+                borderRadius: "6px",
+                fontWeight: "bold",
+                minWidth: "70px",
+                textAlign: "center",
+                flexShrink: 0,
+              }}
+            >
+              {move.type}
+            </div>
+            <div
+              style={{
+                fontSize: "1.3rem",
+                fontWeight: "900",
+                color: "#333",
+                textAlign: "center",
+                flexGrow: 1,
+              }}
+            >
+              {move.move}
+            </div>
           </div>
-        )}
+        </div>
+
+        {/* Centered Column Details */}
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "left",
+            gap: "6px",
+          }}
+        >
+          {"level" in move && (
+            <div>
+              <strong>Level:</strong> {move.level}
+            </div>
+          )}
+          {move.power != null && (
+            <div>
+              <strong>Power:</strong> {move.power}
+            </div>
+          )}
+          {move.accuracy != null && (
+            <div>
+              <strong>Accuracy:</strong> {move.accuracy}
+            </div>
+          )}
+          {"tm" in move && (
+            <div>
+              <strong>TM:</strong> {move.tm}
+            </div>
+          )}
+          {"hm" in move && (
+            <div>
+              <strong>HM:</strong> {move.hm}
+            </div>
+          )}
+          {move.category && (
+            <div>
+              <strong>Category:</strong> {move.category}
+            </div>
+          )}
+        </div>
       </li>
     );
   }
 
   return (
     <div
+      ref={containerRef}
       style={{
         width: "100%",
-        height: "100%",      // fill the screen container height
+        height: "100%",
         boxSizing: "border-box",
-        display: "flex",
-        flexDirection: "column",
-        overflow: "hidden",
+        overflow: "auto",
         padding: "10px",
         fontFamily: "'Fredoka One', cursive",
         color: "#212121",
+        scrollbarWidth: "none",
       }}
     >
+      <style>{`
+        div::-webkit-scrollbar {
+          display: none;
+        }
+      `}</style>
+
       {!selectedCategory && (
         <>
           <h1
             style={{
               textAlign: "center",
-              fontSize: "38px",
+              fontSize: "45px", 
               fontWeight: "900",
               marginTop: "0",
-              marginBottom: "15px",
+              marginBottom: "20px",
               userSelect: "none",
             }}
           >
-            MOVE CATEGORIES
+            MOVES
           </h1>
 
           <div
             style={{
-              flexGrow: 1,
-              overflowY: "auto",
               display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              gap: "10px",
+              flexWrap: "wrap",
+              justifyContent: "center",
+              gap: "12px",
             }}
           >
             {availableCategories.length > 0 ? (
               availableCategories.map(({ key, label }) => (
-                <div
+                <button
                   key={key}
                   onClick={() => setSelectedCategory(key)}
                   style={{
-                    width: "140px",
-                    height: "36px",
+                    width: "200px",
+                    height: "48px",
                     backgroundColor: "#555",
-                    borderRadius: "6px",
+                    borderRadius: "8px",
                     color: "#fff",
-                    fontSize: "0.85rem",
+                    fontSize: "1rem",
                     fontWeight: "bold",
-                    lineHeight: "1.5rem",
-                    textAlign: "center",
                     textTransform: "uppercase",
                     cursor: "pointer",
-                    boxShadow: "0 1px 3px rgba(0,0,0,0.2)",
+                    boxShadow: "0 2px 4px rgba(0,0,0,0.3)",
+                    border: "none",
                     userSelect: "none",
+                    transition: "background-color 0.3s",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
-                    transition: "background-color 0.3s",
                   }}
                   onMouseEnter={(e) =>
                     (e.currentTarget.style.backgroundColor = "#777")
@@ -178,7 +255,7 @@ export default function MovesDisplay({ pokemonJson }) {
                   }
                 >
                   {label}
-                </div>
+                </button>
               ))
             ) : (
               <div style={{ color: "#666", fontStyle: "italic" }}>
@@ -193,54 +270,20 @@ export default function MovesDisplay({ pokemonJson }) {
         <>
           <div
             style={{
-              display: "flex",
-              alignItems: "center",
-              gap: 12,
-              marginBottom: 15,
+              fontWeight: "bold",
+              fontSize: "28px", 
+              userSelect: "none",
+              textTransform: "uppercase",
+              textAlign: "center",
+              margin: "10px 0 20px 0",
             }}
           >
-            <button
-              onClick={handleBack}
-              aria-label="Go back"
-              style={{
-                backgroundColor: "#555",
-                color: "#fff",
-                border: "none",
-                padding: "10px",
-                borderRadius: "6px",
-                cursor: "pointer",
-                fontSize: "16px",
-                boxShadow: "0 2px 5px rgba(0,0,0,0.3)",
-                userSelect: "none",
-                width: "40px",
-                height: "40px",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                transition: "background-color 0.3s",
-              }}
-              onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#777")}
-              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#555")}
-            >
-              ←
-            </button>
-            <div
-              style={{
-                fontWeight: "bold",
-                fontSize: "1.5rem",
-                userSelect: "none",
-                textTransform: "uppercase",
-              }}
-            >
-              {moveCategories.find((c) => c.key === selectedCategory)?.label ||
-                selectedCategory}
-            </div>
+            {moveCategories.find((c) => c.key === selectedCategory)?.label ||
+              selectedCategory}
           </div>
 
           <ul
             style={{
-              flexGrow: 1,
-              overflowY: "auto",
               margin: 0,
               padding: "0 5px",
               fontSize: "1.1rem",
