@@ -41,7 +41,7 @@ export default function TrainingDisplay({ pokemonJson }) {
         style={{
           fontSize: "45px",
           marginTop: "0px",
-          marginBottom: "15px",
+          marginBottom: "16px",
           textAlign: "center",
           fontWeight: "900",
         }}
