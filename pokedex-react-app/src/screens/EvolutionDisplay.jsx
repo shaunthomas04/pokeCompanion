@@ -73,7 +73,7 @@ export default function EvolutionDisplay({ pokemonJson, evolutionIndex }) {
           fontFamily: "'Fredoka One', cursive",
         }}
       >
-        Evolution
+        EVOLUTION
       </h1>
 
       {/* Image */}
