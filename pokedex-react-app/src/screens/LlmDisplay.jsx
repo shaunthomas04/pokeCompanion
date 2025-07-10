@@ -31,7 +31,7 @@ export default function LlmDisplay({ AiResponseObject }) {
         }}
         ref={containerRef}
       >
-        <p>Enter a question abuot pokemon!</p>
+        <p>Enter a question about Pokémon!</p>
       </div>
     );
   }
@@ -53,7 +53,7 @@ export default function LlmDisplay({ AiResponseObject }) {
         border: "none",
         display: "flex",
         flexDirection: "column",
-        alignItems: "flex-start",
+        alignItems: "center",
         overflowY: "scroll",
         scrollbarWidth: "none", // Firefox
         msOverflowStyle: "none", // IE/Edge
@@ -72,23 +72,46 @@ export default function LlmDisplay({ AiResponseObject }) {
         style={{
           fontSize: "18px",
           fontWeight: "bold",
-          marginBottom: "10px",
+          marginBottom: "12px",
           textAlign: "center",
           width: "100%",
         }}
       >
         {AiResponseObject.response}
       </p>
-      <ol style={{ paddingLeft: "20px", fontSize: "14px", margin: 0 }}>
-        {followUps.map(
-          (question, index) =>
-            question && (
-              <li key={index} style={{ marginBottom: "6px" }}>
-                {question}
-              </li>
-            )
-        )}
-      </ol>
+
+      {followUps.some(Boolean) && (
+        <>
+          <h3
+            style={{
+              fontSize: "14px",
+              color: "#555",
+              marginBottom: "6px",
+              alignSelf: "flex-start",
+            }}
+          >
+            Follow-up Suggestions:
+          </h3>
+
+          <ol
+            style={{
+              paddingLeft: "20px",
+              fontSize: "14px",
+              margin: 0,
+              alignSelf: "flex-start",
+            }}
+          >
+            {followUps.map(
+              (question, index) =>
+                question && (
+                  <li key={index} style={{ marginBottom: "6px" }}>
+                    {question}
+                  </li>
+                )
+            )}
+          </ol>
+        </>
+      )}
     </div>
   );
 }

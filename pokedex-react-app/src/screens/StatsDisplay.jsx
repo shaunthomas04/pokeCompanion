@@ -13,9 +13,9 @@ export default function StatsDisplay({ pokemonJson }) {
   };
 
   const getBarColor = (percentage) => {
-    if (percentage < 0.4) return "#ff4d4d"; // red
-    if (percentage < 0.7) return "#f2c94c"; // yellow
-    return "#6fcf97"; // green
+    if (percentage < 0.4) return "#ff4d4d";
+    if (percentage < 0.7) return "#f2c94c";
+    return "#6fcf97";
   };
 
   const renderStatBar = (statKey) => {
@@ -23,34 +23,39 @@ export default function StatsDisplay({ pokemonJson }) {
     if (!stat) return null;
 
     const percentage = stat.min !== 0 ? stat.base / stat.min : 0;
-    const barWidth = `${Math.min(percentage, 1) * 100}%`; // cap at 100%
-    const barColor = getBarColor(percentage);
+    const barWidth = `${Math.min(percentage, 1) * 100}%`;
 
     return (
       <div
         key={statKey}
         style={{
           width: "100%",
-          marginBottom: "10px",
+          marginBottom: "12px",
           display: "flex",
+          flexDirection: "column",
           alignItems: "center",
-          justifyContent: "space-between",
-          fontSize: "14px",
         }}
       >
-        {/* Left label */}
-        <div style={{ width: "60px", fontWeight: "bold" }}>
-          {statNames[statKey]}: {stat.base}
-        </div>
-
-        {/* Stat bar */}
+        {/* Stat Label */}
         <div
           style={{
-            flexGrow: 1,
-            height: "16px",
-            backgroundColor: "#ddd",
+            fontFamily: "'Fredoka One', cursive",
+            fontSize: "20px",
+            color: "#212121",
+            fontWeight: "bold",
+            marginBottom: "2px",
+          }}
+        >
+          {statNames[statKey]}
+        </div>
+
+        {/* Stat Bar */}
+        <div
+          style={{
+            width: "80%",
+            height: "14px",
+            backgroundColor: "#e0e0e0",
             borderRadius: "4px",
-            margin: "0 8px",
             overflow: "hidden",
           }}
         >
@@ -58,23 +63,26 @@ export default function StatsDisplay({ pokemonJson }) {
             style={{
               width: barWidth,
               height: "100%",
-              backgroundColor: barColor,
+              backgroundColor: getBarColor(percentage),
               transition: "width 0.3s ease",
             }}
           />
         </div>
 
-        {/* Right label */}
+        {/* Under-bar Values */}
         <div
           style={{
-            width: "90px",
-            textAlign: "right",
-            fontSize: "12px",
-            whiteSpace: "nowrap",
-            fontWeight: "bold",
+            width: "80%",
+            display: "flex",
+            justifyContent: "space-between",
+            fontFamily: "'Fredoka One', cursive",
+            fontSize: "13px",
+            marginTop: "2px",
+            color: "#212121",
           }}
         >
-          Min: {stat.min} | Max: {stat.max}
+          <div>Base: {stat.base}</div>
+          <div>Min: {stat.min} | Max: {stat.max}</div>
         </div>
       </div>
     );
@@ -84,17 +92,36 @@ export default function StatsDisplay({ pokemonJson }) {
     <div
       style={{
         width: "100%",
-        padding: "6px 8px",
+        padding: "8px 12px",
         boxSizing: "border-box",
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
-        fontFamily: "Arial, sans-serif",
+        fontFamily: "'Fredoka One', cursive",
+        color: "#212121",
       }}
     >
-      <h1 style={{ marginBottom: "12px", fontSize: "20px" }}>Stats</h1>
+      <h1
+        style={{
+          marginBottom: "12px",
+          fontSize: "45px",
+          marginTop: "10px",
+          fontWeight: "bold",
+        }}
+      >
+        Stats
+      </h1>
+
       {Object.keys(statNames).map((key) => renderStatBar(key))}
-      <div style={{ marginTop: "12px", fontSize: "16px", fontWeight: "bold" }}>
+
+      <div
+        style={{
+          marginTop: "10px",
+          fontSize: "24px",
+          fontWeight: "bold",
+          color: "#212121",
+        }}
+      >
         Total: {baseStats.total}
       </div>
     </div>
