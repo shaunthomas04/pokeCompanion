@@ -1,3 +1,5 @@
+import React, { useEffect, useRef } from "react";
+
 const typeColors = {
   Normal: "#A8A77A",
   Fire: "#EE8130",
@@ -23,20 +25,50 @@ const typeColors = {
 
 export default function CardsDisplay({ pokemonJson, currentCardIndex }) {
   const card = pokemonJson.cards[currentCardIndex];
+  const containerRef = useRef(null);
 
-  // Helper to get main attack type (first cost type)
+  // Scroll to top on mount and whenever currentCardIndex changes
+  useEffect(() => {
+    if (containerRef.current) {
+      containerRef.current.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }, [currentCardIndex]);
+
   const getAttackType = (cost) => cost?.[0] || "Colorless";
 
-  return (
-    <div
-      style={{
-        width: "100%",
-        fontFamily: "'Fredoka One', cursive",
-        color: "#212121",
-        padding: "10px",
-        boxSizing: "border-box",
-      }}
-    >
+  const getCostCounts = (costArray) => {
+    return costArray.reduce((acc, type) => {
+      acc[type] = (acc[type] || 0) + 1;
+      return acc;
+    }, {});
+  };
+
+  const getFontSizeForType = (type) => {
+    if (type.length <= 6) return "14px";
+    if (type.length <= 9) return "12px";
+    return "10px";
+  };
+return (
+  <div
+    ref={containerRef}
+    style={{
+      width: "100%",
+      height: "100%",
+      overflowY: "auto",
+      scrollbarWidth: "none",       // Firefox
+      msOverflowStyle: "none",      // IE 10+
+      fontFamily: "'Fredoka One', cursive",
+      color: "#212121",
+      padding: "10px",
+      boxSizing: "border-box",
+    }}
+  >
+    <style>{`
+      div::-webkit-scrollbar {
+        display: none;
+      }
+    `}</style>
+    
       {/* Card Image */}
       <div style={{ display: "flex", justifyContent: "center" }}>
         <a
@@ -48,19 +80,13 @@ export default function CardsDisplay({ pokemonJson, currentCardIndex }) {
           <img
             src={card.imageUrl}
             alt={card.name}
-            style={{ height: "265px", width: "220px", cursor: "pointer" }}
+            style={{ height: "255px", width: "210px", cursor: "pointer" }}
           />
         </a>
       </div>
 
       {/* Game Info */}
-      <div
-        style={{
-          marginTop: "10px",
-          fontSize: "14px",
-          textAlign: "center",
-        }}
-      >
+      <div style={{ marginTop: "10px", fontSize: "14px", textAlign: "center" }}>
         {/* HP and Types */}
         <div style={{ marginBottom: "8px" }}>
           <strong>HP:</strong> {card.hp}
@@ -108,6 +134,7 @@ export default function CardsDisplay({ pokemonJson, currentCardIndex }) {
 
           {card.attacks.map((attack, i) => {
             const attackType = getAttackType(attack.cost);
+            const costCounts = getCostCounts(attack.cost || []);
             return (
               <div
                 key={i}
@@ -120,11 +147,13 @@ export default function CardsDisplay({ pokemonJson, currentCardIndex }) {
                   textAlign: "left",
                 }}
               >
+                {/* Attack name + type */}
                 <div
                   style={{
                     display: "flex",
                     justifyContent: "space-between",
                     alignItems: "center",
+                    marginBottom: "8px",
                   }}
                 >
                   <span
@@ -137,6 +166,7 @@ export default function CardsDisplay({ pokemonJson, currentCardIndex }) {
                   >
                     {attack.name}
                   </span>
+
                   <span
                     style={{
                       backgroundColor: typeColors[attackType] || "#999",
@@ -153,9 +183,12 @@ export default function CardsDisplay({ pokemonJson, currentCardIndex }) {
                     {attackType}
                   </span>
                 </div>
+
+                {/* Description */}
                 <p
                   style={{
-                    marginTop: "10px",
+                    marginTop: "4px",
+                    marginBottom: "12px",
                     fontSize: "14px",
                     color: "#444",
                     whiteSpace: "pre-wrap",
@@ -163,6 +196,59 @@ export default function CardsDisplay({ pokemonJson, currentCardIndex }) {
                 >
                   {attack.text}
                 </p>
+
+                {/* Damage on left and Cost badges on right */}
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                    gap: "10px",
+                    fontWeight: "700",
+                    fontSize: "14px",
+                    color: "#333",
+                    userSelect: "none",
+                  }}
+                >
+                  {/* Damage */}
+                  <div>Damage: {attack.damage ? attack.damage : "-"}</div>
+
+                  {/* Cost label + badges */}
+                  <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+                    <div style={{ fontWeight: "700", userSelect: "none" }}>Cost:</div>
+                    {Object.entries(costCounts).map(([type, count]) => (
+                      <span
+                        key={type}
+                        style={{
+                          backgroundColor: typeColors[type] || "#999",
+                          color: "#fff",
+                          borderRadius: "8px",
+                          fontWeight: "bold",
+                          userSelect: "none",
+                          display: "flex",
+                          justifyContent: "center",
+                          alignItems: "center",
+                          width: "60px",
+                          height: "28px",
+                          padding: "0 8px",
+                          fontSize:
+                            type.length <= 6
+                              ? "14px"
+                              : type.length <= 9
+                              ? "12px"
+                              : "10px",
+                          whiteSpace: "nowrap",
+                          overflow: "hidden",
+                          textOverflow: "ellipsis",
+                        }}
+                        title={`${count}x ${type} energy`}
+                      >
+                        {count > 1 ? `${count}x ` : ""}
+                        {type}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </div>
             );
           })}
