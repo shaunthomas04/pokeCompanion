@@ -28,6 +28,7 @@ def get_pokemon_soup(pokemonUrl):
 
     return BeautifulSoup(response.content, 'html.parser')
 
+# Function to get the pokemonData key in the main object
 def get_pokemon_data(pokemonSoup):
     # Initialize a dictionary to store Pokémon data
     pokemonDataDict = {}
@@ -138,9 +139,9 @@ def get_pokemon_data(pokemonSoup):
         pokemonDataDict["localNumbers"] = localNumbers
 
 
-
-
-
+    # get training and breeding data
+    pokemonDataDict["training"] = get_training_data(pokemonSoup)
+    pokemonDataDict["breeding"] = get_breeding_data(pokemonSoup)
 
 
 
@@ -148,7 +149,185 @@ def get_pokemon_data(pokemonSoup):
 
     return pokemonDataDict
 
+# function to get the training data info
+def get_training_data(pokemonSoup):
+     # Initialize a dictionary to store Pokémon training data
+    training = {}
+
+    # get ev yield
+    ev_yield_th_tag = pokemonSoup.find('th', string="EV yield")
+    if ev_yield_th_tag:
+        ev_yield_td_tag = ev_yield_th_tag.find_next_sibling('td')
+        if ev_yield_td_tag:
+            training["evYield"] = ev_yield_td_tag.get_text(strip=True)
+        else:
+            training["evYield"] = None
+
+    # get catch rate
+    catch_rate_th_tag = pokemonSoup.find('th', string="Catch rate")
+    if catch_rate_th_tag:
+        catch_rate_td_tag = catch_rate_th_tag.find_next_sibling('td')
+        if catch_rate_td_tag:
+            training["catchRate"] = catch_rate_td_tag.get_text(strip=True)
+        else:
+            training["catchRate"] = None
+
+    # get friendship
+    for th in pokemonSoup.find_all('th'):
+        if "Friendship" in th.get_text():
+            friendship_td_tag = th.find_next_sibling('td')
+            if friendship_td_tag:
+                # Get only the number before any <small> tag or parentheses
+                number = friendship_td_tag.find(text=True, recursive=False)
+                training["baseFriendship"] = number.strip() if number else None
+            else:
+                training["baseFriendship"] = None
+            break
+
+    # get catch rate
+    base_exp_th_tag = pokemonSoup.find('th', string="Base Exp.")
+    if base_exp_th_tag:
+        base_exp_td_tag = base_exp_th_tag.find_next_sibling('td')
+        if base_exp_td_tag:
+            training["baseExp"] = base_exp_td_tag.get_text(strip=True)
+        else:
+            training["baseExp"] = None
+
+    # get Growth Rate	
+    growth_rate_th_tag = pokemonSoup.find('th', string="Growth Rate")
+    if growth_rate_th_tag:
+        growth_rate_td_tag = growth_rate_th_tag.find_next_sibling('td')
+        if growth_rate_td_tag:
+            training["growthRate"] = growth_rate_td_tag.get_text(strip=True)
+        else:
+            training["growthRate"] = None
+
+    return training
+
+# function to get the breeding data info
+def get_breeding_data(pokemonSoup):
+    breeding = {}
+
+    # Find the breeding section table
+    breeding_table = pokemonSoup.find("h2", string="Breeding")
+    if not breeding_table:
+        return breeding
+
+    breeding_section = breeding_table.find_next("table", class_="vitals-table")
+    if not breeding_section:
+        return breeding
+
+    for row in breeding_section.find_all("tr"):
+        th = row.find("th")
+        td = row.find("td")
+
+        if not th or not td:
+            continue
+
+        th_text = th.get_text(strip=True)
+
+        # Egg Groups
+        if "Egg Groups" in th_text:
+            egg_groups = [a.get_text(strip=True) for a in td.find_all("a")]
+            breeding["eggGroups"] = egg_groups
+
+        # Gender Ratio
+        elif "Gender" in th_text:
+            male_span = td.find("span", class_="text-blue")
+            female_span = td.find("span", class_="text-pink")
+            male = male_span.get_text(strip=True).replace(" male", "") if male_span else None
+            female = female_span.get_text(strip=True).replace(" female", "") if female_span else None
+            breeding["genderRatio"] = {
+                "male": male,
+                "female": female
+            }
+
+        # Egg Cycles and Steps
+        elif "Egg cycles" in th_text or "Egg Cycles" in th_text:
+            cycles_text = td.find(text=True, recursive=False)
+            small_tag = td.find("small")
+            steps_text = small_tag.get_text(strip=True) if small_tag else None
+
+            if steps_text and steps_text.startswith("(") and steps_text.endswith(")"):
+                steps_text = steps_text[1:-1]  # Remove the parentheses
+
+            breeding["eggCycles"] = int(cycles_text.strip()) if cycles_text else None
+            breeding["steps"] = steps_text
+
+    return breeding
+
+# function to get base stats
+def get_base_stats(pokemonSoup):
+    baseStats = {}
+
+    # Find the Base stats <h2> section
+    base_stats_h2_tag = pokemonSoup.find('h2', string="Base stats")
+    base_stats_div = base_stats_h2_tag.find_next("div", class_="resp-scroll") if base_stats_h2_tag else None
+    stats_table = base_stats_div.find("table") if base_stats_div else None
+
+    if not stats_table:
+        return baseStats
+
+    # Mapping for consistent keys
+    stat_name_map = {
+        "HP": "hp",
+        "Attack": "attack",
+        "Defense": "defense",
+        "Sp. Atk": "spAtk",
+        "Sp. Def": "spDef",
+        "Speed": "speed",
+        "Total": "total"
+    }
+
+    # Parse <tbody> rows
+    for row in stats_table.select("tbody tr"):
+        th = row.find("th")
+        if not th:
+            continue
+
+        stat_name = th.get_text(strip=True)
+        key = stat_name_map.get(stat_name)
+        if not key:
+            continue
+
+        tds = row.find_all("td", class_="cell-num")
+        if len(tds) >= 3:
+            base = int(tds[0].get_text(strip=True))
+            min_val = int(tds[1].get_text(strip=True))
+            max_val = int(tds[2].get_text(strip=True))
+            baseStats[key] = {
+                "base": base,
+                "min": min_val,
+                "max": max_val
+            }
+
+    # Get total from <tfoot>
+    tfoot_row = stats_table.find("tfoot").find("tr") if stats_table.find("tfoot") else None
+    if tfoot_row:
+        total_td = tfoot_row.find("td", class_="cell-total")
+        if total_td:
+            baseStats["total"] = int(total_td.get_text(strip=True))
+
+    return baseStats
+
+
+
+
+
+
+
+
+# function to get whole pokemon item
+def get_pokemon_object(pokemonSoup):
+    pokemonInfo = {}
+
+    pokemonInfo['pokemonData'] = get_pokemon_data(pokemonSoup)
+    pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
+
+    return pokemonInfo
+
 # print(json.dumps(get_pokemon_data("https://pokemondb.net/pokedex/charizard"), ensure_ascii=False, indent=4))
 pokemonUrl = "https://pokemondb.net/pokedex/charizard"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
-print(json.dumps(get_pokemon_data(pokemonSoup), indent=4))
+# print(get_base_stats(pokemonSoup))
+print(json.dumps(get_pokemon_object(pokemonSoup), indent=4))
