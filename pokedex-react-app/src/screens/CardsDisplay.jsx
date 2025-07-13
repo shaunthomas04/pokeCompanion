@@ -304,6 +304,61 @@ return (
           </div>
         )}
       </div>
+
+      {/* Collector Info Section */}
+        <div
+        style={{
+            marginTop: "20px",
+            padding: "16px",
+            borderRadius: "10px",
+            backgroundColor: "#e0f5ff",
+            boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
+        }}
+        >
+        <div
+            style={{
+            fontSize: "18px",
+            fontWeight: "900",
+            marginBottom: "10px",
+            textAlign: "center",
+            }}
+        >
+            Collector Info
+        </div>
+
+        <div style={{ marginBottom: "6px" }}>
+            <strong>Set:</strong> {card.set.name}
+        </div>
+
+        <div style={{ marginBottom: "6px" }}>
+            <strong>Series:</strong> {card.set.series}
+        </div>
+
+        <div style={{ marginBottom: "6px" }}>
+            <strong>Release Date:</strong> {card.set.releaseDate}
+        </div>
+
+        <div style={{ marginBottom: "10px" }}>
+            <strong>Artist:</strong> {card.artist}
+        </div>
+
+        {card.flavorText && (
+            <div
+            style={{
+                fontStyle: "italic",
+                color: "#333",
+                backgroundColor: "#fefefe",
+                padding: "10px",
+                borderRadius: "6px",
+                fontSize: "14px",
+                lineHeight: "1.4",
+                boxShadow: "inset 0 0 3px rgba(0,0,0,0.05)",
+            }}
+            >
+            “{card.flavorText}”
+            </div>
+        )}
+        </div>
     </div>
   );
 }
