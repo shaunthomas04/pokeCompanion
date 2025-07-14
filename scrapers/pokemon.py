@@ -364,7 +364,59 @@ def get_entries_data(pokemonSoup):
 
     return entries
 
+# function that gets all of the locations
+def get_locations_data(pokemonSoup):
+    where_to_find_h2 = pokemonSoup.find('h2', string=lambda text: text and "Where to find" in text)
+    if not where_to_find_h2:
+        return []
 
+    locations_div = where_to_find_h2.find_next("div", class_="resp-scroll")
+    if not locations_div:
+        return []
+
+    locations_data = []
+
+    def is_route_number(loc):
+        # Remove commas and spaces to check numeric
+        cleaned = loc.replace(",", "").strip()
+        return cleaned.isdigit()
+
+    for tr in locations_div.find_all("tr"):
+        th = tr.find("th")
+        td = tr.find("td")
+        if not th or not td:
+            continue
+
+        game_names = [span.get_text(strip=True) for span in th.find_all("span", class_="igame")]
+
+        location_links = td.find_all("a")
+        locations = [link.get_text(strip=True) for link in location_links]
+
+        if locations:
+            # Prepend "Route " to all locations that are numeric after cleaning commas and spaces
+            locations = [f"Route {loc.strip()}" if is_route_number(loc) else loc for loc in locations]
+
+            # Check if this looks like evolution links
+            small_tag = td.find("small")
+            if small_tag and "evolve" in small_tag.get_text(strip=True).lower():
+                locations = [f"Evolve {'/'.join(locations)}"]
+
+        else:
+            small_tag = td.find("small")
+            if small_tag:
+                loc_text = small_tag.get_text(strip=True)
+                locations = [loc_text] if loc_text else []
+            else:
+                loc_text = td.get_text(strip=True)
+                locations = [loc_text] if loc_text else []
+
+        for game in game_names:
+            locations_data.append({
+                "game": game,
+                "locations": locations
+            })
+
+    return locations_data
 
 
 
@@ -381,11 +433,14 @@ def get_pokemon_object(pokemonSoup):
     pokemonInfo['pokemonData'] = get_pokemon_data(pokemonSoup)
     pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
     pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
+    pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
 
     return pokemonInfo
 
-# print(json.dumps(get_pokemon_data("https://pokemondb.net/pokedex/charizard"), ensure_ascii=False, indent=4))
-pokemonUrl = "https://pokemondb.net/pokedex/charizard"
+# pokemonUrl = "https://pokemondb.net/pokedex/charizard"
+pokemonUrl = "https://pokemondb.net/pokedex/pikachu"
+
 pokemonSoup = get_pokemon_soup(pokemonUrl)
+# print(json.dumps(get_locations_data(pokemonSoup), indent=4))
 
 print(json.dumps(get_pokemon_object(pokemonSoup), indent=4))
