@@ -1,6 +1,11 @@
 import requests
 from bs4 import BeautifulSoup, NavigableString
 import json
+import os
+import time
+import math
+from dotenv import load_dotenv
+load_dotenv()
 
 def get_pokemon_urls():
     baseUrl = "https://pokemondb.net/pokedex/national"
@@ -418,29 +423,99 @@ def get_locations_data(pokemonSoup):
 
     return locations_data
 
+# Function to get all the cards for a pokemon
+def get_all_cards_for_pokemon(pokemon_name):
+    base_url = "https://api.pokemontcg.io/v2/cards"
+    headers = {
+        "X-Api-Key": os.getenv("TCG_API_KEY"),
+    }
 
+    # Get total number of cards first (pageSize=1 to get count)
+    params = {
+        "q": f'name:"{pokemon_name}"',
+        "pageSize": 1,
+        "page": 1,
+    }
+    response = requests.get(base_url, headers=headers, params=params)
+    response.raise_for_status()
+    total_count = response.json().get("totalCount", 0)
 
+    if total_count == 0:
+        print(f"No cards found for Pokémon: {pokemon_name}")
+        return []
 
+    total_pages = math.ceil(total_count / 250)
+    print(f"Fetching {total_count} cards for '{pokemon_name}' across {total_pages} pages...")
 
+    all_cards = []
 
+    for page in range(1, total_pages + 1):
+        params = {
+            "q": f'name:"{pokemon_name}"',
+            "pageSize": 250,
+            "page": page,
+        }
+        print(f"Requesting page {page}...")
+        page_response = requests.get(base_url, headers=headers, params=params)
+        page_response.raise_for_status()
+        cards = page_response.json().get("data", [])
 
+        for card in cards:
+            trimmed_card = {
+                "id": card.get("id"),
+                "name": card.get("name"),
+                "hp": card.get("hp"),
+                "types": card.get("types", []),
+                "subtypes": card.get("subtypes", []),
+                "evolvesTo": card.get("evolvesTo", []),
+                "attacks": card.get("attacks", []),
+                "weaknesses": card.get("weaknesses", []),
+                "retreatCost": card.get("retreatCost", []),
+                "set": card.get("set", {}),
+                "number": card.get("number"),
+                "rarity": card.get("rarity"),
+                "artist": card.get("artist"),
+                "flavorText": card.get("flavorText"),
+                "imageUrl": card.get("images", {}).get("large"),
+                "market": {
+                    "trendPrice": card.get("cardmarket", {}).get("prices", {}).get("trendPrice"),
+                    "url": f"https://prices.pokemontcg.io/cardmarket/{card.get('id')}"
+                }
+            }
+            all_cards.append(trimmed_card)
+
+        # Wait between requests except after last page
+        if page < total_pages:
+            print("Waiting 60 seconds to avoid rate limiting...")
+            time.sleep(60)
+
+    return all_cards
 
 
 # function to get whole pokemon item
-def get_pokemon_object(pokemonSoup):
+def get_pokemon_object(pokemonSoup, pokemonName):
     pokemonInfo = {}
 
     pokemonInfo['pokemonData'] = get_pokemon_data(pokemonSoup)
     pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
     pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
     pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
+    pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
 
     return pokemonInfo
 
-# pokemonUrl = "https://pokemondb.net/pokedex/charizard"
-pokemonUrl = "https://pokemondb.net/pokedex/pikachu"
+# function to save data as a json locally
+def save_data_locally(pokemonObject, pokemonName):
+     # Save to local JSON file
+    output_dir = f"scrapers/data/{pokemonName}"
+    os.makedirs(output_dir, exist_ok=True)
+    output_path = f"{output_dir}/cards.json"
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(pokemonObject, f, ensure_ascii=False, indent=2)
 
+
+pokemonName = "greninja"
+pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
-# print(json.dumps(get_locations_data(pokemonSoup), indent=4))
-
-print(json.dumps(get_pokemon_object(pokemonSoup), indent=4))
+pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
+save_data_locally(pokemonObject, pokemonName)
