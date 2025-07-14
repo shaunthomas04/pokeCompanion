@@ -507,9 +507,9 @@ def get_pokemon_object(pokemonSoup, pokemonName):
 # function to save data as a json locally
 def save_data_locally(pokemonObject, pokemonName):
      # Save to local JSON file
-    output_dir = f"scrapers/data/{pokemonName}"
+    output_dir = f"scrapers/data"
     os.makedirs(output_dir, exist_ok=True)
-    output_path = f"{output_dir}/cards.json"
+    output_path = f"{output_dir}/{pokemonName}.json"
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(pokemonObject, f, ensure_ascii=False, indent=2)
 
