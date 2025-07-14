@@ -311,6 +311,63 @@ def get_base_stats(pokemonSoup):
     return baseStats
 
 
+# function to get the entries from all the games of the pokemon
+def get_entries_data(pokemonSoup):
+    start_h2 = pokemonSoup.find('h2', string="Pokédex entries")
+    end_h2 = start_h2.find_next('h2') if start_h2 else None
+    if not start_h2 or not end_h2:
+        return None
+
+    # Extract HTML between the two <h2> tags
+    collected_html = []
+    for sibling in start_h2.find_next_siblings():
+        if sibling == end_h2:
+            break
+        collected_html.append(str(sibling))
+
+    sub_soup = BeautifulSoup(''.join(collected_html), 'html.parser')
+
+    entries = {}
+    base_name = pokemonSoup.find("h1").get_text(strip=True).lower()
+
+    for h3 in sub_soup.find_all("h3"):
+        variant_name = h3.get_text(strip=True)
+        div = h3.find_next_sibling("div", class_="resp-scroll")
+        if not div:
+            continue
+
+        for tr in div.find_all("tr"):
+            th = tr.find("th")
+            td = tr.find("td")
+            if not th or not td:
+                continue
+
+            description = td.get_text(strip=True)
+            game_names = [span.get_text(strip=True).lower().replace(" ", "-") for span in th.find_all("span")]
+
+            for game in game_names:
+                # Format variant
+                if variant_name.lower() != base_name:
+                    entry_text = f"{description} ({variant_name})"
+                else:
+                    entry_text = description
+
+                # Handle duplicates
+                if game not in entries:
+                    entries[game] = entry_text
+                else:
+                    if isinstance(entries[game], list):
+                        entries[game].append(entry_text)
+                    else:
+                        if entries[game] != entry_text:
+                            entries[game] = [entries[game], entry_text]
+
+    return entries
+
+
+
+
+
 
 
 
@@ -323,11 +380,12 @@ def get_pokemon_object(pokemonSoup):
 
     pokemonInfo['pokemonData'] = get_pokemon_data(pokemonSoup)
     pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
+    pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
 
     return pokemonInfo
 
 # print(json.dumps(get_pokemon_data("https://pokemondb.net/pokedex/charizard"), ensure_ascii=False, indent=4))
 pokemonUrl = "https://pokemondb.net/pokedex/charizard"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
-# print(get_base_stats(pokemonSoup))
+
 print(json.dumps(get_pokemon_object(pokemonSoup), indent=4))
