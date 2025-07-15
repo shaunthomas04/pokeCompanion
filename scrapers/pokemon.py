@@ -315,6 +315,65 @@ def get_base_stats(pokemonSoup):
 
     return baseStats
 
+# function to get defense
+def get_defense_data(pokemonSoup):
+    # container for the defense data
+    abilities = {}
+
+    type_defense_h2_tag = pokemonSoup.find('h2', string="Type defenses")
+    abilities_defense_container = type_defense_h2_tag.find_next("div", class_="tabset-typedefcol sv-tabs-wrapper")
+
+    # use selenium for multiple defenses
+    if abilities_defense_container:
+        print("we need to use selenium")
+    
+    # use regular beautiful soup for singular defense
+    else:
+        tr_tags_list = type_defense_h2_tag.find_all_next("tr", limit=4)
+        if tr_tags_list:
+            
+            default = {"type_effectiveness": {}}
+            
+            nor_to_gro = tr_tags_list[1]
+            fly_to_fai = tr_tags_list[3]
+
+            for td_tag in nor_to_gro.find_all('td'):
+                specific_type = td_tag.get('title').split()[0]
+                type_effectiveness = td_tag.get_text()
+
+                if type_effectiveness == "":
+                    type_effectiveness = 1
+                if type_effectiveness == "½":
+                    type_effectiveness = 0.5
+                if type_effectiveness == "¼":
+                    type_effectiveness = 0.25
+
+                default["type_effectiveness"][specific_type] = type_effectiveness
+
+            for td_tag in fly_to_fai.find_all('td'):
+                specific_type = td_tag.get('title').split()[0]
+                type_effectiveness = td_tag.get_text()
+
+                if type_effectiveness == "":
+                    type_effectiveness = 1
+                if type_effectiveness == "½":
+                    type_effectiveness = 0.5
+                if type_effectiveness == "¼":
+                    type_effectiveness = 0.25
+
+                default["type_effectiveness"][specific_type] = type_effectiveness
+
+            abilities["default"] = default
+    
+    return abilities                    
+
+        
+        
+        
+
+
+
+
 
 # function to get the entries from all the games of the pokemon
 def get_entries_data(pokemonSoup):
@@ -500,7 +559,8 @@ def get_pokemon_object(pokemonSoup, pokemonName):
     pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
     pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
     pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
-    pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
+    # Comment out for now to save resquests
+    # pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
 
     return pokemonInfo
 
@@ -514,8 +574,9 @@ def save_data_locally(pokemonObject, pokemonName):
         json.dump(pokemonObject, f, ensure_ascii=False, indent=2)
 
 
-pokemonName = "greninja"
+pokemonName = "charizard"
 pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
-pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
-save_data_locally(pokemonObject, pokemonName)
+print(json.dumps(get_defense_data(pokemonSoup), indent=4))
+# pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
+# save_data_locally(pokemonObject, pokemonName)

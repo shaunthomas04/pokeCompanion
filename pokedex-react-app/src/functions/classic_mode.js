@@ -69,7 +69,6 @@ Pikachu is popularly known as the mascot of the Pokémon franchise and one of Ni
   },
 
   typeDefenses: {
-    "types": ["Electric"],
     "abilities": {
       "static_ability": {
         "type_effectiveness": {
