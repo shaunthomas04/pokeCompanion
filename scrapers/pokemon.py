@@ -44,6 +44,31 @@ def get_pokemon_soup(pokemonUrl):
 
     return BeautifulSoup(response.content, 'html.parser')
 
+# Funciton to get the pokemon description
+def get_pokemon_description(pokemonName):
+    # Fetch the HTML content of the Pokémon page from bulbapedia
+    bulbapedia_url = f"https://bulbapedia.bulbagarden.net/wiki/{pokemonName}_(Pok%C3%A9mon)"
+    response = requests.get(bulbapedia_url)
+    if response.status_code != 200:
+        return None
+    
+    description = ""
+
+    soup = BeautifulSoup(response.content, 'html.parser')
+    first_p_tag = soup.find_all('p')
+    description += first_p_tag[0].get_text()
+
+    biology_h2 = soup.find("h2", string=lambda t: t and "Biology" in t)
+    if biology_h2:
+        next_sibling = biology_h2.find_next_sibling()
+        while next_sibling and next_sibling.name != "p":
+            next_sibling = next_sibling.find_next_sibling()
+        if next_sibling and next_sibling.name == "p":
+            biology_paragraph = next_sibling.get_text()
+            description = f"{description}{biology_paragraph}"
+
+    return description
+
 # Function to get the pokemonData key in the main object
 def get_pokemon_data(pokemonSoup):
     # Initialize a dictionary to store Pokémon data
@@ -642,14 +667,19 @@ def get_all_cards_for_pokemon(pokemon_name):
 def get_pokemon_object(pokemonSoup, pokemonName):
     pokemonInfo = {}
     pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
+    
+    pokemonInfo['name'] = pokemonName.strip().capitalize()
+    pokemonInfo['description'] = get_pokemon_description(pokemonName)
     pokemonInfo['pokemonData'] = get_pokemon_data(pokemonSoup)
     pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
     pokemonInfo['typeDefenses'] = get_defense_data(pokemonSoup, pokemonUrl)
+    # work on evolution key
     pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
+    # work on movesLearnt key
     pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
     # Comment out for now to save resquests
     # pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
-
+    # work on sprites key
     return pokemonInfo
 
 # function to save data as a json locally
@@ -663,7 +693,7 @@ def save_data_locally(pokemonObject, pokemonName):
 
 
 
-pokemonName = "snorlax"
+pokemonName = "pikachu"
 pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
 pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
