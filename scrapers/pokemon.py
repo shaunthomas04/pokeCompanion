@@ -4,6 +4,17 @@ import json
 import os
 import time
 import math
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+from webdriver_manager.chrome import ChromeDriverManager
+from selenium.webdriver.chrome.options import Options
+import time
+import requests
+from bs4 import BeautifulSoup, NavigableString
+import json
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -316,7 +327,7 @@ def get_base_stats(pokemonSoup):
     return baseStats
 
 # function to get defense
-def get_defense_data(pokemonSoup):
+def get_defense_data(pokemonSoup, url):
     # container for the defense data
     abilities = {}
 
@@ -325,8 +336,14 @@ def get_defense_data(pokemonSoup):
 
     # use selenium for multiple defenses
     if abilities_defense_container:
-        print("we need to use selenium")
-    
+        
+        for a_tag in abilities_defense_container.find_all('a', class_=lambda c: c and 'sv-tabs-tab' in c and 'text-small' in c):
+            # abilities_defense_modifiers.append(a_tag.get_text().strip())
+            
+            ability_text = a_tag.get_text().strip()
+            updated_html = get_multiple_ability_defenses(url, ability_text)
+            abilities[ability_text.lower().strip().replace(" ", "_")] = updated_html
+   
     # use regular beautiful soup for singular defense
     else:
         tr_tags_list = type_defense_h2_tag.find_all_next("tr", limit=4)
@@ -365,16 +382,86 @@ def get_defense_data(pokemonSoup):
 
             abilities["default"] = default
     
-    return abilities                    
+    # why did i model the data like this?
+    return {"abilities": abilities}                    
 
+#Helper function to get multipls defenses from abilites using selenium  
+def get_multiple_ability_defenses(url, text):
+    print(f"starting {text}")
+    
+    options = Options()
+    options.add_argument("--headless")  # run without GUI
+    options.add_argument("--disable-gpu")
+    options.add_argument("--no-sandbox")
+    options.add_argument("--disable-dev-shm-usage")
+    options.add_argument("--log-level=3")  # suppress logs
+
+    # Create Chrome driver with service and options
+    driver = webdriver.Chrome(
+        service=Service(ChromeDriverManager().install()),
+        options=options
+    )
+    driver.get(url)
+
+    try:
+        wait = WebDriverWait(driver, 7)
+
+        # Find <a> tag with exact visible text
+        link = wait.until(EC.element_to_be_clickable((By.LINK_TEXT, text)))
+        link.click()
+
+        print(f"Clicked <a> with text: {text}")
+        time.sleep(3)
+        print("finished sleep")
+
+        soup = BeautifulSoup(driver.page_source, 'html.parser')  # parse with BeautifulSoup
+        type_defense_h2_tag = soup.find('h2', string="Type defenses")
+        tr_tags_list = type_defense_h2_tag.find_all_next("tr", limit=4)
+        if tr_tags_list:
+            
+            type_effectiveness_dict = {"type_effectiveness": {}}
+            
+            nor_to_gro = tr_tags_list[1]
+            fly_to_fai = tr_tags_list[3]
+
+            for td_tag in nor_to_gro.find_all('td'):
+                specific_type = td_tag.get('title').split()[0]
+                type_effectiveness = td_tag.get_text()
+
+                if type_effectiveness == "":
+                    type_effectiveness = 1
+                if type_effectiveness == "½":
+                    type_effectiveness = 0.5
+                if type_effectiveness == "¼":
+                    type_effectiveness = 0.25
+
+                type_effectiveness_dict["type_effectiveness"][specific_type] = type_effectiveness
+
+            for td_tag in fly_to_fai.find_all('td'):
+                specific_type = td_tag.get('title').split()[0]
+                type_effectiveness = td_tag.get_text()
+
+                if type_effectiveness == "":
+                    type_effectiveness = 1
+                if type_effectiveness == "½":
+                    type_effectiveness = 0.5
+                if type_effectiveness == "¼":
+                    type_effectiveness = 0.25
+
+                type_effectiveness_dict["type_effectiveness"][specific_type] = type_effectiveness
+
+    
+        # return the abilitiy defense data
+        print(f"Finished {text}")
+        return type_effectiveness_dict
+
+    except Exception as e:
+        print(f"Failed to get info for {text} ability")
+        print(f"Error: {e}")
+
+    finally:
+        driver.quit()
         
-        
-        
-
-
-
-
-
 # function to get the entries from all the games of the pokemon
 def get_entries_data(pokemonSoup):
     start_h2 = pokemonSoup.find('h2', string="Pokédex entries")
@@ -554,9 +641,10 @@ def get_all_cards_for_pokemon(pokemon_name):
 # function to get whole pokemon item
 def get_pokemon_object(pokemonSoup, pokemonName):
     pokemonInfo = {}
-
+    pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
     pokemonInfo['pokemonData'] = get_pokemon_data(pokemonSoup)
     pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
+    pokemonInfo['typeDefenses'] = get_defense_data(pokemonSoup, pokemonUrl)
     pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
     pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
     # Comment out for now to save resquests
@@ -574,9 +662,9 @@ def save_data_locally(pokemonObject, pokemonName):
         json.dump(pokemonObject, f, ensure_ascii=False, indent=2)
 
 
-pokemonName = "charizard"
+
+pokemonName = "snorlax"
 pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
-print(json.dumps(get_defense_data(pokemonSoup), indent=4))
-# pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
-# save_data_locally(pokemonObject, pokemonName)
+pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
+save_data_locally(pokemonObject, pokemonName)
