@@ -662,6 +662,7 @@ def get_all_cards_for_pokemon(pokemon_name):
 
     return all_cards
 
+# helper function to get all the moves from a page source
 def get_html_moves(movesSoup):
     movesDict = {}
 
@@ -698,6 +699,7 @@ def get_html_moves(movesSoup):
 
     return movesDict
 
+# gets all the moves for a pokemon
 def get_all_moves(pokemonSoup):
     all_moves = []
     
@@ -720,6 +722,7 @@ def get_all_moves(pokemonSoup):
 
     print(all_moves)
 
+# helper function that gets selenium scraper for each individual game moves
 def get_game_html_for_href(url, text):
     print(f"starting {text}")
     
@@ -759,7 +762,18 @@ def get_game_html_for_href(url, text):
     finally:
         driver.quit()
 
+# function to get the links for the sprites
+def get_sprite_links(pokemon):
+    url = f"https://bulbapedia.bulbagarden.net/wiki/{pokemon}_(Pok%C3%A9mon)#Sprites"
+    response = requests.get(url)
+    soup = BeautifulSoup(response.text, "html.parser")
+    
+    sprites_h3_tag = soup.find('h3', string="Sprites")
+    sprites_table = sprites_h3_tag.find_next('table')
+    image_tags = sprites_table.find_all('img')
+    image_srcs = [img['src'] for img in image_tags if img.get('src')]
 
+    return image_srcs
 
 
 # function to get whole pokemon item
@@ -778,7 +792,7 @@ def get_pokemon_object(pokemonSoup, pokemonName):
     pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
     # Comment out for now to save resquests
     # pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
-    # work on sprites key
+    pokemonInfo['sprites'] = get_sprite_links(pokemonName)
     return pokemonInfo
 
 # function to save data as a json locally
