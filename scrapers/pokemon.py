@@ -788,10 +788,11 @@ def get_pokemon_object(pokemonSoup, pokemonName):
     pokemonInfo['typeDefenses'] = get_defense_data(pokemonSoup, pokemonUrl)
     # work on evolution key
     pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
-    # work on movesLearnt key
+    # moves learnt needs to still be worked on
+    # pokemonInfo['movesLearnt'] = get_all_moves(pokemonSoup) 
     pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
     # Comment out for now to save resquests
-    # pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
+    pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
     pokemonInfo['sprites'] = get_sprite_links(pokemonName)
     return pokemonInfo
 
@@ -806,7 +807,7 @@ def save_data_locally(pokemonObject, pokemonName):
 
 
 
-pokemonName = "pikachu"
+pokemonName = "greninja"
 pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
 pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)

@@ -4,8 +4,7 @@ import { convertSpritesToList } from "../functions/classic_mode";
 
 export default function SpritesDisplay({ pokemonJson, currentSpriteIndex }) {
   const sprites = pokemonJson.sprites;
-  const spriteList = convertSpritesToList(sprites);
-  const currentSprite = spriteList[currentSpriteIndex];
+  const currentSprite = sprites[currentSpriteIndex];
 
   return (
     <div
@@ -16,50 +15,37 @@ export default function SpritesDisplay({ pokemonJson, currentSpriteIndex }) {
         flexDirection: "column",
         alignItems: "center",
         justifyContent: "center",
-        padding: "0", // remove extra padding
+        padding: "0",
         boxSizing: "border-box",
-        overflow: "hidden", // prevent scrollbars
+        overflow: "hidden",
       }}
     >
-      {/* Cropped Sprite */}
+      {/* Cropped Sprite with Border */}
       <div
         style={{
           width: "250px",
-          height: "250px", // slightly smaller to fit caption
+          height: "250px",
           overflow: "hidden",
           display: "flex",
           justifyContent: "center",
           alignItems: "center",
+          border: "3px solid #999",
+          borderRadius: "12px",
+          backgroundColor: "#f5f5f5",
         }}
       >
         <img
-          src={currentSprite.url}
-          alt={currentSprite.alt || "Pokémon sprite"}
+          src={currentSprite}
+          alt="Pokémon sprite"
           style={{
             height: "240px",
             width: "auto",
-            marginTop: "-10px", // cropped up slightly
+            marginTop: "-10px",
             marginLeft: "-5px",
             display: "block",
           }}
         />
       </div>
-
-      {/* Caption */}
-      <h1
-        style={{
-          fontSize: "30px",
-          fontFamily: "'Fredoka One', cursive",
-          color: "#212121",
-          fontWeight: "900",
-          textAlign: "center",
-          marginTop: "2px",     // reduced spacing
-          marginBottom: "0px",
-        }}
-      >
-        {currentSprite.isShiny ? "Shiny " : ""}
-        {genToFullName(currentSprite.generation)}
-      </h1>
     </div>
   );
 }

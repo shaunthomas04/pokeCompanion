@@ -38,7 +38,7 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
   const ScreenComponent = screenComponents[currentScreen] || SpritesDisplay;
 
   // get the sprite image data from the pokemonJson
-  const totalSprites = Object.keys(pokemonJson.sprites.normal).length + Object.keys(pokemonJson.sprites.shiny).length;
+  const totalSprites = pokemonJson["sprites"].length;
   const [currentIndexSprites, setCurrentIndexSprites] = useState(0);
 
   // get the card data from the pokemonJson

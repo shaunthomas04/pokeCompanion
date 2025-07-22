@@ -312,17 +312,12 @@ cards: [
 ]
 ,
 
-  sprites: {
-    normal: {
-      gen1: "https://img.pokemondb.net/sprites/red-blue/normal/pikachu.png",
-      gen2: "https://img.pokemondb.net/sprites/silver/normal/pikachu.png",
-      gen6: "https://img.pokemondb.net/sprites/x-y/normal/pikachu-f.png"
-    },
-    shiny: {
-      gen2: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/25.png",
-      gen6: "https://img.pokemondb.net/sprites/x-y/shiny/pikachu-f.png"
-    },
-  },
+  sprites: ["https://img.pokemondb.net/sprites/red-blue/normal/pikachu.png", "https://img.pokemondb.net/sprites/silver/normal/pikachu.png", "https://img.pokemondb.net/sprites/x-y/normal/pikachu-f.png", "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/25.png","https://img.pokemondb.net/sprites/x-y/shiny/pikachu-f.png"]
+  
+  
+  
+  
+  
 };
 
 // Function to convert sprite data into a list format
