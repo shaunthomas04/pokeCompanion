@@ -447,10 +447,13 @@ const greninjaJson = {
     }
   },
   "pokedexEntries": {
-    "x": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
-    "omega-ruby": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+    "x": ["It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.", 
+      "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water."],
+    
+    
+      "omega-ruby": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
     "y": "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.",
-    "alpha-sapphire": "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water."
+    "alpha-sapphire": "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.",
   },
   "locations": [
     {

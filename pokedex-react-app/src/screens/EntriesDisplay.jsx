@@ -190,7 +190,43 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
               overflowY: "auto",
             }}
           >
-            {entries[selectedCategory]}
+            {Array.isArray(entries[selectedCategory]) ? (() => {
+              // Group entries by variant name (extracted from parentheses)
+              const groups = {};
+
+              entries[selectedCategory].forEach(text => {
+                const variantMatch = text.match(/\(([^)]+)\)$/); // match text inside last ()
+                const variant = variantMatch ? variantMatch[1] : null;
+                const cleanText = variantMatch ? text.replace(/\s*\([^)]+\)$/, "") : text;
+
+                if (!groups[variant || ""]) groups[variant || ""] = [];
+                groups[variant || ""].push(cleanText);
+              });
+
+              return Object.entries(groups).map(([variant, texts], i) => (
+                <div key={i} style={{ marginBottom: "20px", textAlign: "center" }}>
+                  {variant && (
+                    <h3
+                      style={{
+                        marginBottom: "12px",
+                        fontWeight: "bold",
+                        textTransform: "capitalize",
+                        color: "#444",
+                      }}
+                    >
+                      {variant}
+                    </h3>
+                  )}
+                  {texts.map((text, idx) => (
+                    <p key={idx} style={{ marginBottom: "8px", textAlign: "center" }}>
+                      {text}
+                    </p>
+                  ))}
+                </div>
+              ));
+            })() : (
+              <p>{entries[selectedCategory]}</p>
+            )}
           </div>
         </>
       )}
