@@ -337,4 +337,2614 @@ function convertSpritesToList(sprites) {
     return spriteList;
 }
 
-export { pikachuJson, convertSpritesToList };
+
+
+
+const greninjaJson = {
+  "evolution" : "0",
+  "name": "Greninja",
+  "description": "Greninja (Japanese: ゲッコウガ Gekkouga) is a dual-type Water/Dark Pokémon introduced in Generation VI.\nGreninja is a bipedal, frog-like Pokémon. It is mostly dark blue with a yellow chest, a white triangular marking over each eye, a light blue four-pointed star on each thigh, and yellow on the lower half of its face. It has red eyes with white pupils and its mouth is hidden behind a large, pink tongue that wraps around its neck and extends outward behind its head. Running down the middle of its head is a fin-like extension, and there is a similar fin on each side of its head. Light blue webbing connects its head fins. There is a large, white bubble-like bump on each elbow and knee. Its back feet have two toes, while its front feet have three toes. Each digit has a bulbous tip and yellow webbing.\n",
+  "pokemonData": {
+    "nationalNumber": "0658",
+    "type": [
+      "Water",
+      "Dark"
+    ],
+    "species": "Ninja Pokémon",
+    "url": "https://img.pokemondb.net/artwork/greninja.jpg",
+    "height": "1.5 m (4′11″)",
+    "weight": "1.5 m (4′11″)",
+    "abilities": [
+      {
+        "name": "Torrent",
+        "hidden": false
+      },
+      {
+        "name": "Protean",
+        "hidden": true
+      }
+    ],
+    "localNumbers": {
+      "X/Y — Central Kalos": "0009",
+      "The Indigo Disk": "0217"
+    },
+    "training": {
+      "evYield": "3 Speed",
+      "catchRate": "45(5.9% with PokéBall, full HP)",
+      "baseFriendship": "50",
+      "baseExp": "265",
+      "growthRate": "Medium Slow"
+    },
+    "breeding": {
+      "eggGroups": [
+        "Water 1"
+      ],
+      "genderRatio": {
+        "male": "87.5%",
+        "female": "12.5%"
+      },
+      "eggCycles": 20,
+      "steps": "4,884–5,140 steps"
+    }
+  },
+  "baseStats": {
+    "hp": {
+      "base": 72,
+      "min": 254,
+      "max": 348
+    },
+    "attack": {
+      "base": 95,
+      "min": 175,
+      "max": 317
+    },
+    "defense": {
+      "base": 67,
+      "min": 125,
+      "max": 256
+    },
+    "spAtk": {
+      "base": 103,
+      "min": 189,
+      "max": 335
+    },
+    "spDef": {
+      "base": 71,
+      "min": 132,
+      "max": 265
+    },
+    "speed": {
+      "base": 122,
+      "min": 224,
+      "max": 377
+    },
+    "total": 530
+  },
+  "typeDefenses": {
+    "abilities": {
+      "default": {
+        "type_effectiveness": {
+          "Normal": 1,
+          "Fire": 0.5,
+          "Water": 0.5,
+          "Electric": "2",
+          "Grass": "2",
+          "Ice": 0.5,
+          "Fighting": "2",
+          "Poison": 1,
+          "Ground": 1,
+          "Flying": 1,
+          "Psychic": "0",
+          "Bug": "2",
+          "Rock": 1,
+          "Ghost": 0.5,
+          "Dragon": 1,
+          "Dark": 0.5,
+          "Steel": 0.5,
+          "Fairy": "2"
+        }
+      }
+    }
+  },
+  "pokedexEntries": {
+    "x": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+    "omega-ruby": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+    "y": "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.",
+    "alpha-sapphire": "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water."
+  },
+  "locations": [
+    {
+      "game": "X",
+      "locations": [
+        "Evolve Froakie/Frogadier"
+      ]
+    },
+    {
+      "game": "Y",
+      "locations": [
+        "Evolve Froakie/Frogadier"
+      ]
+    },
+    {
+      "game": "Omega Ruby",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Alpha Sapphire",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Sun",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Moon",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Ultra Sun",
+      "locations": [
+        "Poni Wilds"
+      ]
+    },
+    {
+      "game": "Ultra Moon",
+      "locations": [
+        "Poni Wilds"
+      ]
+    },
+    {
+      "game": "Let's Go Pikachu",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Let's Go Eevee",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Sword",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Shield",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Brilliant Diamond",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Shining Pearl",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Legends: Arceus",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Scarlet",
+      "locations": [
+        "Location data not yet available"
+      ]
+    },
+    {
+      "game": "Violet",
+      "locations": [
+        "Location data not yet available"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "det1-9",
+      "name": "Greninja",
+      "hp": "140",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Furious Shurikens",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "This attack does 50 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "det1",
+        "name": "Detective Pikachu",
+        "series": "Sun & Moon",
+        "printedTotal": 18,
+        "total": 18,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "DET",
+        "releaseDate": "2019/04/05",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/det1/symbol.png",
+          "logo": "https://images.pokemontcg.io/det1/logo.png"
+        }
+      },
+      "number": "9",
+      "rarity": "Rare Ultra",
+      "artist": "MPC Film",
+      "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+      "imageUrl": "https://images.pokemontcg.io/det1/9_hires.png",
+      "market": {
+        "trendPrice": 6.04,
+        "url": "https://prices.pokemontcg.io/cardmarket/det1-9"
+      }
+    },
+    {
+      "id": "xy0-14",
+      "name": "Greninja",
+      "hp": "140",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Mat Block",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Flip a coin. If heads, discard an Energy attached to your opponent's Active Pokémon."
+        },
+        {
+          "name": "Aqua Edge",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "xy0",
+        "name": "Kalos Starter Set",
+        "series": "XY",
+        "printedTotal": 39,
+        "total": 39,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "KSS",
+        "releaseDate": "2013/11/08",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xy0/symbol.png",
+          "logo": "https://images.pokemontcg.io/xy0/logo.png"
+        }
+      },
+      "number": "14",
+      "rarity": null,
+      "artist": "5ban Graphics",
+      "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+      "imageUrl": "https://images.pokemontcg.io/xy0/14_hires.png",
+      "market": {
+        "trendPrice": 2.43,
+        "url": "https://prices.pokemontcg.io/cardmarket/xy0-14"
+      }
+    },
+    {
+      "id": "xyp-XY20",
+      "name": "Greninja-EX",
+      "hp": "170",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Sharpshooting",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 30 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Aqua Blast",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "Discard 1 Water Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "xyp",
+        "name": "XY Black Star Promos",
+        "series": "XY",
+        "printedTotal": 211,
+        "total": 216,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-XY",
+        "releaseDate": "2013/10/12",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xyp/symbol.png",
+          "logo": "https://images.pokemontcg.io/xyp/logo.png"
+        }
+      },
+      "number": "XY20",
+      "rarity": "Promo",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/xyp/XY20_hires.png",
+      "market": {
+        "trendPrice": 4.78,
+        "url": "https://prices.pokemontcg.io/cardmarket/xyp-XY20"
+      }
+    },
+    {
+      "id": "sm6-24",
+      "name": "Greninja-GX",
+      "hp": "230",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Haze Slash",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "110",
+          "text": "You may shuffle this Pokémon and all cards attached to it into your deck."
+        },
+        {
+          "name": "Shadowy Hunter-GX",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 130 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm6",
+        "name": "Forbidden Light",
+        "series": "Sun & Moon",
+        "printedTotal": 131,
+        "total": 150,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "FLI",
+        "releaseDate": "2018/05/04",
+        "updatedAt": "2019/02/19 23:25:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm6/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm6/logo.png"
+        }
+      },
+      "number": "24",
+      "rarity": "Rare Holo GX",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm6/24_hires.png",
+      "market": {
+        "trendPrice": 5.8,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm6-24"
+      }
+    },
+    {
+      "id": "xyp-XY24",
+      "name": "Greninja",
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Shadow Bullet",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60",
+          "text": "This attack does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "xyp",
+        "name": "XY Black Star Promos",
+        "series": "XY",
+        "printedTotal": 211,
+        "total": 216,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-XY",
+        "releaseDate": "2013/10/12",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xyp/symbol.png",
+          "logo": "https://images.pokemontcg.io/xyp/logo.png"
+        }
+      },
+      "number": "XY24",
+      "rarity": "Promo",
+      "artist": "Akira Komayama",
+      "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+      "imageUrl": "https://images.pokemontcg.io/xyp/XY24_hires.png",
+      "market": {
+        "trendPrice": 26.43,
+        "url": "https://prices.pokemontcg.io/cardmarket/xyp-XY24"
+      }
+    },
+    {
+      "id": "xy1-41",
+      "name": "Greninja",
+      "hp": "130",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Mist Slash",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "50",
+          "text": "This attack's damage isn't affected by Weakness, Resistance, or any other effects on your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "xy1",
+        "name": "XY",
+        "series": "XY",
+        "printedTotal": 146,
+        "total": 146,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "XY",
+        "releaseDate": "2014/02/05",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xy1/symbol.png",
+          "logo": "https://images.pokemontcg.io/xy1/logo.png"
+        }
+      },
+      "number": "41",
+      "rarity": "Rare Holo",
+      "artist": "5ban Graphics",
+      "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+      "imageUrl": "https://images.pokemontcg.io/xy1/41_hires.png",
+      "market": {
+        "trendPrice": 1.67,
+        "url": "https://prices.pokemontcg.io/cardmarket/xy1-41"
+      }
+    },
+    {
+      "id": "xy9-40",
+      "name": "Greninja",
+      "hp": "130",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Shadow Stitching",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "40",
+          "text": "Until the end of your opponent's next turn, each Pokémon your opponent has in play, in his or her hand, and in his or her discard pile has no Abilities. (This includes cards that come into play on that turn.)"
+        },
+        {
+          "name": "Moonlight Slash",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "60+",
+          "text": "You may return a Water Energy from this Pokémon to your hand. If you do, this attack does 20 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [],
+      "set": {
+        "id": "xy9",
+        "name": "BREAKpoint",
+        "series": "XY",
+        "printedTotal": 122,
+        "total": 126,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "BKP",
+        "releaseDate": "2016/02/03",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xy9/symbol.png",
+          "logo": "https://images.pokemontcg.io/xy9/logo.png"
+        }
+      },
+      "number": "40",
+      "rarity": "Rare",
+      "artist": "Naoki Saito",
+      "flavorText": "It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.",
+      "imageUrl": "https://images.pokemontcg.io/xy9/40_hires.png",
+      "market": {
+        "trendPrice": 16.2,
+        "url": "https://prices.pokemontcg.io/cardmarket/xy9-40"
+      }
+    },
+    {
+      "id": "xy9-41",
+      "name": "Greninja BREAK",
+      "hp": "170",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "BREAK"
+      ],
+      "evolvesTo": [],
+      "attacks": [],
+      "weaknesses": [],
+      "retreatCost": [],
+      "set": {
+        "id": "xy9",
+        "name": "BREAKpoint",
+        "series": "XY",
+        "printedTotal": 122,
+        "total": 126,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "BKP",
+        "releaseDate": "2016/02/03",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xy9/symbol.png",
+          "logo": "https://images.pokemontcg.io/xy9/logo.png"
+        }
+      },
+      "number": "41",
+      "rarity": "Rare BREAK",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/xy9/41_hires.png",
+      "market": {
+        "trendPrice": 8.09,
+        "url": "https://prices.pokemontcg.io/cardmarket/xy9-41"
+      }
+    },
+    {
+      "id": "sma-SV56",
+      "name": "Greninja-GX",
+      "hp": "230",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Haze Slash",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "110",
+          "text": "You may shuffle this Pokémon and all cards attached to it into your deck."
+        },
+        {
+          "name": "Shadowy Hunter-GX",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 130 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sma",
+        "name": "Hidden Fates Shiny Vault",
+        "series": "Sun & Moon",
+        "printedTotal": 94,
+        "total": 94,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2019/08/23",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sma/symbol.png",
+          "logo": "https://images.pokemontcg.io/sma/logo.png"
+        }
+      },
+      "number": "SV56",
+      "rarity": "Rare Shiny GX",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sma/SV56_hires.png",
+      "market": {
+        "trendPrice": 43.86,
+        "url": "https://prices.pokemontcg.io/cardmarket/sma-SV56"
+      }
+    },
+    {
+      "id": "sm10-107",
+      "name": "Greninja & Zoroark-GX",
+      "hp": "250",
+      "types": [
+        "Darkness"
+      ],
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Dark Pulse",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30+",
+          "text": "This attack does 30 more damage times the amount of Darkness Energy attached to all of your Pokémon."
+        },
+        {
+          "name": "Dark Union-GX",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Put 2 in any combination of Darkness Pokémon-GX and Darkness Pokémon-EX from your discard pile onto your Bench. If this Pokémon has at least 1 extra Energy attached to it (in addition to this attack's cost), attach 2 Energy cards from your discard pile to each Pokémon that you put onto your Bench in this way. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm10",
+        "name": "Unbroken Bonds",
+        "series": "Sun & Moon",
+        "printedTotal": 214,
+        "total": 234,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "UNB",
+        "releaseDate": "2019/05/03",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm10/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm10/logo.png"
+        }
+      },
+      "number": "107",
+      "rarity": "Rare Holo GX",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm10/107_hires.png",
+      "market": {
+        "trendPrice": 27.24,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm10-107"
+      }
+    },
+    {
+      "id": "sm10-117",
+      "name": "Greninja",
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Bring Down",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "The Pokémon that has the least HP remaining, except for this Pokémon, is Knocked Out. (If multiple Pokémon are tied, choose one.)"
+        },
+        {
+          "name": "Mist Slash",
+          "cost": [
+            "Darkness",
+            "Darkness"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "70",
+          "text": "This attack's damage isn't affected by Weakness, Resistance, or any other effects on your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [],
+      "set": {
+        "id": "sm10",
+        "name": "Unbroken Bonds",
+        "series": "Sun & Moon",
+        "printedTotal": 214,
+        "total": 234,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "UNB",
+        "releaseDate": "2019/05/03",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm10/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm10/logo.png"
+        }
+      },
+      "number": "117",
+      "rarity": "Rare Holo",
+      "artist": "Yusuke Ohmura",
+      "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+      "imageUrl": "https://images.pokemontcg.io/sm10/117_hires.png",
+      "market": {
+        "trendPrice": 3.28,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm10-117"
+      }
+    },
+    {
+      "id": "sm6-120",
+      "name": "Greninja-GX",
+      "hp": "230",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Haze Slash",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "110",
+          "text": "You may shuffle this Pokémon and all cards attached to it into your deck."
+        },
+        {
+          "name": "Shadowy Hunter-GX",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 130 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm6",
+        "name": "Forbidden Light",
+        "series": "Sun & Moon",
+        "printedTotal": 131,
+        "total": 150,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "FLI",
+        "releaseDate": "2018/05/04",
+        "updatedAt": "2019/02/19 23:25:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm6/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm6/logo.png"
+        }
+      },
+      "number": "120",
+      "rarity": "Rare Ultra",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm6/120_hires.png",
+      "market": {
+        "trendPrice": 14.37,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm6-120"
+      }
+    },
+    {
+      "id": "xyp-XY133",
+      "name": "Ash-Greninja-EX",
+      "hp": "170",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic",
+        "EX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Dancing Shuriken",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Flip 3 coins. This attack does 20 damage times the number of heads to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Ninja Blade",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "130",
+          "text": "This Pokémon can't use Ninja Blade during your next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "xyp",
+        "name": "XY Black Star Promos",
+        "series": "XY",
+        "printedTotal": 211,
+        "total": 216,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-XY",
+        "releaseDate": "2013/10/12",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xyp/symbol.png",
+          "logo": "https://images.pokemontcg.io/xyp/logo.png"
+        }
+      },
+      "number": "XY133",
+      "rarity": "Promo",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/xyp/XY133_hires.png",
+      "market": {
+        "trendPrice": 20.16,
+        "url": "https://prices.pokemontcg.io/cardmarket/xyp-XY133"
+      }
+    },
+    {
+      "id": "sm6-133",
+      "name": "Greninja-GX",
+      "hp": "230",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Haze Slash",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "110",
+          "text": "You may shuffle this Pokémon and all cards attached to it into your deck."
+        },
+        {
+          "name": "Shadowy Hunter-GX",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 130 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm6",
+        "name": "Forbidden Light",
+        "series": "Sun & Moon",
+        "printedTotal": 131,
+        "total": 150,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "FLI",
+        "releaseDate": "2018/05/04",
+        "updatedAt": "2019/02/19 23:25:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm6/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm6/logo.png"
+        }
+      },
+      "number": "133",
+      "rarity": "Rare Rainbow",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm6/133_hires.png",
+      "market": {
+        "trendPrice": 52.14,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm6-133"
+      }
+    },
+    {
+      "id": "xyp-XY162",
+      "name": "Greninja",
+      "hp": "130",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Aqua Shower",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 20 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Dual Cut",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "60×",
+          "text": "Flip 2 coins. This attack does 60 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "xyp",
+        "name": "XY Black Star Promos",
+        "series": "XY",
+        "printedTotal": 211,
+        "total": 216,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-XY",
+        "releaseDate": "2013/10/12",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xyp/symbol.png",
+          "logo": "https://images.pokemontcg.io/xyp/logo.png"
+        }
+      },
+      "number": "XY162",
+      "rarity": "Promo",
+      "artist": "Sanosuke Sakuma",
+      "flavorText": "It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.",
+      "imageUrl": "https://images.pokemontcg.io/xyp/XY162_hires.png",
+      "market": {
+        "trendPrice": 2.28,
+        "url": "https://prices.pokemontcg.io/cardmarket/xyp-XY162"
+      }
+    },
+    {
+      "id": "smp-SM197",
+      "name": "Greninja-GX",
+      "hp": "230",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Mist Slash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "130",
+          "text": "This attack's damage isn't affected by Weakness, Resistance, or any other effects on your opponent's Active Pokémon."
+        },
+        {
+          "name": "Dark Mist-GX",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Put 1 of your opponent's Benched Pokémon and all cards attached to it into your opponent's hand. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "smp",
+        "name": "SM Black Star Promos",
+        "series": "Sun & Moon",
+        "printedTotal": 248,
+        "total": 250,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SM",
+        "releaseDate": "2017/02/03",
+        "updatedAt": "2020/05/01 16:06:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/smp/symbol.png",
+          "logo": "https://images.pokemontcg.io/smp/logo.png"
+        }
+      },
+      "number": "SM197",
+      "rarity": "Promo",
+      "artist": "MPC Film",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/smp/SM197_hires.png",
+      "market": {
+        "trendPrice": 7.3,
+        "url": "https://prices.pokemontcg.io/cardmarket/smp-SM197"
+      }
+    },
+    {
+      "id": "sm10-200",
+      "name": "Greninja & Zoroark-GX",
+      "hp": "250",
+      "types": [
+        "Darkness"
+      ],
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Dark Pulse",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30+",
+          "text": "This attack does 30 more damage times the amount of Darkness Energy attached to all of your Pokémon."
+        },
+        {
+          "name": "Dark Union-GX",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Put 2 in any combination of Darkness Pokémon-GX and Darkness Pokémon-EX from your discard pile onto your Bench. If this Pokémon has at least 1 extra Energy attached to it (in addition to this attack's cost), attach 2 Energy cards from your discard pile to each Pokémon that you put onto your Bench in this way. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm10",
+        "name": "Unbroken Bonds",
+        "series": "Sun & Moon",
+        "printedTotal": 214,
+        "total": 234,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "UNB",
+        "releaseDate": "2019/05/03",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm10/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm10/logo.png"
+        }
+      },
+      "number": "200",
+      "rarity": "Rare Ultra",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm10/200_hires.png",
+      "market": {
+        "trendPrice": 25.99,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm10-200"
+      }
+    },
+    {
+      "id": "sm10-201",
+      "name": "Greninja & Zoroark-GX",
+      "hp": "250",
+      "types": [
+        "Darkness"
+      ],
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Dark Pulse",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30+",
+          "text": "This attack does 30 more damage times the amount of Darkness Energy attached to all of your Pokémon."
+        },
+        {
+          "name": "Dark Union-GX",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Put 2 in any combination of Darkness Pokémon-GX and Darkness Pokémon-EX from your discard pile onto your Bench. If this Pokémon has at least 1 extra Energy attached to it (in addition to this attack's cost), attach 2 Energy cards from your discard pile to each Pokémon that you put onto your Bench in this way. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm10",
+        "name": "Unbroken Bonds",
+        "series": "Sun & Moon",
+        "printedTotal": 214,
+        "total": 234,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "UNB",
+        "releaseDate": "2019/05/03",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm10/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm10/logo.png"
+        }
+      },
+      "number": "201",
+      "rarity": "Rare Ultra",
+      "artist": "kodama",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm10/201_hires.png",
+      "market": {
+        "trendPrice": 137.11,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm10-201"
+      }
+    },
+    {
+      "id": "sm10-222",
+      "name": "Greninja & Zoroark-GX",
+      "hp": "250",
+      "types": [
+        "Darkness"
+      ],
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Dark Pulse",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30+",
+          "text": "This attack does 30 more damage times the amount of Darkness Energy attached to all of your Pokémon."
+        },
+        {
+          "name": "Dark Union-GX",
+          "cost": [
+            "Darkness",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "",
+          "text": "Put 2 in any combination of Darkness Pokémon-GX and Darkness Pokémon-EX from your discard pile onto your Bench. If this Pokémon has at least 1 extra Energy attached to it (in addition to this attack's cost), attach 2 Energy cards from your discard pile to each Pokémon that you put onto your Bench in this way. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Fighting",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm10",
+        "name": "Unbroken Bonds",
+        "series": "Sun & Moon",
+        "printedTotal": 214,
+        "total": 234,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "UNB",
+        "releaseDate": "2019/05/03",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm10/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm10/logo.png"
+        }
+      },
+      "number": "222",
+      "rarity": "Rare Rainbow",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm10/222_hires.png",
+      "market": {
+        "trendPrice": 34.05,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm10-222"
+      }
+    },
+    {
+      "id": "swsh8-73",
+      "name": "Greninja V",
+      "hp": "210",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic",
+        "V"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Water Drip",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": ""
+        },
+        {
+          "name": "Dancing Shuriken",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80×",
+          "text": "Flip 3 coins. This attack does 80 damage for each heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "swsh8",
+        "name": "Fusion Strike",
+        "series": "Sword & Shield",
+        "printedTotal": 264,
+        "total": 284,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "FST",
+        "releaseDate": "2021/11/12",
+        "updatedAt": "2021/11/12 07:32:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swsh8/symbol.png",
+          "logo": "https://images.pokemontcg.io/swsh8/logo.png"
+        }
+      },
+      "number": "73",
+      "rarity": "Rare Holo V",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/swsh8/73_hires.png",
+      "market": {
+        "trendPrice": 1.33,
+        "url": "https://prices.pokemontcg.io/cardmarket/swsh8-73"
+      }
+    },
+    {
+      "id": "swshp-SWSH144",
+      "name": "Greninja ★",
+      "hp": "130",
+      "types": [
+        "Darkness"
+      ],
+      "subtypes": [
+        "Basic",
+        "Star"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Mist Slash",
+          "cost": [
+            "Darkness",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100",
+          "text": "This attack's damage isn't affected by Weakness or Resistance, or by any effects on your opponent's Active Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "swshp",
+        "name": "SWSH Black Star Promos",
+        "series": "Sword & Shield",
+        "printedTotal": 307,
+        "total": 304,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SW",
+        "releaseDate": "2019/11/15",
+        "updatedAt": "2022/07/23 20:15:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swshp/symbol.png",
+          "logo": "https://images.pokemontcg.io/swshp/logo.png"
+        }
+      },
+      "number": "SWSH144",
+      "rarity": "Promo",
+      "artist": "Masakazu Fukuda",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/swshp/SWSH144_hires.png",
+      "market": {
+        "trendPrice": 21.66,
+        "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH144"
+      }
+    },
+    {
+      "id": "swshp-SWSH155",
+      "name": "Greninja V-UNION",
+      "hp": "300",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "V-UNION"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Union Gain",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach up to 2 Water Energy cards from your discard pile to this Pokémon."
+        },
+        {
+          "name": "Aqua Edge",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "130",
+          "text": ""
+        },
+        {
+          "name": "Twister Shuriken",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 100 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Waterfall Blind",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "swshp",
+        "name": "SWSH Black Star Promos",
+        "series": "Sword & Shield",
+        "printedTotal": 307,
+        "total": 304,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SW",
+        "releaseDate": "2019/11/15",
+        "updatedAt": "2022/07/23 20:15:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swshp/symbol.png",
+          "logo": "https://images.pokemontcg.io/swshp/logo.png"
+        }
+      },
+      "number": "SWSH155",
+      "rarity": "Promo",
+      "artist": "Shin Nagasawa",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/swshp/SWSH155_hires.png",
+      "market": {
+        "trendPrice": 4.06,
+        "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH155"
+      }
+    },
+    {
+      "id": "swshp-SWSH156",
+      "name": "Greninja V-UNION",
+      "hp": "300",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "V-UNION"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Union Gain",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach up to 2 Water Energy cards from your discard pile to this Pokémon."
+        },
+        {
+          "name": "Aqua Edge",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "130",
+          "text": ""
+        },
+        {
+          "name": "Twister Shuriken",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 100 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Waterfall Blind",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "swshp",
+        "name": "SWSH Black Star Promos",
+        "series": "Sword & Shield",
+        "printedTotal": 307,
+        "total": 304,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SW",
+        "releaseDate": "2019/11/15",
+        "updatedAt": "2022/07/23 20:15:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swshp/symbol.png",
+          "logo": "https://images.pokemontcg.io/swshp/logo.png"
+        }
+      },
+      "number": "SWSH156",
+      "rarity": "Promo",
+      "artist": "Shin Nagasawa",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/swshp/SWSH156_hires.png",
+      "market": {
+        "trendPrice": 2.6,
+        "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH156"
+      }
+    },
+    {
+      "id": "swshp-SWSH157",
+      "name": "Greninja V-UNION",
+      "hp": "300",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "V-UNION"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Union Gain",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach up to 2 Water Energy cards from your discard pile to this Pokémon."
+        },
+        {
+          "name": "Aqua Edge",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "130",
+          "text": ""
+        },
+        {
+          "name": "Twister Shuriken",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 100 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Waterfall Blind",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "swshp",
+        "name": "SWSH Black Star Promos",
+        "series": "Sword & Shield",
+        "printedTotal": 307,
+        "total": 304,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SW",
+        "releaseDate": "2019/11/15",
+        "updatedAt": "2022/07/23 20:15:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swshp/symbol.png",
+          "logo": "https://images.pokemontcg.io/swshp/logo.png"
+        }
+      },
+      "number": "SWSH157",
+      "rarity": "Promo",
+      "artist": "Shin Nagasawa",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/swshp/SWSH157_hires.png",
+      "market": {
+        "trendPrice": 2.99,
+        "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH157"
+      }
+    },
+    {
+      "id": "swshp-SWSH158",
+      "name": "Greninja V-UNION",
+      "hp": "300",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "V-UNION"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Union Gain",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach up to 2 Water Energy cards from your discard pile to this Pokémon."
+        },
+        {
+          "name": "Aqua Edge",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "130",
+          "text": ""
+        },
+        {
+          "name": "Twister Shuriken",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "This attack does 100 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Waterfall Blind",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "180",
+          "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "swshp",
+        "name": "SWSH Black Star Promos",
+        "series": "Sword & Shield",
+        "printedTotal": 307,
+        "total": 304,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SW",
+        "releaseDate": "2019/11/15",
+        "updatedAt": "2022/07/23 20:15:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swshp/symbol.png",
+          "logo": "https://images.pokemontcg.io/swshp/logo.png"
+        }
+      },
+      "number": "SWSH158",
+      "rarity": "Promo",
+      "artist": "Shin Nagasawa",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/swshp/SWSH158_hires.png",
+      "market": {
+        "trendPrice": 2.6,
+        "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH158"
+      }
+    },
+    {
+      "id": "swsh10-46",
+      "name": "Radiant Greninja",
+      "hp": "130",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic",
+        "Radiant"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Moonlight Shuriken",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "Discard 2 Energy from this Pokémon. This attack does 90 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "swsh10",
+        "name": "Astral Radiance",
+        "series": "Sword & Shield",
+        "printedTotal": 189,
+        "total": 216,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "ASR",
+        "releaseDate": "2022/05/27",
+        "updatedAt": "2022/05/27 09:45:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swsh10/symbol.png",
+          "logo": "https://images.pokemontcg.io/swsh10/logo.png"
+        }
+      },
+      "number": "46",
+      "rarity": "Radiant Rare",
+      "artist": "Souichirou Gunjima",
+      "flavorText": "It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.",
+      "imageUrl": "https://images.pokemontcg.io/swsh10/46_hires.png",
+      "market": {
+        "trendPrice": 1.05,
+        "url": "https://prices.pokemontcg.io/cardmarket/swsh10-46"
+      }
+    },
+    {
+      "id": "swshp-SWSH305",
+      "name": "Greninja",
+      "hp": "140",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Coordinated Shuriken",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "120",
+          "text": "This attack also does 10 damage to 3 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "swshp",
+        "name": "SWSH Black Star Promos",
+        "series": "Sword & Shield",
+        "printedTotal": 307,
+        "total": 304,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SW",
+        "releaseDate": "2019/11/15",
+        "updatedAt": "2022/07/23 20:15:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swshp/symbol.png",
+          "logo": "https://images.pokemontcg.io/swshp/logo.png"
+        }
+      },
+      "number": "SWSH305",
+      "rarity": "Promo",
+      "artist": "Taiga Kasai",
+      "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+      "imageUrl": "https://images.pokemontcg.io/swshp/SWSH305_hires.png",
+      "market": {
+        "trendPrice": 44.55,
+        "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH305"
+      }
+    },
+    {
+      "id": "svp-54",
+      "name": "Greninja ex",
+      "hp": "300",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Stealthy Shuriken",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 40 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Torrential Slash",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120+",
+          "text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 120 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "svp",
+        "name": "Scarlet & Violet Black Star Promos",
+        "series": "Scarlet & Violet",
+        "printedTotal": 215,
+        "total": 196,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SV",
+        "releaseDate": "2023/01/01",
+        "updatedAt": "2024/11/09 13:20:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/svp/symbol.png",
+          "logo": "https://images.pokemontcg.io/svp/logo.png"
+        }
+      },
+      "number": "54",
+      "rarity": "Promo",
+      "artist": "takuyoa",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/svp/54_hires.png",
+      "market": {
+        "trendPrice": 3.43,
+        "url": "https://prices.pokemontcg.io/cardmarket/svp-54"
+      }
+    },
+    {
+      "id": "sv6-106",
+      "name": "Greninja ex",
+      "hp": "310",
+      "types": [
+        "Fighting"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Shinobi Blade",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "170",
+          "text": "You may search your deck for a card and put it into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Mirage Barrage",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "Discard 2 Energy from this Pokémon. This attack does 120 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv6",
+        "name": "Twilight Masquerade",
+        "series": "Scarlet & Violet",
+        "printedTotal": 167,
+        "total": 226,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "TWM",
+        "releaseDate": "2024/05/24",
+        "updatedAt": "2024/05/23 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv6/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv6/logo.png"
+        }
+      },
+      "number": "106",
+      "rarity": "Double Rare",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sv6/106_hires.png",
+      "market": {
+        "trendPrice": 0.91,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv6-106"
+      }
+    },
+    {
+      "id": "sv6-198",
+      "name": "Greninja ex",
+      "hp": "310",
+      "types": [
+        "Fighting"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Shinobi Blade",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "170",
+          "text": "You may search your deck for a card and put it into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Mirage Barrage",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "Discard 2 Energy from this Pokémon. This attack does 120 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv6",
+        "name": "Twilight Masquerade",
+        "series": "Scarlet & Violet",
+        "printedTotal": 167,
+        "total": 226,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "TWM",
+        "releaseDate": "2024/05/24",
+        "updatedAt": "2024/05/23 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv6/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv6/logo.png"
+        }
+      },
+      "number": "198",
+      "rarity": "Ultra Rare",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sv6/198_hires.png",
+      "market": {
+        "trendPrice": 4.1,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv6-198"
+      }
+    },
+    {
+      "id": "sv6-214",
+      "name": "Greninja ex",
+      "hp": "310",
+      "types": [
+        "Fighting"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "Tera",
+        "ex"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Shinobi Blade",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "170",
+          "text": "You may search your deck for a card and put it into your hand. Then, shuffle your deck."
+        },
+        {
+          "name": "Mirage Barrage",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "",
+          "text": "Discard 2 Energy from this Pokémon. This attack does 120 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Psychic",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv6",
+        "name": "Twilight Masquerade",
+        "series": "Scarlet & Violet",
+        "printedTotal": 167,
+        "total": 226,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "TWM",
+        "releaseDate": "2024/05/24",
+        "updatedAt": "2024/05/23 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv6/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv6/logo.png"
+        }
+      },
+      "number": "214",
+      "rarity": "Special Illustration Rare",
+      "artist": "akagi",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sv6/214_hires.png",
+      "market": {
+        "trendPrice": 179.98,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv6-214"
+      }
+    },
+    {
+      "id": "sv7-41",
+      "name": "Greninja ex",
+      "hp": "300",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Shifting Shuriken",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "100+",
+          "text": "Flip a coin. If heads, this attack does 100 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv7",
+        "name": "Stellar Crown",
+        "series": "Scarlet & Violet",
+        "printedTotal": 142,
+        "total": 175,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "SCR",
+        "releaseDate": "2024/09/13",
+        "updatedAt": "2024/09/13 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv7/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv7/logo.png"
+        }
+      },
+      "number": "41",
+      "rarity": "Double Rare",
+      "artist": null,
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sv7/41_hires.png",
+      "market": {
+        "trendPrice": 0.77,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv7-41"
+      }
+    },
+    {
+      "id": "svp-132",
+      "name": "Greninja ex",
+      "hp": "300",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Stealthy Shuriken",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 40 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Torrential Slash",
+          "cost": [
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "120+",
+          "text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 120 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "svp",
+        "name": "Scarlet & Violet Black Star Promos",
+        "series": "Scarlet & Violet",
+        "printedTotal": 215,
+        "total": 196,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SV",
+        "releaseDate": "2023/01/01",
+        "updatedAt": "2024/11/09 13:20:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/svp/symbol.png",
+          "logo": "https://images.pokemontcg.io/svp/logo.png"
+        }
+      },
+      "number": "132",
+      "rarity": "Promo",
+      "artist": "SIE NANAHARA",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/svp/132_hires.png",
+      "market": {
+        "trendPrice": 22.28,
+        "url": "https://prices.pokemontcg.io/cardmarket/svp-132"
+      }
+    }
+  ],
+  "sprites": [
+    "https://archives.bulbagarden.net/media/upload/b/b8/Spr_6x_658.png",
+    "https://archives.bulbagarden.net/media/upload/8/88/Spr_b_6x_658.png",
+    "https://archives.bulbagarden.net/media/upload/b/b8/Spr_6x_658.png",
+    "https://archives.bulbagarden.net/media/upload/8/88/Spr_b_6x_658.png",
+    "https://archives.bulbagarden.net/media/upload/4/41/Spr_6x_658_s.png",
+    "https://archives.bulbagarden.net/media/upload/4/4c/Spr_b_6x_658_s.png",
+    "https://archives.bulbagarden.net/media/upload/4/41/Spr_6x_658_s.png",
+    "https://archives.bulbagarden.net/media/upload/4/4c/Spr_b_6x_658_s.png",
+    "https://archives.bulbagarden.net/media/upload/f/f3/Spr_7s_658.png",
+    "https://archives.bulbagarden.net/media/upload/b/b0/Spr_b_7s_658.png",
+    "https://archives.bulbagarden.net/media/upload/f/f3/Spr_7s_658.png",
+    "https://archives.bulbagarden.net/media/upload/b/b0/Spr_b_7s_658.png",
+    "https://archives.bulbagarden.net/media/upload/f/ff/Spr_7s_658A.png",
+    "https://archives.bulbagarden.net/media/upload/3/39/Spr_b_7s_658A.png",
+    "https://archives.bulbagarden.net/media/upload/f/ff/Spr_7s_658A.png",
+    "https://archives.bulbagarden.net/media/upload/3/39/Spr_b_7s_658A.png",
+    "https://archives.bulbagarden.net/media/upload/8/82/Spr_7s_658_s.png",
+    "https://archives.bulbagarden.net/media/upload/a/a4/Spr_b_7s_658_s.png",
+    "https://archives.bulbagarden.net/media/upload/8/82/Spr_7s_658_s.png",
+    "https://archives.bulbagarden.net/media/upload/a/a4/Spr_b_7s_658_s.png",
+    "https://archives.bulbagarden.net/media/upload/8/8d/Spr_7s_658A_s.png",
+    "https://archives.bulbagarden.net/media/upload/3/33/Spr_b_7s_658A_s.png",
+    "https://archives.bulbagarden.net/media/upload/8/8d/Spr_7s_658A_s.png",
+    "https://archives.bulbagarden.net/media/upload/3/33/Spr_b_7s_658A_s.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/0/0d/HOME0658.png/200px-HOME0658.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/1/1b/HOME0658_s.png/200px-HOME0658_s.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/1/12/HOME0658A.png/200px-HOME0658A.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/0/09/HOME0658A_s.png/200px-HOME0658A_s.png"
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+export { pikachuJson, convertSpritesToList, greninjaJson };

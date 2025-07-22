@@ -489,10 +489,16 @@ def get_multiple_ability_defenses(url, text):
         
 # function to get the entries from all the games of the pokemon
 def get_entries_data(pokemonSoup):
-    start_h2 = pokemonSoup.find('h2', string="Pokédex entries")
-    end_h2 = start_h2.find_next('h2') if start_h2 else None
-    if not start_h2 or not end_h2:
-        return None
+    # Find the section heading for "Pokédex entries"
+    start_h2 = next(
+        (h2 for h2 in pokemonSoup.find_all("h2") if h2.get_text(strip=True) == "Pokédex entries"),
+        None
+    )
+    if not start_h2:
+        return {}
+
+    # Find the next section to determine end of current content
+    end_h2 = start_h2.find_next("h2")
 
     # Extract HTML between the two <h2> tags
     collected_html = []
@@ -505,38 +511,66 @@ def get_entries_data(pokemonSoup):
 
     entries = {}
     base_name = pokemonSoup.find("h1").get_text(strip=True).lower()
+    h3_tags = sub_soup.find_all("h3")
 
-    for h3 in sub_soup.find_all("h3"):
-        variant_name = h3.get_text(strip=True)
-        div = h3.find_next_sibling("div", class_="resp-scroll")
-        if not div:
-            continue
+    if len(h3_tags) > 0:
+        # Variant structure exists
+        for h3 in h3_tags:
+            variant_name = h3.get_text(strip=True)
+            div = h3.find_next_sibling("div", class_="resp-scroll")
 
-        for tr in div.find_all("tr"):
-            th = tr.find("th")
-            td = tr.find("td")
-            if not th or not td:
+            if not div:
                 continue
 
-            description = td.get_text(strip=True)
-            game_names = [span.get_text(strip=True).lower().replace(" ", "-") for span in th.find_all("span")]
+            for tr in div.find_all("tr"):
+                th = tr.find("th")
+                td = tr.find("td")
+                if not th or not td:
+                    continue
 
-            for game in game_names:
-                # Format variant
-                if variant_name.lower() != base_name:
-                    entry_text = f"{description} ({variant_name})"
-                else:
+                description = td.get_text(strip=True)
+                game_names = [span.get_text(strip=True).lower().replace(" ", "-") for span in th.find_all("span")]
+
+                for game in game_names:
+                    # Format variant
+                    if variant_name.lower() != base_name:
+                        entry_text = f"{description} ({variant_name})"
+                    else:
+                        entry_text = description
+
+                    # Handle duplicates
+                    if game not in entries:
+                        entries[game] = entry_text
+                    else:
+                        if isinstance(entries[game], list):
+                            entries[game].append(entry_text)
+                        else:
+                            if entries[game] != entry_text:
+                                entries[game] = [entries[game], entry_text]
+    else:
+        # Fallback: no variants, single block
+        div = start_h2.find_next_sibling("div", class_="resp-scroll")
+        if div:
+            for tr in div.find_all("tr"):
+                th = tr.find("th")
+                td = tr.find("td")
+                if not th or not td:
+                    continue
+
+                description = td.get_text(strip=True)
+                game_names = [span.get_text(strip=True).lower().replace(" ", "-") for span in th.find_all("span")]
+
+                for game in game_names:
                     entry_text = description
 
-                # Handle duplicates
-                if game not in entries:
-                    entries[game] = entry_text
-                else:
-                    if isinstance(entries[game], list):
-                        entries[game].append(entry_text)
+                    if game not in entries:
+                        entries[game] = entry_text
                     else:
-                        if entries[game] != entry_text:
-                            entries[game] = [entries[game], entry_text]
+                        if isinstance(entries[game], list):
+                            entries[game].append(entry_text)
+                        else:
+                            if entries[game] != entry_text:
+                                entries[game] = [entries[game], entry_text]
 
     return entries
 

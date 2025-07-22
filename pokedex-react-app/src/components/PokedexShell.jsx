@@ -2,7 +2,7 @@ import React from "react";
 import LeftPanel from "./LeftPanel";
 import MiddlePanel from "./MiddlePanel";
 import RightPanel from "./RightPanel";
-import{ pikachuJson }  from "../functions/classic_mode"
+import{ pikachuJson, greninjaJson }  from "../functions/classic_mode"
 import { useState } from "react"; 
 
 export default function PokedexShell() {
@@ -12,7 +12,7 @@ export default function PokedexShell() {
 
   return (
     <div className="outer-shell">
-      <LeftPanel pokemonJson={pikachuJson} currentScreen={screenType} LlmResponse={AiPayload}/>
+      <LeftPanel pokemonJson={greninjaJson} currentScreen={screenType} LlmResponse={AiPayload}/>
       <MiddlePanel />
       <RightPanel setScreenType={setScreenType} setLlmResponse={setAiPayload}/>
     </div>
