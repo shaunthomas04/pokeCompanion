@@ -809,6 +809,50 @@ def get_sprite_links(pokemon):
 
     return image_srcs
 
+# function to get the evolution chain of the pokemon
+def get_evolution_data(pokemonSoup):
+    # Find the section heading for "Evolution chart"
+    start_h2 = next(
+        (h2 for h2 in pokemonSoup.find_all("h2") if h2.get_text(strip=True) == "Evolution chart"),
+        None
+    )
+    if not start_h2:
+        return {}
+
+    # Find the next section to determine end of current content
+    end_h2 = start_h2.find_next("h2")
+
+    # Extract HTML between the two <h2> tags
+    collected_html = []
+    for sibling in start_h2.find_next_siblings():
+        if sibling == end_h2:
+            break
+        collected_html.append(str(sibling))
+
+    sub_soup = BeautifulSoup(''.join(collected_html), 'html.parser')
+
+    # get pokemon invloved in evolution chain
+    pokemon_in_tree = []
+    pokemon_infocard_div = sub_soup.find_all('div', class_="infocard")
+    for infocard in pokemon_infocard_div:
+        pokemon_dict = {}
+
+        img_url = infocard.find('img')['src']
+        pokemon_dict["name"] = img_url.split('/')[-1].replace('.jpg', '').replace('-', ' ').title()
+        pokemon_dict["number"] = infocard.find_all('small')[0].text
+        pokemon_dict["url"] = img_url
+        pokemon_dict["method"] = "---"
+        
+
+        if "·" in infocard.find_all('small')[-1].text:
+            pokemon_dict["type"] = [t.strip() for t in infocard.find_all('small')[-1].text.split('·')]
+        else:
+            pokemon_dict["type"] = infocard.find_all('small')[-1].text
+
+        if pokemon_dict not in pokemon_in_tree:
+            pokemon_in_tree.append(pokemon_dict)
+
+    return pokemon_in_tree
 
 # function to get whole pokemon item
 def get_pokemon_object(pokemonSoup, pokemonName):
@@ -821,6 +865,7 @@ def get_pokemon_object(pokemonSoup, pokemonName):
     pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
     pokemonInfo['typeDefenses'] = get_defense_data(pokemonSoup, pokemonUrl)
     # work on evolution key
+    pokemonInfo['evolution'] = get_evolution_data(pokemonSoup)
     pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
     # moves learnt needs to still be worked on
     # pokemonInfo['movesLearnt'] = get_all_moves(pokemonSoup) 

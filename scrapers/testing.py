@@ -15,10 +15,10 @@ from selenium.webdriver.chrome.options import Options
 
         
 # function to get the entries from all the games of the pokemon
-def get_entries_data(pokemonSoup):
-    # Find the section heading for "Pokédex entries"
+def get_evolution_data(pokemonSoup):
+    # Find the section heading for "Evolution chart"
     start_h2 = next(
-        (h2 for h2 in pokemonSoup.find_all("h2") if h2.get_text(strip=True) == "Pokédex entries"),
+        (h2 for h2 in pokemonSoup.find_all("h2") if h2.get_text(strip=True) == "Evolution chart"),
         None
     )
     if not start_h2:
@@ -36,70 +36,28 @@ def get_entries_data(pokemonSoup):
 
     sub_soup = BeautifulSoup(''.join(collected_html), 'html.parser')
 
-    entries = {}
-    base_name = pokemonSoup.find("h1").get_text(strip=True).lower()
-    h3_tags = sub_soup.find_all("h3")
+    # get pokemon invloved in evolution chain
+    pokemon_in_tree = []
+    pokemon_infocard_div = sub_soup.find_all('div', class_="infocard")
+    for infocard in pokemon_infocard_div:
+        pokemon_dict = {}
 
-    if len(h3_tags) > 0:
-        # Variant structure exists
-        for h3 in h3_tags:
-            variant_name = h3.get_text(strip=True)
-            div = h3.find_next_sibling("div", class_="resp-scroll")
+        img_url = infocard.find('img')['src']
+        pokemon_dict["name"] = img_url.split('/')[-1].replace('.jpg', '').replace('-', ' ').title()
+        pokemon_dict["number"] = infocard.find_all('small')[0].text
+        pokemon_dict["url"] = img_url
+        pokemon_dict["method"] = "---"
+        
 
-            if not div:
-                continue
+        if "·" in infocard.find_all('small')[-1].text:
+            pokemon_dict["type"] = [t.strip() for t in infocard.find_all('small')[-1].text.split('·')]
+        else:
+            pokemon_dict["type"] = infocard.find_all('small')[-1].text
 
-            for tr in div.find_all("tr"):
-                th = tr.find("th")
-                td = tr.find("td")
-                if not th or not td:
-                    continue
+        if pokemon_dict not in pokemon_in_tree:
+            pokemon_in_tree.append(pokemon_dict)
 
-                description = td.get_text(strip=True)
-                game_names = [span.get_text(strip=True).lower().replace(" ", "-") for span in th.find_all("span")]
-
-                for game in game_names:
-                    # Format variant
-                    if variant_name.lower() != base_name:
-                        entry_text = f"{description} ({variant_name})"
-                    else:
-                        entry_text = description
-
-                    # Handle duplicates
-                    if game not in entries:
-                        entries[game] = entry_text
-                    else:
-                        if isinstance(entries[game], list):
-                            entries[game].append(entry_text)
-                        else:
-                            if entries[game] != entry_text:
-                                entries[game] = [entries[game], entry_text]
-    else:
-        # Fallback: no variants, single block
-        div = start_h2.find_next_sibling("div", class_="resp-scroll")
-        if div:
-            for tr in div.find_all("tr"):
-                th = tr.find("th")
-                td = tr.find("td")
-                if not th or not td:
-                    continue
-
-                description = td.get_text(strip=True)
-                game_names = [span.get_text(strip=True).lower().replace(" ", "-") for span in th.find_all("span")]
-
-                for game in game_names:
-                    entry_text = description
-
-                    if game not in entries:
-                        entries[game] = entry_text
-                    else:
-                        if isinstance(entries[game], list):
-                            entries[game].append(entry_text)
-                        else:
-                            if entries[game] != entry_text:
-                                entries[game] = [entries[game], entry_text]
-
-    return entries
+    return pokemon_in_tree
 
 # Function to get the original html of the pokemondb site
 def get_pokemon_soup(pokemonUrl):
@@ -110,8 +68,12 @@ def get_pokemon_soup(pokemonUrl):
 
     return BeautifulSoup(response.content, 'html.parser')
 
-# pokemon = "greninja"
+pokemon = "greninja"
 pokemon = "pikachu"
+# # pokemon = "eevee"
+# pokemon = "charizard"
 soup = get_pokemon_soup(f"https://pokemondb.net/pokedex/{pokemon}")
-entries = get_entries_data(soup)
-print(json.dumps(entries, indent=4))
+entries = get_evolution_data(soup)
+print(entries)
+
+'Fire · Flying'

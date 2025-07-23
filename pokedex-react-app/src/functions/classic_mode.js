@@ -341,7 +341,6 @@ function convertSpritesToList(sprites) {
 
 
 const greninjaJson = {
-  "evolution" : "0",
   "name": "Greninja",
   "description": "Greninja (Japanese: ゲッコウガ Gekkouga) is a dual-type Water/Dark Pokémon introduced in Generation VI.\nGreninja is a bipedal, frog-like Pokémon. It is mostly dark blue with a yellow chest, a white triangular marking over each eye, a light blue four-pointed star on each thigh, and yellow on the lower half of its face. It has red eyes with white pupils and its mouth is hidden behind a large, pink tongue that wraps around its neck and extends outward behind its head. Running down the middle of its head is a fin-like extension, and there is a similar fin on each side of its head. Light blue webbing connects its head fins. There is a large, white bubble-like bump on each elbow and knee. Its back feet have two toes, while its front feet have three toes. Each digit has a bulbous tip and yellow webbing.\n",
   "pokemonData": {
@@ -446,14 +445,37 @@ const greninjaJson = {
       }
     }
   },
+  "evolution": [
+    {
+      "name": "Froakie",
+      "number": "#0656",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/froakie.jpg",
+      "method": "---",
+      "type": "Water"
+    },
+    {
+      "name": "Frogadier",
+      "number": "#0657",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/frogadier.jpg",
+      "method": "---",
+      "type": "Water"
+    },
+    {
+      "name": "Greninja",
+      "number": "#0658",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/greninja.jpg",
+      "method": "---",
+      "type": [
+        "Water",
+        "Dark"
+      ]
+    }
+  ],
   "pokedexEntries": {
-    "x": ["It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.", 
-      "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water."],
-    
-    
-      "omega-ruby": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+    "x": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+    "omega-ruby": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
     "y": "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.",
-    "alpha-sapphire": "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water.",
+    "alpha-sapphire": "It appears and vanishes with a ninja’s grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water."
   },
   "locations": [
     {
@@ -616,7 +638,7 @@ const greninjaJson = {
       "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
       "imageUrl": "https://images.pokemontcg.io/det1/9_hires.png",
       "market": {
-        "trendPrice": 6.04,
+        "trendPrice": 6.15,
         "url": "https://prices.pokemontcg.io/cardmarket/det1-9"
       }
     },
@@ -1058,7 +1080,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/xy9/41_hires.png",
       "market": {
-        "trendPrice": 8.09,
+        "trendPrice": 8.16,
         "url": "https://prices.pokemontcg.io/cardmarket/xy9-41"
       }
     },
@@ -1346,7 +1368,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sm6/120_hires.png",
       "market": {
-        "trendPrice": 14.37,
+        "trendPrice": 14.71,
         "url": "https://prices.pokemontcg.io/cardmarket/sm6-120"
       }
     },
@@ -1631,7 +1653,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/smp/SM197_hires.png",
       "market": {
-        "trendPrice": 7.3,
+        "trendPrice": 7.28,
         "url": "https://prices.pokemontcg.io/cardmarket/smp-SM197"
       }
     },
@@ -1924,7 +1946,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/swsh8/73_hires.png",
       "market": {
-        "trendPrice": 1.33,
+        "trendPrice": 1.27,
         "url": "https://prices.pokemontcg.io/cardmarket/swsh8-73"
       }
     },
@@ -1987,7 +2009,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/swshp/SWSH144_hires.png",
       "market": {
-        "trendPrice": 21.66,
+        "trendPrice": 21.29,
         "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH144"
       }
     },
@@ -2079,7 +2101,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/swshp/SWSH155_hires.png",
       "market": {
-        "trendPrice": 4.06,
+        "trendPrice": 4.0,
         "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH155"
       }
     },
@@ -2171,7 +2193,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/swshp/SWSH156_hires.png",
       "market": {
-        "trendPrice": 2.6,
+        "trendPrice": 2.73,
         "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH156"
       }
     },
@@ -2263,7 +2285,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/swshp/SWSH157_hires.png",
       "market": {
-        "trendPrice": 2.99,
+        "trendPrice": 3.08,
         "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH157"
       }
     },
@@ -2355,7 +2377,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/swshp/SWSH158_hires.png",
       "market": {
-        "trendPrice": 2.6,
+        "trendPrice": 2.62,
         "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH158"
       }
     },
@@ -2624,7 +2646,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sv6/106_hires.png",
       "market": {
-        "trendPrice": 0.91,
+        "trendPrice": 0.88,
         "url": "https://prices.pokemontcg.io/cardmarket/sv6-106"
       }
     },
@@ -2697,7 +2719,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sv6/198_hires.png",
       "market": {
-        "trendPrice": 4.1,
+        "trendPrice": 4.25,
         "url": "https://prices.pokemontcg.io/cardmarket/sv6-198"
       }
     },
@@ -2770,7 +2792,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sv6/214_hires.png",
       "market": {
-        "trendPrice": 179.98,
+        "trendPrice": 178.81,
         "url": "https://prices.pokemontcg.io/cardmarket/sv6-214"
       }
     },
@@ -2833,7 +2855,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sv7/41_hires.png",
       "market": {
-        "trendPrice": 0.77,
+        "trendPrice": 0.74,
         "url": "https://prices.pokemontcg.io/cardmarket/sv7-41"
       }
     },
@@ -2904,7 +2926,7 @@ const greninjaJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/svp/132_hires.png",
       "market": {
-        "trendPrice": 22.28,
+        "trendPrice": 22.58,
         "url": "https://prices.pokemontcg.io/cardmarket/svp-132"
       }
     }
