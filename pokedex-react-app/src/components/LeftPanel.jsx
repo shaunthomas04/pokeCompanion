@@ -11,7 +11,7 @@ import GeneralInfoDisplay from "../screens/GeneralInfoDisplay";
 import TrainingDisplay from "../screens/TrainingDisplay";
 import LlmDisplay  from "../screens/LlmDisplay";
 
-import{ pikachuJson, greninjaJson }  from "../functions/classic_mode"
+import{ pikachuJson, greninjaJson, piplupJson }  from "../functions/classic_mode"
 import { useState, useEffect, useRef } from "react";
 
 // map for screen components

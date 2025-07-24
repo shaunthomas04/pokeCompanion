@@ -36,6 +36,12 @@ def get_evolution_data(pokemonSoup):
 
     sub_soup = BeautifulSoup(''.join(collected_html), 'html.parser')
 
+    # find the evolution descriptions
+    evolution_texts = sub_soup.find_all('span', class_="infocard infocard-arrow")
+    evolution_reqs = []
+    for t in evolution_texts:
+        evolution_reqs.append(t.get_text().replace('(', '').replace(')','').strip().title())
+
     # get pokemon invloved in evolution chain
     pokemon_in_tree = []
     pokemon_infocard_div = sub_soup.find_all('div', class_="infocard")
@@ -46,7 +52,7 @@ def get_evolution_data(pokemonSoup):
         pokemon_dict["name"] = img_url.split('/')[-1].replace('.jpg', '').replace('-', ' ').title()
         pokemon_dict["number"] = infocard.find_all('small')[0].text
         pokemon_dict["url"] = img_url
-        pokemon_dict["method"] = "---"
+        pokemon_dict["method"] = "- (Base form)"
         
 
         if "·" in infocard.find_all('small')[-1].text:
@@ -54,8 +60,31 @@ def get_evolution_data(pokemonSoup):
         else:
             pokemon_dict["type"] = infocard.find_all('small')[-1].text
 
-        if pokemon_dict not in pokemon_in_tree:
+        # Gather base form names
+        base_names = [p["name"] for p in pokemon_in_tree if p["method"] == "– (Base form)"]
+
+        # Check if current Pokémon name contains any base form name
+        contains_base = any(base_name in pokemon_dict["name"] for base_name in base_names)
+
+        # Decide method and add Pokémon
+        if len(pokemon_in_tree) < 1:
+            # First Pokémon — base form
+            pokemon_dict["method"] = "– (Base form)"
             pokemon_in_tree.append(pokemon_dict)
+        else:
+            if contains_base:
+                # Duplicate base form: assign base method but DON'T pop evolution req
+                pokemon_dict["method"] = "– (Base form)"
+                pokemon_in_tree.append(pokemon_dict)
+            else:
+                # Normal evolved form, assign next evolution requirement if available
+                if len(evolution_reqs) > 0:
+                    pokemon_dict["method"] = evolution_reqs.pop(0)
+                else:
+                    pokemon_dict["method"] = "---"
+                pokemon_in_tree.append(pokemon_dict)
+
+
 
     return pokemon_in_tree
 
@@ -68,12 +97,10 @@ def get_pokemon_soup(pokemonUrl):
 
     return BeautifulSoup(response.content, 'html.parser')
 
-pokemon = "greninja"
-pokemon = "pikachu"
-# # pokemon = "eevee"
-# pokemon = "charizard"
+pokemon = "applin"
+
 soup = get_pokemon_soup(f"https://pokemondb.net/pokedex/{pokemon}")
 entries = get_evolution_data(soup)
-print(entries)
+print(json.dumps(entries, indent=4))
 
-'Fire · Flying'
+issues = ["wurmple", "burmy"]

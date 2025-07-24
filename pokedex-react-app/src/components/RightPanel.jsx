@@ -115,7 +115,6 @@ export default function RightPanel({setScreenType, setLlmResponse}) {
 }
 
 useEffect(() => {
-  console.log("Updated responseDictionary:", responseDictionary);
   setLlmResponse(responseDictionary)
 }, [responseDictionary]);
 

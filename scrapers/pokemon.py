@@ -809,7 +809,7 @@ def get_sprite_links(pokemon):
 
     return image_srcs
 
-# function to get the evolution chain of the pokemon
+# function to get the entries from all the games of the pokemon a little sketchy
 def get_evolution_data(pokemonSoup):
     # Find the section heading for "Evolution chart"
     start_h2 = next(
@@ -831,6 +831,12 @@ def get_evolution_data(pokemonSoup):
 
     sub_soup = BeautifulSoup(''.join(collected_html), 'html.parser')
 
+    # find the evolution descriptions
+    evolution_texts = sub_soup.find_all('span', class_="infocard infocard-arrow")
+    evolution_reqs = []
+    for t in evolution_texts:
+        evolution_reqs.append(t.get_text().replace('(', '').replace(')','').strip().title())
+
     # get pokemon invloved in evolution chain
     pokemon_in_tree = []
     pokemon_infocard_div = sub_soup.find_all('div', class_="infocard")
@@ -841,16 +847,37 @@ def get_evolution_data(pokemonSoup):
         pokemon_dict["name"] = img_url.split('/')[-1].replace('.jpg', '').replace('-', ' ').title()
         pokemon_dict["number"] = infocard.find_all('small')[0].text
         pokemon_dict["url"] = img_url
-        pokemon_dict["method"] = "---"
+        pokemon_dict["method"] = "- (Base form)"
         
 
         if "·" in infocard.find_all('small')[-1].text:
             pokemon_dict["type"] = [t.strip() for t in infocard.find_all('small')[-1].text.split('·')]
         else:
-            pokemon_dict["type"] = infocard.find_all('small')[-1].text
+            pokemon_dict["type"] = [infocard.find_all('small')[-1].text]
 
-        if pokemon_dict not in pokemon_in_tree:
+        # Gather base form names
+        base_names = [p["name"] for p in pokemon_in_tree if p["method"] == "– (Base form)"]
+
+        # Check if current Pokémon name contains any base form name
+        contains_base = any(base_name in pokemon_dict["name"] for base_name in base_names)
+
+        # Decide method and add Pokémon
+        if len(pokemon_in_tree) < 1:
+            # First Pokémon — base form
+            pokemon_dict["method"] = "– (Base form)"
             pokemon_in_tree.append(pokemon_dict)
+        else:
+            if contains_base:
+                # Duplicate base form: assign base method but DON'T pop evolution req
+                pokemon_dict["method"] = "– (Base form)"
+                pokemon_in_tree.append(pokemon_dict)
+            else:
+                # Normal evolved form, assign next evolution requirement if available
+                if len(evolution_reqs) > 0:
+                    pokemon_dict["method"] = evolution_reqs.pop(0)
+                else:
+                    pokemon_dict["method"] = "---"
+                pokemon_in_tree.append(pokemon_dict)
 
     return pokemon_in_tree
 
@@ -870,7 +897,6 @@ def get_pokemon_object(pokemonSoup, pokemonName):
     # moves learnt needs to still be worked on
     # pokemonInfo['movesLearnt'] = get_all_moves(pokemonSoup) 
     pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
-    # Comment out for now to save resquests
     pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
     pokemonInfo['sprites'] = get_sprite_links(pokemonName)
     return pokemonInfo
@@ -886,7 +912,7 @@ def save_data_locally(pokemonObject, pokemonName):
 
 
 
-pokemonName = "greninja"
+pokemonName = "Piplup"
 pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
 pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)

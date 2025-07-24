@@ -2964,6 +2964,1939 @@ const greninjaJson = {
 }
 
 
+const piplupJson = {
+  "name": "Piplup",
+  "description": "Piplup (Japanese: ポッチャマ Pochama) is a Water-type Pokémon introduced in Generation IV.\nPiplup is a light-blue, penguin-like Pokémon, which is covered in thick down to insulate against the cold. It has a dark blue head with a primarily white face and a short, yellow beak. The dark blue feathers on its head extend down its back and around its neck, which causes it to appear to be wearing a cape. There are two white ovals on its chest and a small, light-blue marking resembles a crown above its beak. It has flipper-like arms and yellow feet with three toes each.\n",
+  "pokemonData": {
+    "nationalNumber": "0393",
+    "type": [
+      "Water"
+    ],
+    "species": "Penguin Pokémon",
+    "url": "https://img.pokemondb.net/artwork/piplup.jpg",
+    "height": "0.4 m (1′04″)",
+    "weight": "0.4 m (1′04″)",
+    "abilities": [
+      {
+        "name": "Torrent",
+        "hidden": false
+      },
+      {
+        "name": "Competitive",
+        "hidden": true
+      }
+    ],
+    "localNumbers": {
+      "Diamond/Pearl": "0007",
+      "Platinum": "0007",
+      "Brilliant Diamond/Shining Pearl": "0007",
+      "Legends: Arceus": "0161",
+      "The Indigo Disk": "0197"
+    },
+    "training": {
+      "evYield": "1 Sp. Atk",
+      "catchRate": "45(5.9% with PokéBall, full HP)",
+      "baseFriendship": "50",
+      "baseExp": "63",
+      "growthRate": "Medium Slow"
+    },
+    "breeding": {
+      "eggGroups": [
+        "Field",
+        "Water 1"
+      ],
+      "genderRatio": {
+        "male": "87.5%",
+        "female": "12.5%"
+      },
+      "eggCycles": 20,
+      "steps": "4,884–5,140 steps"
+    }
+  },
+  "baseStats": {
+    "hp": {
+      "base": 53,
+      "min": 216,
+      "max": 310
+    },
+    "attack": {
+      "base": 51,
+      "min": 96,
+      "max": 221
+    },
+    "defense": {
+      "base": 53,
+      "min": 99,
+      "max": 225
+    },
+    "spAtk": {
+      "base": 61,
+      "min": 114,
+      "max": 243
+    },
+    "spDef": {
+      "base": 56,
+      "min": 105,
+      "max": 232
+    },
+    "speed": {
+      "base": 40,
+      "min": 76,
+      "max": 196
+    },
+    "total": 314
+  },
+  "typeDefenses": {
+    "abilities": {
+      "default": {
+        "type_effectiveness": {
+          "Normal": 1,
+          "Fire": 0.5,
+          "Water": 0.5,
+          "Electric": "2",
+          "Grass": "2",
+          "Ice": 0.5,
+          "Fighting": 1,
+          "Poison": 1,
+          "Ground": 1,
+          "Flying": 1,
+          "Psychic": 1,
+          "Bug": 1,
+          "Rock": 1,
+          "Ghost": 1,
+          "Dragon": 1,
+          "Dark": 1,
+          "Steel": 0.5,
+          "Fairy": 1
+        }
+      }
+    }
+  },
+  "evolution": [
+    {
+      "name": "Piplup",
+      "number": "#0393",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/piplup.jpg",
+      "method": "– (Base form)",
+      "type": [
+        "Water"
+      ]
+    },
+    {
+      "name": "Prinplup",
+      "number": "#0394",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/prinplup.jpg",
+      "method": "Level 16",
+      "type": [
+        "Water"
+      ]
+    },
+    {
+      "name": "Empoleon",
+      "number": "#0395",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/empoleon.jpg",
+      "method": "Level 36",
+      "type": [
+        "Water",
+        "Steel"
+      ]
+    }
+  ],
+  "pokedexEntries": {
+    "diamond": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+    "pearl": "It lives along shores in northern countries. A skilled swimmer, it dives for over 10 minutes to hunt.",
+    "platinum": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+    "heartgold": "It doesn’t like to be taken care of. It’s difficult to bond with since it won’t listen to its Trainer.",
+    "soulsilver": "It doesn’t like to be taken care of. It’s difficult to bond with since it won’t listen to its Trainer.",
+    "black": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+    "white": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+    "black-2": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+    "white-2": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+    "x": "It doesn’t like to be taken care of. It’s difficult to bond with since it won’t listen to its Trainer.",
+    "omega-ruby": "It doesn’t like to be taken care of. It’s difficult to bond with since it won’t listen to its Trainer.",
+    "y": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+    "alpha-sapphire": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+    "brilliant-diamond": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+    "shining-pearl": "It lives along the shore in northern countries. A skilled swimmer, it dives for over 10 minutes while hunting.",
+    "legends:-arceus": "Prefers cold climes and appears along coasts. It’s an adorable little thing—as cute as any child—but it’s also prideful, unwilling to accept handouts from people."
+  },
+  "locations": [
+    {
+      "game": "Diamond",
+      "locations": [
+        "Lake Verity"
+      ]
+    },
+    {
+      "game": "Pearl",
+      "locations": [
+        "Lake Verity"
+      ]
+    },
+    {
+      "game": "Platinum",
+      "locations": [
+        "Route 201"
+      ]
+    },
+    {
+      "game": "HeartGold",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "SoulSilver",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Black",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "White",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Black 2",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "White 2",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "X",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Y",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Omega Ruby",
+      "locations": [
+        "Route 101"
+      ]
+    },
+    {
+      "game": "Alpha Sapphire",
+      "locations": [
+        "Route 101"
+      ]
+    },
+    {
+      "game": "Sun",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Moon",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Ultra Sun",
+      "locations": [
+        "Prinplup",
+        "Empoleon"
+      ]
+    },
+    {
+      "game": "Ultra Moon",
+      "locations": [
+        "Prinplup",
+        "Empoleon"
+      ]
+    },
+    {
+      "game": "Let's Go Pikachu",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Let's Go Eevee",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Sword",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Shield",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Brilliant Diamond",
+      "locations": [
+        "Fountainspring Cave",
+        "Riverbank Cave",
+        "Still-Water Cavern"
+      ]
+    },
+    {
+      "game": "Shining Pearl",
+      "locations": [
+        "Fountainspring Cave",
+        "Riverbank Cave",
+        "Still-Water Cavern"
+      ]
+    },
+    {
+      "game": "Legends: Arceus",
+      "locations": [
+        "Spring Path"
+      ]
+    },
+    {
+      "game": "Scarlet",
+      "locations": [
+        "Location data not yet available"
+      ]
+    },
+    {
+      "game": "Violet",
+      "locations": [
+        "Location data not yet available"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "dpp-DP03",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Water Splash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "dpp",
+        "name": "DP Black Star Promos",
+        "series": "Diamond & Pearl",
+        "printedTotal": 56,
+        "total": 56,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "PR-DPP",
+        "releaseDate": "2007/05/01",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/dpp/symbol.png",
+          "logo": "https://images.pokemontcg.io/dpp/logo.png"
+        }
+      },
+      "number": "DP03",
+      "rarity": "Promo",
+      "artist": "Atsuko Nishida",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/dpp/DP03_hires.png",
+      "market": {
+        "trendPrice": null,
+        "url": "https://prices.pokemontcg.io/cardmarket/dpp-DP03"
+      }
+    },
+    {
+      "id": "pop6-15",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Water Spash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "pop6",
+        "name": "POP Series 6",
+        "series": "POP",
+        "printedTotal": 17,
+        "total": 17,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "releaseDate": "2007/09/01",
+        "updatedAt": "2020/05/01 16:06:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/pop6/symbol.png",
+          "logo": "https://images.pokemontcg.io/pop6/logo.png"
+        }
+      },
+      "number": "15",
+      "rarity": "Common",
+      "artist": "Atsuko Nishida",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/pop6/15_hires.png",
+      "market": {
+        "trendPrice": 1.59,
+        "url": "https://prices.pokemontcg.io/cardmarket/pop6-15"
+      }
+    },
+    {
+      "id": "pop9-16",
+      "name": "Piplup",
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Water Sport",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "If Piplup has less Energy attached to it than the Defending Pokémon, this attack does 10 damage plus more 10 more damage."
+        },
+        {
+          "name": "Wavelet",
+          "cost": [
+            "Water",
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "40",
+          "text": "If you have Buizel in play, this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "pop9",
+        "name": "POP Series 9",
+        "series": "POP",
+        "printedTotal": 17,
+        "total": 17,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "releaseDate": "2009/03/01",
+        "updatedAt": "2020/05/01 16:06:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/pop9/symbol.png",
+          "logo": "https://images.pokemontcg.io/pop9/logo.png"
+        }
+      },
+      "number": "16",
+      "rarity": "Common",
+      "artist": "Midori Harada",
+      "flavorText": "It lives along shores in northern countries. A skilled swimmer, it dives for over 10 minutes to hunt.",
+      "imageUrl": "https://images.pokemontcg.io/pop9/16_hires.png",
+      "market": {
+        "trendPrice": 0.65,
+        "url": "https://prices.pokemontcg.io/cardmarket/pop9-16"
+      }
+    },
+    {
+      "id": "pop8-15",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Water Splash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "pop8",
+        "name": "POP Series 8",
+        "series": "POP",
+        "printedTotal": 17,
+        "total": 17,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "releaseDate": "2008/09/01",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/pop8/symbol.png",
+          "logo": "https://images.pokemontcg.io/pop8/logo.png"
+        }
+      },
+      "number": "15",
+      "rarity": "Common",
+      "artist": "Atsuko Nishida",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/pop8/15_hires.png",
+      "market": {
+        "trendPrice": 0.91,
+        "url": "https://prices.pokemontcg.io/cardmarket/pop8-15"
+      }
+    },
+    {
+      "id": "sm5-31",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Splatter",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "This attack does 20 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm5",
+        "name": "Ultra Prism",
+        "series": "Sun & Moon",
+        "printedTotal": 156,
+        "total": 178,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "UPR",
+        "releaseDate": "2018/02/02",
+        "updatedAt": "2019/02/19 23:25:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm5/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm5/logo.png"
+        }
+      },
+      "number": "31",
+      "rarity": "Common",
+      "artist": "Ken Sugimori",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/sm5/31_hires.png",
+      "market": {
+        "trendPrice": 0.1,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm5-31"
+      }
+    },
+    {
+      "id": "bw11-33",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Water Splash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 20 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "bw11",
+        "name": "Legendary Treasures",
+        "series": "Black & White",
+        "printedTotal": 113,
+        "total": 140,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "LTR",
+        "releaseDate": "2013/11/06",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/bw11/symbol.png",
+          "logo": "https://images.pokemontcg.io/bw11/logo.png"
+        }
+      },
+      "number": "33",
+      "rarity": "Common",
+      "artist": "Mizue",
+      "flavorText": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+      "imageUrl": "https://images.pokemontcg.io/bw11/33_hires.png",
+      "market": {
+        "trendPrice": 0.33,
+        "url": "https://prices.pokemontcg.io/cardmarket/bw11-33"
+      }
+    },
+    {
+      "id": "sm5-32",
+      "name": "Piplup",
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Wave Splash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm5",
+        "name": "Ultra Prism",
+        "series": "Sun & Moon",
+        "printedTotal": 156,
+        "total": 178,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "UPR",
+        "releaseDate": "2018/02/02",
+        "updatedAt": "2019/02/19 23:25:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm5/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm5/logo.png"
+        }
+      },
+      "number": "32",
+      "rarity": "Common",
+      "artist": "Shibuzoh.",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/sm5/32_hires.png",
+      "market": {
+        "trendPrice": 0.09,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm5-32"
+      }
+    },
+    {
+      "id": "bw5-27",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Fury Attack",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "bw5",
+        "name": "Dark Explorers",
+        "series": "Black & White",
+        "printedTotal": 108,
+        "total": 111,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "DEX",
+        "releaseDate": "2012/05/09",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/bw5/symbol.png",
+          "logo": "https://images.pokemontcg.io/bw5/logo.png"
+        }
+      },
+      "number": "27",
+      "rarity": "Common",
+      "artist": "Kouki Saitou",
+      "flavorText": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+      "imageUrl": "https://images.pokemontcg.io/bw5/27_hires.png",
+      "market": {
+        "trendPrice": 0.44,
+        "url": "https://prices.pokemontcg.io/cardmarket/bw5-27"
+      }
+    },
+    {
+      "id": "sm12-38",
+      "name": "Blastoise & Piplup-GX",
+      "hp": "270",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Splash Maker",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "You may attach up to 3 Water Energy cards from your hand to your Pokémon in any way you like. If you do, heal 50 damage from those Pokémon for each card you attached to them in this way."
+        },
+        {
+          "name": "Bubble Launcher-GX",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100+",
+          "text": "Your opponent's Active Pokémon is now Paralyzed. If this Pokémon has at least 3 extra Water Energy attached to it (in addition to this attack's cost), this attack does 150 more damage. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm12",
+        "name": "Cosmic Eclipse",
+        "series": "Sun & Moon",
+        "printedTotal": 236,
+        "total": 272,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "CEC",
+        "releaseDate": "2019/11/01",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm12/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm12/logo.png"
+        }
+      },
+      "number": "38",
+      "rarity": "Rare Holo GX",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm12/38_hires.png",
+      "market": {
+        "trendPrice": 28.35,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm12-38"
+      }
+    },
+    {
+      "id": "xy8-36",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Wave Splash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "xy8",
+        "name": "BREAKthrough",
+        "series": "XY",
+        "printedTotal": 162,
+        "total": 165,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "BKT",
+        "releaseDate": "2015/11/04",
+        "updatedAt": "2019/04/10 19:59:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xy8/symbol.png",
+          "logo": "https://images.pokemontcg.io/xy8/logo.png"
+        }
+      },
+      "number": "36",
+      "rarity": "Common",
+      "artist": "Kanako Eo",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/xy8/36_hires.png",
+      "market": {
+        "trendPrice": 0.16,
+        "url": "https://prices.pokemontcg.io/cardmarket/xy8-36"
+      }
+    },
+    {
+      "id": "sm12-54",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Bubble Hold",
+          "cost": [
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": "If the Defending Pokémon is a Basic Pokémon, it can't attack during your opponent's next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm12",
+        "name": "Cosmic Eclipse",
+        "series": "Sun & Moon",
+        "printedTotal": 236,
+        "total": 272,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "CEC",
+        "releaseDate": "2019/11/01",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm12/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm12/logo.png"
+        }
+      },
+      "number": "54",
+      "rarity": "Common",
+      "artist": "Suwama Chiaki",
+      "flavorText": "It doesn't like to be taken care of. It's difficult to bond with since it won't listen to its Trainer.",
+      "imageUrl": "https://images.pokemontcg.io/sm12/54_hires.png",
+      "market": {
+        "trendPrice": 0.08,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm12-54"
+      }
+    },
+    {
+      "id": "dp5-71",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Water Splash",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10+",
+          "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+        },
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "dp5",
+        "name": "Majestic Dawn",
+        "series": "Diamond & Pearl",
+        "printedTotal": 100,
+        "total": 100,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "MD",
+        "releaseDate": "2008/05/01",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/dp5/symbol.png",
+          "logo": "https://images.pokemontcg.io/dp5/logo.png"
+        }
+      },
+      "number": "71",
+      "rarity": "Common",
+      "artist": "Kent Kanetsuna",
+      "flavorText": "It lives along shores in northern countries. A skilled swimmer, it dives for over 10 minutes to hunt.",
+      "imageUrl": "https://images.pokemontcg.io/dp5/71_hires.png",
+      "market": {
+        "trendPrice": 0.11,
+        "url": "https://prices.pokemontcg.io/cardmarket/dp5-71"
+      }
+    },
+    {
+      "id": "dp5-72",
+      "name": "Piplup",
+      "hp": "50",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Splatter",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. This attack's damage isn't affected by Weakness or Resistance."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "dp5",
+        "name": "Majestic Dawn",
+        "series": "Diamond & Pearl",
+        "printedTotal": 100,
+        "total": 100,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "MD",
+        "releaseDate": "2008/05/01",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/dp5/symbol.png",
+          "logo": "https://images.pokemontcg.io/dp5/logo.png"
+        }
+      },
+      "number": "72",
+      "rarity": "Common",
+      "artist": "Naoyo Kimura",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/dp5/72_hires.png",
+      "market": {
+        "trendPrice": 2.34,
+        "url": "https://prices.pokemontcg.io/cardmarket/dp5-72"
+      }
+    },
+    {
+      "id": "pl1-85",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Muddy Water",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Pound",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "pl1",
+        "name": "Platinum",
+        "series": "Platinum",
+        "printedTotal": 127,
+        "total": 133,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "PL",
+        "releaseDate": "2009/02/11",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/pl1/symbol.png",
+          "logo": "https://images.pokemontcg.io/pl1/logo.png"
+        }
+      },
+      "number": "85",
+      "rarity": "Common",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+      "imageUrl": "https://images.pokemontcg.io/pl1/85_hires.png",
+      "market": {
+        "trendPrice": 0.58,
+        "url": "https://prices.pokemontcg.io/cardmarket/pl1-85"
+      }
+    },
+    {
+      "id": "dp1-93",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Water Splash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20+",
+          "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "dp1",
+        "name": "Diamond & Pearl",
+        "series": "Diamond & Pearl",
+        "printedTotal": 130,
+        "total": 130,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "DP",
+        "releaseDate": "2007/05/01",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/dp1/symbol.png",
+          "logo": "https://images.pokemontcg.io/dp1/logo.png"
+        }
+      },
+      "number": "93",
+      "rarity": "Common",
+      "artist": "Ken Sugimori",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/dp1/93_hires.png",
+      "market": {
+        "trendPrice": 0.27,
+        "url": "https://prices.pokemontcg.io/cardmarket/dp1-93"
+      }
+    },
+    {
+      "id": "bw11-RC6",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Charm",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+        },
+        {
+          "name": "Peck",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "bw11",
+        "name": "Legendary Treasures",
+        "series": "Black & White",
+        "printedTotal": 113,
+        "total": 140,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "LTR",
+        "releaseDate": "2013/11/06",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/bw11/symbol.png",
+          "logo": "https://images.pokemontcg.io/bw11/logo.png"
+        }
+      },
+      "number": "RC6",
+      "rarity": "Uncommon",
+      "artist": "sui",
+      "flavorText": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+      "imageUrl": "https://images.pokemontcg.io/bw11/RC6_hires.png",
+      "market": {
+        "trendPrice": 4.67,
+        "url": "https://prices.pokemontcg.io/cardmarket/bw11-RC6"
+      }
+    },
+    {
+      "id": "pl3-121",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Pound",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Surf",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "pl3",
+        "name": "Supreme Victors",
+        "series": "Platinum",
+        "printedTotal": 147,
+        "total": 153,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "SV",
+        "releaseDate": "2009/08/19",
+        "updatedAt": "2018/03/07 22:40:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/pl3/symbol.png",
+          "logo": "https://images.pokemontcg.io/pl3/logo.png"
+        }
+      },
+      "number": "121",
+      "rarity": "Common",
+      "artist": "Hajime Kusajima",
+      "flavorText": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
+      "imageUrl": "https://images.pokemontcg.io/pl3/121_hires.png",
+      "market": {
+        "trendPrice": 0.34,
+        "url": "https://prices.pokemontcg.io/cardmarket/pl3-121"
+      }
+    },
+    {
+      "id": "sm12-214",
+      "name": "Blastoise & Piplup-GX",
+      "hp": "270",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Splash Maker",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "You may attach up to 3 Water Energy cards from your hand to your Pokémon in any way you like. If you do, heal 50 damage from those Pokémon for each card you attached to them in this way."
+        },
+        {
+          "name": "Bubble Launcher-GX",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100+",
+          "text": "Your opponent's Active Pokémon is now Paralyzed. If this Pokémon has at least 3 extra Water Energy attached to it (in addition to this attack's cost), this attack does 150 more damage. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm12",
+        "name": "Cosmic Eclipse",
+        "series": "Sun & Moon",
+        "printedTotal": 236,
+        "total": 272,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "CEC",
+        "releaseDate": "2019/11/01",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm12/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm12/logo.png"
+        }
+      },
+      "number": "214",
+      "rarity": "Rare Ultra",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm12/214_hires.png",
+      "market": {
+        "trendPrice": 28.97,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm12-214"
+      }
+    },
+    {
+      "id": "sm12-215",
+      "name": "Blastoise & Piplup-GX",
+      "hp": "270",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Splash Maker",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "You may attach up to 3 Water Energy cards from your hand to your Pokémon in any way you like. If you do, heal 50 damage from those Pokémon for each card you attached to them in this way."
+        },
+        {
+          "name": "Bubble Launcher-GX",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100+",
+          "text": "Your opponent's Active Pokémon is now Paralyzed. If this Pokémon has at least 3 extra Water Energy attached to it (in addition to this attack's cost), this attack does 150 more damage. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm12",
+        "name": "Cosmic Eclipse",
+        "series": "Sun & Moon",
+        "printedTotal": 236,
+        "total": 272,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "CEC",
+        "releaseDate": "2019/11/01",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm12/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm12/logo.png"
+        }
+      },
+      "number": "215",
+      "rarity": "Rare Ultra",
+      "artist": "Akira Komayama",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm12/215_hires.png",
+      "market": {
+        "trendPrice": 130.1,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm12-215"
+      }
+    },
+    {
+      "id": "sm12-239",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Bubble Hold",
+          "cost": [
+            "Water",
+            "Water",
+            "Water"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "80",
+          "text": "If the Defending Pokémon is a Basic Pokémon, it can't attack during your opponent's next turn."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm12",
+        "name": "Cosmic Eclipse",
+        "series": "Sun & Moon",
+        "printedTotal": 236,
+        "total": 272,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "CEC",
+        "releaseDate": "2019/11/01",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm12/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm12/logo.png"
+        }
+      },
+      "number": "239",
+      "rarity": "Rare Secret",
+      "artist": "Tomomi Kaneko",
+      "flavorText": "It doesn't like to be taken care of. It's difficult to bond with since it won't listen to its Trainer.",
+      "imageUrl": "https://images.pokemontcg.io/sm12/239_hires.png",
+      "market": {
+        "trendPrice": 28.15,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm12-239"
+      }
+    },
+    {
+      "id": "sm12-253",
+      "name": "Blastoise & Piplup-GX",
+      "hp": "270",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic",
+        "TAG TEAM",
+        "GX"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Splash Maker",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "150",
+          "text": "You may attach up to 3 Water Energy cards from your hand to your Pokémon in any way you like. If you do, heal 50 damage from those Pokémon for each card you attached to them in this way."
+        },
+        {
+          "name": "Bubble Launcher-GX",
+          "cost": [
+            "Water",
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 3,
+          "damage": "100+",
+          "text": "Your opponent's Active Pokémon is now Paralyzed. If this Pokémon has at least 3 extra Water Energy attached to it (in addition to this attack's cost), this attack does 150 more damage. (You can't use more than 1 GX attack in a game.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Grass",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm12",
+        "name": "Cosmic Eclipse",
+        "series": "Sun & Moon",
+        "printedTotal": 236,
+        "total": 272,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "CEC",
+        "releaseDate": "2019/11/01",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm12/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm12/logo.png"
+        }
+      },
+      "number": "253",
+      "rarity": "Rare Rainbow",
+      "artist": "5ban Graphics",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/sm12/253_hires.png",
+      "market": {
+        "trendPrice": 79.6,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm12-253"
+      }
+    },
+    {
+      "id": "mcd21-20",
+      "name": "Piplup",
+      "hp": "70",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Peck",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Wave Splash",
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "mcd21",
+        "name": "McDonald's Collection 2021",
+        "series": "Other",
+        "printedTotal": 25,
+        "total": 25,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2021/02/09",
+        "updatedAt": "2022/10/10 15:12:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/mcd21/symbol.png",
+          "logo": "https://images.pokemontcg.io/mcd21/logo.png"
+        }
+      },
+      "number": "20",
+      "rarity": null,
+      "artist": "Shibuzoh.",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/mcd21/20_hires.png",
+      "market": {
+        "trendPrice": 1.43,
+        "url": "https://prices.pokemontcg.io/cardmarket/mcd21-20"
+      }
+    },
+    {
+      "id": "swsh9-35",
+      "name": "Piplup",
+      "hp": "60",
+      "types": [
+        "Water"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Prinplup"
+      ],
+      "attacks": [
+        {
+          "name": "Bubble",
+          "cost": [
+            "Water"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Lightning",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "swsh9",
+        "name": "Brilliant Stars",
+        "series": "Sword & Shield",
+        "printedTotal": 172,
+        "total": 186,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "BRS",
+        "releaseDate": "2022/02/25",
+        "updatedAt": "2022/02/23 09:45:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swsh9/symbol.png",
+          "logo": "https://images.pokemontcg.io/swsh9/logo.png"
+        }
+      },
+      "number": "35",
+      "rarity": "Common",
+      "artist": "Atsushi Furusawa",
+      "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
+      "imageUrl": "https://images.pokemontcg.io/swsh9/35_hires.png",
+      "market": {
+        "trendPrice": 0.05,
+        "url": "https://prices.pokemontcg.io/cardmarket/swsh9-35"
+      }
+    }
+  ],
+  "sprites": [
+    "https://archives.bulbagarden.net/media/upload/3/3b/Spr_4d_393.png",
+    "https://archives.bulbagarden.net/media/upload/d/dd/Spr_b_4d_393.png",
+    "https://archives.bulbagarden.net/media/upload/a/a1/Spr_4p_393.png",
+    "https://archives.bulbagarden.net/media/upload/d/dd/Spr_b_4d_393.png",
+    "https://archives.bulbagarden.net/media/upload/a/a1/Spr_4p_393.png",
+    "https://archives.bulbagarden.net/media/upload/f/f5/Spr_b_4h_393.png",
+    "https://archives.bulbagarden.net/media/upload/2/28/Spr_4d_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/7e/Spr_b_4d_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/70/Spr_4p_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/7e/Spr_b_4p_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/70/Spr_4p_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/7e/Spr_b_4p_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/a/a7/Spr_5b_393.png",
+    "https://archives.bulbagarden.net/media/upload/0/0e/Spr_b_5b_393.png",
+    "https://archives.bulbagarden.net/media/upload/a/a7/Spr_5b_393.png",
+    "https://archives.bulbagarden.net/media/upload/0/0e/Spr_b_5b_393.png",
+    "https://archives.bulbagarden.net/media/upload/d/d5/Spr_5b_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/2/27/Spr_b_5b_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/d/d5/Spr_5b_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/2/27/Spr_b_5b_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/6/60/Spr_6x_393.png",
+    "https://archives.bulbagarden.net/media/upload/e/ed/Spr_b_6x_393.png",
+    "https://archives.bulbagarden.net/media/upload/6/60/Spr_6x_393.png",
+    "https://archives.bulbagarden.net/media/upload/e/ed/Spr_b_6x_393.png",
+    "https://archives.bulbagarden.net/media/upload/0/0f/Spr_6x_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/3/34/Spr_b_6x_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/0/0f/Spr_6x_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/3/34/Spr_b_6x_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/0/07/Spr_7s_393.png",
+    "https://archives.bulbagarden.net/media/upload/1/19/Spr_b_7s_393.png",
+    "https://archives.bulbagarden.net/media/upload/0/07/Spr_7s_393.png",
+    "https://archives.bulbagarden.net/media/upload/1/19/Spr_b_7s_393.png",
+    "https://archives.bulbagarden.net/media/upload/2/2f/Spr_7s_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/e/e5/Spr_b_7s_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/2/2f/Spr_7s_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/e/e5/Spr_b_7s_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/4/45/Spr_8a_393.png/200px-Spr_8a_393.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/7/7a/Spr_8a_393_s.png/200px-Spr_8a_393_s.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/2/2d/HOME0393.png/200px-HOME0393.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/1/15/HOME0393_s.png/200px-HOME0393_s.png"
+  ]
+}
 
 
 
@@ -2971,5 +4904,4 @@ const greninjaJson = {
 
 
 
-
-export { pikachuJson, convertSpritesToList, greninjaJson };
+export { pikachuJson, convertSpritesToList, greninjaJson, piplupJson };
