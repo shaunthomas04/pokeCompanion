@@ -45,7 +45,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
       >
         <h1
           style={{
-            fontSize: "45px",
+            fontSize: "35px",
             margin: 0,
             fontWeight: "bold",
           }}

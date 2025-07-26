@@ -1,0 +1,5465 @@
+{
+  "name": "Charmander",
+  "description": "Charmander (Japanese: ヒトカゲ Hitokage) is a Fire-type Pokémon introduced in Generation I.\nCharmander is a bipedal, reptilian Pokémon with a primarily orange body and blue eyes. Its underside from the chest down and the soles of its feet are cream-colored. It has two small fangs visible in its upper jaw and two smaller fangs in its lower jaw. A fire burns at the tip of this Pokémon's slender tail, which has blazed there since Charmander's birth.\n",
+  "pokemonData": {
+    "nationalNumber": "0004",
+    "type": [
+      "Fire"
+    ],
+    "species": "Lizard Pokémon",
+    "url": "https://img.pokemondb.net/artwork/charmander.jpg",
+    "height": "0.6 m (2′00″)",
+    "weight": "0.6 m (2′00″)",
+    "abilities": [
+      {
+        "name": "Blaze",
+        "hidden": false
+      },
+      {
+        "name": "Solar Power",
+        "hidden": true
+      }
+    ],
+    "localNumbers": {
+      "Red/Blue/Yellow": "0004",
+      "Gold/Silver/Crystal": "0229",
+      "FireRed/LeafGreen": "0004",
+      "HeartGold/SoulSilver": "0234",
+      "X/Y — Central Kalos": "0083",
+      "Let's Go Pikachu/Let's Go Eevee": "0004",
+      "Sword/Shield": "0378",
+      "The Indigo Disk": "0167"
+    },
+    "training": {
+      "evYield": "1 Speed",
+      "catchRate": "45(5.9% with PokéBall, full HP)",
+      "baseFriendship": "50",
+      "baseExp": "62",
+      "growthRate": "Medium Slow"
+    },
+    "breeding": {
+      "eggGroups": [
+        "Dragon",
+        "Monster"
+      ],
+      "genderRatio": {
+        "male": "87.5%",
+        "female": "12.5%"
+      },
+      "eggCycles": 20,
+      "steps": "4,884–5,140 steps"
+    }
+  },
+  "baseStats": {
+    "hp": {
+      "base": 39,
+      "min": 188,
+      "max": 282
+    },
+    "attack": {
+      "base": 52,
+      "min": 98,
+      "max": 223
+    },
+    "defense": {
+      "base": 43,
+      "min": 81,
+      "max": 203
+    },
+    "spAtk": {
+      "base": 60,
+      "min": 112,
+      "max": 240
+    },
+    "spDef": {
+      "base": 50,
+      "min": 94,
+      "max": 218
+    },
+    "speed": {
+      "base": 65,
+      "min": 121,
+      "max": 251
+    },
+    "total": 309
+  },
+  "typeDefenses": {
+    "abilities": {
+      "default": {
+        "type_effectiveness": {
+          "Normal": 1,
+          "Fire": 0.5,
+          "Water": "2",
+          "Electric": 1,
+          "Grass": 0.5,
+          "Ice": 0.5,
+          "Fighting": 1,
+          "Poison": 1,
+          "Ground": "2",
+          "Flying": 1,
+          "Psychic": 1,
+          "Bug": 0.5,
+          "Rock": "2",
+          "Ghost": 1,
+          "Dragon": 1,
+          "Dark": 1,
+          "Steel": 0.5,
+          "Fairy": 0.5
+        }
+      }
+    }
+  },
+  "evolution": [
+    {
+      "name": "Charmander",
+      "number": "#0004",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/charmander.jpg",
+      "method": "– (Base form)",
+      "type": [
+        "Fire"
+      ]
+    },
+    {
+      "name": "Charmeleon",
+      "number": "#0005",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/charmeleon.jpg",
+      "method": "Level 16",
+      "type": [
+        "Fire"
+      ]
+    },
+    {
+      "name": "Charizard",
+      "number": "#0006",
+      "url": "https://img.pokemondb.net/sprites/home/normal/2x/charizard.jpg",
+      "method": "Level 36",
+      "type": [
+        "Fire",
+        "Flying"
+      ]
+    }
+  ],
+  "pokedexEntries": {
+    "red": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+    "blue": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+    "yellow": "The flame at the tip of its tail makes a sound as it burns. You can only hear it in quiet places.",
+    "gold": "The flame on its tail shows the strength of its life force. If it is weak, the flame also burns weakly.",
+    "silver": "The flame on its tail indicates CHARMANDER’s life force. If it is healthy, the flame burns brightly.",
+    "crystal": "If it’s healthy, the flame on the tip of its tail will burn vigorously, even if it gets a bit wet.",
+    "ruby": "The flame that burns at the tip of its tail is an indication of its emotions. The flame wavers when CHARMANDER is enjoying itself. If the POKéMON becomes enraged, the flame burns fiercely.",
+    "sapphire": "The flame that burns at the tip of its tail is an indication of its emotions. The flame wavers when CHARMANDER is enjoying itself. If the POKéMON becomes enraged, the flame burns fiercely.",
+    "firered": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+    "leafgreen": "It has a preference for hot things. When it rains, steam is said to spout from the tip of its tail.",
+    "emerald": "The flame that burns at the tip of its tail is an indication of its emotions. The flame wavers when CHARMANDER is happy, and blazes when it is enraged.",
+    "diamond": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+    "pearl": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+    "platinum": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+    "heartgold": "The flame on its tail shows the strength of its life force. If it is weak, the flame also burns weakly.",
+    "soulsilver": "The flame on its tail indicates CHARMANDER’s life force. If it is healthy, the flame burns brightly.",
+    "black": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+    "white": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+    "black-2": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+    "white-2": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+    "x": "The flame on its tail indicates Charmander’s life force. If it is healthy, the flame burns brightly.",
+    "y": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+    "omega-ruby": "The flame that burns at the tip of its tail is an indication of its emotions. The flame wavers when Charmander is enjoying itself. If the Pokémon becomes enraged, the flame burns fiercely.",
+    "alpha-sapphire": "The flame that burns at the tip of its tail is an indication of its emotions. The flame wavers when Charmander is enjoying itself. If the Pokémon becomes enraged, the flame burns fiercely.",
+    "let's-go-pikachu": "The flame at the tip of its tail makes a sound as it burns. You can only hear it in quiet places.",
+    "let's-go-eevee": "The flame at the tip of its tail makes a sound as it burns. You can only hear it in quiet places.",
+    "sword": "It has a preference for hot things. When it rains, steam is said to spout from the tip of its tail.",
+    "shield": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+    "brilliant-diamond": "The fire on the tip of its tail is a measure of its life. If the Pokémon is healthy, its tail burns intensely.",
+    "shining-pearl": "The fire on the tip of its tail is a measure of its life. If the Pokémon is healthy, its tail burns intensely."
+  },
+  "movesLearnt": {
+    "moves_learnt_by_level_up": [
+      {
+        "level": "1",
+        "move": "Growl",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "1",
+        "move": "Scratch",
+        "type": "Normal",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "9",
+        "move": "Ember",
+        "type": "Fire",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "15",
+        "move": "Leer",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "22",
+        "move": "Rage",
+        "type": "Normal",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "level": "30",
+        "move": "Slash",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "38",
+        "move": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "power": "95",
+        "accuracy": "100"
+      },
+      {
+        "level": "46",
+        "move": "Fire Spin",
+        "type": "Fire",
+        "category": "special",
+        "power": "15",
+        "accuracy": "70"
+      },
+      {
+        "level": "7",
+        "move": "Ember",
+        "type": "Fire",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "13",
+        "move": "SmokeScreen",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "19",
+        "move": "Rage",
+        "type": "Normal",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "level": "25",
+        "move": "Scary Face",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "90"
+      },
+      {
+        "level": "31",
+        "move": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "power": "95",
+        "accuracy": "100"
+      },
+      {
+        "level": "37",
+        "move": "Slash",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "43",
+        "move": "Dragon Rage",
+        "type": "Dragon",
+        "category": "special",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "49",
+        "move": "Fire Spin",
+        "type": "Fire",
+        "category": "special",
+        "power": "15",
+        "accuracy": "70"
+      },
+      {
+        "level": "10",
+        "move": "SmokeScreen",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "16",
+        "move": "Dragon Rage",
+        "type": "Dragon",
+        "category": "special",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "19",
+        "move": "Scary Face",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "90"
+      },
+      {
+        "level": "25",
+        "move": "Fire Fang",
+        "type": "Fire",
+        "category": "physical",
+        "power": "65",
+        "accuracy": "95"
+      },
+      {
+        "level": "28",
+        "move": "Slash",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "34",
+        "move": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "power": "95",
+        "accuracy": "100"
+      },
+      {
+        "level": "37",
+        "move": "Fire Spin",
+        "type": "Fire",
+        "category": "special",
+        "power": "15",
+        "accuracy": "70"
+      },
+      {
+        "level": "28",
+        "move": "Flame Burst",
+        "type": "Fire",
+        "category": "special",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "34",
+        "move": "Slash",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "37",
+        "move": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "power": "95",
+        "accuracy": "100"
+      },
+      {
+        "level": "43",
+        "move": "Fire Spin",
+        "type": "Fire",
+        "category": "special",
+        "power": "35",
+        "accuracy": "85"
+      },
+      {
+        "level": "46",
+        "move": "Inferno",
+        "type": "Fire",
+        "category": "special",
+        "power": "100",
+        "accuracy": "50"
+      },
+      {
+        "level": "10",
+        "move": "Smokescreen",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "4",
+        "move": "Ember",
+        "type": "Fire",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "8",
+        "move": "Smokescreen",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "12",
+        "move": "Dragon Breath",
+        "type": "Dragon",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "17",
+        "move": "Fire Fang",
+        "type": "Fire",
+        "category": "physical",
+        "power": "65",
+        "accuracy": "95"
+      },
+      {
+        "level": "20",
+        "move": "Slash",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "24",
+        "move": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "power": "90",
+        "accuracy": "100"
+      },
+      {
+        "level": "28",
+        "move": "Scary Face",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "32",
+        "move": "Fire Spin",
+        "type": "Fire",
+        "category": "special",
+        "power": "35",
+        "accuracy": "85"
+      },
+      {
+        "level": "36",
+        "move": "Inferno",
+        "type": "Fire",
+        "category": "special",
+        "power": "100",
+        "accuracy": "50"
+      },
+      {
+        "level": "40",
+        "move": "Flare Blitz",
+        "type": "Fire",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "100"
+      }
+    ],
+    "moves_learnt_by_hm": [
+      {
+        "level": "01",
+        "move": "Cut",
+        "type": "Normal",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "95"
+      },
+      {
+        "level": "04",
+        "move": "Strength",
+        "type": "Normal",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "06",
+        "move": "Rock Smash",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "100"
+      }
+    ],
+    "moves_learnt_by_tm": [
+      {
+        "level": "01",
+        "move": "Mega Punch",
+        "type": "Normal",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "85"
+      },
+      {
+        "level": "03",
+        "move": "Swords Dance",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "05",
+        "move": "Mega Kick",
+        "type": "Normal",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "75"
+      },
+      {
+        "level": "06",
+        "move": "Toxic",
+        "type": "Poison",
+        "category": "status",
+        "power": "—",
+        "accuracy": "85"
+      },
+      {
+        "level": "08",
+        "move": "Body Slam",
+        "type": "Normal",
+        "category": "physical",
+        "power": "85",
+        "accuracy": "100"
+      },
+      {
+        "level": "09",
+        "move": "Take Down",
+        "type": "Normal",
+        "category": "physical",
+        "power": "90",
+        "accuracy": "85"
+      },
+      {
+        "level": "10",
+        "move": "Double-Edge",
+        "type": "Normal",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "100"
+      },
+      {
+        "level": "17",
+        "move": "Submission",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "80"
+      },
+      {
+        "level": "18",
+        "move": "Counter",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "19",
+        "move": "Seismic Toss",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "20",
+        "move": "Rage",
+        "type": "Normal",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "level": "23",
+        "move": "Dragon Rage",
+        "type": "Dragon",
+        "category": "special",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "28",
+        "move": "Dig",
+        "type": "Ground",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "100"
+      },
+      {
+        "level": "31",
+        "move": "Mimic",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "32",
+        "move": "Double Team",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "33",
+        "move": "Reflect",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "34",
+        "move": "Bide",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "38",
+        "move": "Fire Blast",
+        "type": "Fire",
+        "category": "special",
+        "power": "120",
+        "accuracy": "85"
+      },
+      {
+        "level": "39",
+        "move": "Swift",
+        "type": "Normal",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "level": "40",
+        "move": "Skull Bash",
+        "type": "Normal",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "100"
+      },
+      {
+        "level": "44",
+        "move": "Rest",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "50",
+        "move": "Substitute",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "01",
+        "move": "DynamicPunch",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "50"
+      },
+      {
+        "level": "02",
+        "move": "Headbutt",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "03",
+        "move": "Curse",
+        "type": "???",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "08",
+        "move": "Rock Smash",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "level": "10",
+        "move": "Hidden Power",
+        "type": "Normal",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "11",
+        "move": "Sunny Day",
+        "type": "Fire",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "13",
+        "move": "Snore",
+        "type": "Normal",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "17",
+        "move": "Protect",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "20",
+        "move": "Endure",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "21",
+        "move": "Frustration",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "23",
+        "move": "Iron Tail",
+        "type": "Steel",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "75"
+      },
+      {
+        "level": "24",
+        "move": "DragonBreath",
+        "type": "Dragon",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "27",
+        "move": "Return",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "31",
+        "move": "Mud-Slap",
+        "type": "Ground",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "level": "34",
+        "move": "Swagger",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "90"
+      },
+      {
+        "level": "35",
+        "move": "Sleep Talk",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "40",
+        "move": "Defense Curl",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "45",
+        "move": "Attract",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "48",
+        "move": "Fire Punch",
+        "type": "Fire",
+        "category": "special",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "49",
+        "move": "Fury Cutter",
+        "type": "Bug",
+        "category": "physical",
+        "power": "10",
+        "accuracy": "95"
+      },
+      {
+        "level": "01",
+        "move": "Focus Punch",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "150",
+        "accuracy": "100"
+      },
+      {
+        "level": "02",
+        "move": "Dragon Claw",
+        "type": "Dragon",
+        "category": "special",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "31",
+        "move": "Brick Break",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "35",
+        "move": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "power": "95",
+        "accuracy": "100"
+      },
+      {
+        "level": "40",
+        "move": "Aerial Ace",
+        "type": "Flying",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "level": "42",
+        "move": "Facade",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "43",
+        "move": "Secret Power",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "50",
+        "move": "Overheat",
+        "type": "Fire",
+        "category": "special",
+        "power": "140",
+        "accuracy": "90"
+      },
+      {
+        "level": "39",
+        "move": "Rock Tomb",
+        "type": "Rock",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "80"
+      },
+      {
+        "level": "56",
+        "move": "Fling",
+        "type": "Dark",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "58",
+        "move": "Endure",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "61",
+        "move": "Will-O-Wisp",
+        "type": "Fire",
+        "category": "status",
+        "power": "—",
+        "accuracy": "75"
+      },
+      {
+        "level": "65",
+        "move": "Shadow Claw",
+        "type": "Ghost",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "75",
+        "move": "Swords Dance",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "78",
+        "move": "Captivate",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "80",
+        "move": "Rock Slide",
+        "type": "Rock",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "90"
+      },
+      {
+        "level": "82",
+        "move": "Sleep Talk",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "83",
+        "move": "Natural Gift",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "87",
+        "move": "Swagger",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "90"
+      },
+      {
+        "level": "90",
+        "move": "Substitute",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "01",
+        "move": "Hone Claws",
+        "type": "Dark",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "43",
+        "move": "Flame Charge",
+        "type": "Fire",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "100"
+      },
+      {
+        "level": "48",
+        "move": "Round",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "49",
+        "move": "Echoed Voice",
+        "type": "Normal",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "59",
+        "move": "Incinerate",
+        "type": "Fire",
+        "category": "special",
+        "power": "30",
+        "accuracy": "100"
+      },
+      {
+        "level": "94",
+        "move": "Rock Smash",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "88",
+        "move": "Sleep Talk",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "98",
+        "move": "Power-Up Punch",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "100",
+        "move": "Confide",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "01",
+        "move": "Work Up",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "00",
+        "move": "Mega Punch",
+        "type": "Normal",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "85"
+      },
+      {
+        "level": "01",
+        "move": "Mega Kick",
+        "type": "Normal",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "75"
+      },
+      {
+        "level": "03",
+        "move": "Fire Punch",
+        "type": "Fire",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "05",
+        "move": "Thunder Punch",
+        "type": "Electric",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "13",
+        "move": "Fire Spin",
+        "type": "Fire",
+        "category": "special",
+        "power": "35",
+        "accuracy": "85"
+      },
+      {
+        "level": "15",
+        "move": "Dig",
+        "type": "Ground",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "21",
+        "move": "Rest",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "22",
+        "move": "Rock Slide",
+        "type": "Rock",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "90"
+      },
+      {
+        "level": "24",
+        "move": "Snore",
+        "type": "Normal",
+        "category": "special",
+        "power": "50",
+        "accuracy": "100"
+      },
+      {
+        "level": "25",
+        "move": "Protect",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "26",
+        "move": "Scary Face",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "31",
+        "move": "Attract",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "34",
+        "move": "Sunny Day",
+        "type": "Fire",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "37",
+        "move": "Beat Up",
+        "type": "Dark",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "38",
+        "move": "Will-O-Wisp",
+        "type": "Fire",
+        "category": "status",
+        "power": "—",
+        "accuracy": "85"
+      },
+      {
+        "level": "39",
+        "move": "Facade",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "40",
+        "move": "Swift",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "level": "41",
+        "move": "Helping Hand",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "43",
+        "move": "Brick Break",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "46",
+        "move": "Weather Ball",
+        "type": "Normal",
+        "category": "special",
+        "power": "50",
+        "accuracy": "100"
+      },
+      {
+        "level": "48",
+        "move": "Rock Tomb",
+        "type": "Rock",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "95"
+      },
+      {
+        "level": "59",
+        "move": "Fling",
+        "type": "Dark",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "68",
+        "move": "Fire Fang",
+        "type": "Fire",
+        "category": "physical",
+        "power": "65",
+        "accuracy": "95"
+      },
+      {
+        "level": "76",
+        "move": "Round",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "78",
+        "move": "Acrobatics",
+        "type": "Flying",
+        "category": "physical",
+        "power": "55",
+        "accuracy": "100"
+      },
+      {
+        "level": "94",
+        "move": "False Swipe",
+        "type": "Normal",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "01",
+        "move": "Take Down",
+        "type": "Normal",
+        "category": "physical",
+        "power": "90",
+        "accuracy": "85"
+      },
+      {
+        "level": "06",
+        "move": "Scary Face",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "07",
+        "move": "Protect",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "08",
+        "move": "Fire Fang",
+        "type": "Fire",
+        "category": "physical",
+        "power": "65",
+        "accuracy": "95"
+      },
+      {
+        "level": "24",
+        "move": "Fire Spin",
+        "type": "Fire",
+        "category": "special",
+        "power": "35",
+        "accuracy": "85"
+      },
+      {
+        "level": "25",
+        "move": "Facade",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "31",
+        "move": "Metal Claw",
+        "type": "Steel",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "95"
+      },
+      {
+        "level": "32",
+        "move": "Swift",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "level": "36",
+        "move": "Rock Tomb",
+        "type": "Rock",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "95"
+      },
+      {
+        "level": "38",
+        "move": "Flame Charge",
+        "type": "Fire",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "100"
+      },
+      {
+        "level": "43",
+        "move": "Fling",
+        "type": "Dark",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "44",
+        "move": "Dragon Tail",
+        "type": "Dragon",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "90"
+      },
+      {
+        "level": "47",
+        "move": "Endure",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "49",
+        "move": "Sunny Day",
+        "type": "Fire",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "55",
+        "move": "Dig",
+        "type": "Ground",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "57",
+        "move": "False Swipe",
+        "type": "Normal",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "58",
+        "move": "Brick Break",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "61",
+        "move": "Shadow Claw",
+        "type": "Ghost",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "66",
+        "move": "Body Slam",
+        "type": "Normal",
+        "category": "physical",
+        "power": "85",
+        "accuracy": "100"
+      },
+      {
+        "level": "67",
+        "move": "Fire Punch",
+        "type": "Fire",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "68",
+        "move": "Thunder Punch",
+        "type": "Electric",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "70",
+        "move": "Sleep Talk",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "78",
+        "move": "Dragon Claw",
+        "type": "Dragon",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "85",
+        "move": "Rest",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "86",
+        "move": "Rock Slide",
+        "type": "Rock",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "90"
+      },
+      {
+        "level": "88",
+        "move": "Swords Dance",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "100",
+        "move": "Dragon Dance",
+        "type": "Dragon",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "103",
+        "move": "Substitute",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "107",
+        "move": "Will-O-Wisp",
+        "type": "Fire",
+        "category": "status",
+        "power": "—",
+        "accuracy": "85"
+      },
+      {
+        "level": "108",
+        "move": "Crunch",
+        "type": "Dark",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "115",
+        "move": "Dragon Pulse",
+        "type": "Dragon",
+        "category": "special",
+        "power": "85",
+        "accuracy": "100"
+      },
+      {
+        "level": "118",
+        "move": "Heat Wave",
+        "type": "Fire",
+        "category": "special",
+        "power": "95",
+        "accuracy": "90"
+      },
+      {
+        "level": "125",
+        "move": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "power": "90",
+        "accuracy": "100"
+      },
+      {
+        "level": "130",
+        "move": "Helping Hand",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "141",
+        "move": "Fire Blast",
+        "type": "Fire",
+        "category": "special",
+        "power": "110",
+        "accuracy": "85"
+      },
+      {
+        "level": "144",
+        "move": "Fire Pledge",
+        "type": "Fire",
+        "category": "special",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "156",
+        "move": "Outrage",
+        "type": "Dragon",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "100"
+      },
+      {
+        "level": "157",
+        "move": "Overheat",
+        "type": "Fire",
+        "category": "special",
+        "power": "130",
+        "accuracy": "90"
+      },
+      {
+        "level": "158",
+        "move": "Focus Blast",
+        "type": "Fighting",
+        "category": "special",
+        "power": "120",
+        "accuracy": "70"
+      },
+      {
+        "level": "165",
+        "move": "Flare Blitz",
+        "type": "Fire",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "100"
+      },
+      {
+        "level": "171",
+        "move": "Tera Blast",
+        "type": "Normal",
+        "category": "special",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "172",
+        "move": "Roar",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "192",
+        "move": "Focus Punch",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "150",
+        "accuracy": "100"
+      },
+      {
+        "level": "193",
+        "move": "Weather Ball",
+        "type": "Normal",
+        "category": "special",
+        "power": "50",
+        "accuracy": "100"
+      },
+      {
+        "level": "207",
+        "move": "Temper Flare",
+        "type": "Fire",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "222",
+        "move": "Breaking Swipe",
+        "type": "Dragon",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "100"
+      }
+    ],
+    "egg_moves": [
+      {
+        "move": "AncientPower",
+        "type": "Rock",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "move": "Beat Up",
+        "type": "Dark",
+        "category": "special",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Belly Drum",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Bite",
+        "type": "Dark",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "move": "Outrage",
+        "type": "Dragon",
+        "category": "special",
+        "power": "90",
+        "accuracy": "100"
+      },
+      {
+        "move": "Rock Slide",
+        "type": "Rock",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "90"
+      },
+      {
+        "move": "Dragon Dance",
+        "type": "Dragon",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Swords Dance",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Crunch",
+        "type": "Dark",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "move": "Dragon Rush",
+        "type": "Dragon",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "75"
+      },
+      {
+        "move": "Flare Blitz",
+        "type": "Fire",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "100"
+      },
+      {
+        "move": "Metal Claw",
+        "type": "Steel",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "95"
+      },
+      {
+        "move": "Counter",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Dragon Pulse",
+        "type": "Dragon",
+        "category": "special",
+        "power": "90",
+        "accuracy": "100"
+      },
+      {
+        "move": "Focus Punch",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "150",
+        "accuracy": "100"
+      },
+      {
+        "move": "Air Cutter",
+        "type": "Flying",
+        "category": "special",
+        "power": "60",
+        "accuracy": "95"
+      },
+      {
+        "move": "Ancient Power",
+        "type": "Rock",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "move": "Dragon Tail",
+        "type": "Dragon",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "90"
+      },
+      {
+        "move": "Wing Attack",
+        "type": "Flying",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "move": "Iron Tail",
+        "type": "Steel",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "75"
+      }
+    ],
+    "transfer_only_moves": [
+      {
+        "move": "Body Slam",
+        "type": "Normal",
+        "category": "physical",
+        "power": "85",
+        "accuracy": "100"
+      },
+      {
+        "move": "Defense Curl",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Double-Edge",
+        "type": "Normal",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "100"
+      },
+      {
+        "move": "DynamicPunch",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "50"
+      },
+      {
+        "move": "Mega Kick",
+        "type": "Normal",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "75"
+      },
+      {
+        "move": "Mega Punch",
+        "type": "Normal",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "85"
+      },
+      {
+        "move": "Mimic",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Rage",
+        "type": "Normal",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "move": "Seismic Toss",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Captivate",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Endure",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Fury Cutter",
+        "type": "Bug",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "95"
+      },
+      {
+        "move": "Headbutt",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "move": "Mud-Slap",
+        "type": "Ground",
+        "category": "special",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "move": "Natural Gift",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Secret Power",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "move": "Swift",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "move": "Dynamic Punch",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "100",
+        "accuracy": "50"
+      },
+      {
+        "move": "Bide",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Curse",
+        "type": "Ghost",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Cut",
+        "type": "Normal",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "95"
+      },
+      {
+        "move": "Dig",
+        "type": "Ground",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "move": "Dragon Breath",
+        "type": "Dragon",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "move": "Hone Claws",
+        "type": "Dark",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Incinerate",
+        "type": "Fire",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "move": "Leer",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Power-Up Punch",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "move": "Reflect",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Rock Smash",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "move": "Skull Bash",
+        "type": "Normal",
+        "category": "physical",
+        "power": "130",
+        "accuracy": "100"
+      },
+      {
+        "move": "Strength",
+        "type": "Normal",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "move": "Submission",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "80"
+      },
+      {
+        "move": "Take Down",
+        "type": "Normal",
+        "category": "physical",
+        "power": "90",
+        "accuracy": "85"
+      }
+    ],
+    "pre_evolution_moves": [],
+    "special_moves": [],
+    "move_tutor_moves": [
+      {
+        "move": "Flamethrower",
+        "type": "Fire",
+        "category": "special",
+        "power": "95",
+        "accuracy": "100"
+      },
+      {
+        "move": "Body Slam",
+        "type": "Normal",
+        "category": "physical",
+        "power": "85",
+        "accuracy": "100"
+      },
+      {
+        "move": "Counter",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Double-Edge",
+        "type": "Normal",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "100"
+      },
+      {
+        "move": "Mega Kick",
+        "type": "Normal",
+        "category": "physical",
+        "power": "120",
+        "accuracy": "75"
+      },
+      {
+        "move": "Mega Punch",
+        "type": "Normal",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "85"
+      },
+      {
+        "move": "Mimic",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Rock Slide",
+        "type": "Rock",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "90"
+      },
+      {
+        "move": "Seismic Toss",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Substitute",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Swords Dance",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Fire Punch",
+        "type": "Fire",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "move": "Fury Cutter",
+        "type": "Bug",
+        "category": "physical",
+        "power": "10",
+        "accuracy": "95"
+      },
+      {
+        "move": "Heat Wave",
+        "type": "Fire",
+        "category": "special",
+        "power": "100",
+        "accuracy": "90"
+      },
+      {
+        "move": "Mud-Slap",
+        "type": "Ground",
+        "category": "special",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "move": "Snore",
+        "type": "Normal",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "move": "Swift",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "move": "ThunderPunch",
+        "type": "Electric",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "move": "Fire Pledge",
+        "type": "Fire",
+        "category": "special",
+        "power": "50",
+        "accuracy": "100"
+      }
+    ],
+    "moves_learnt_on_evolution": [],
+    "event_moves": [],
+    "form_moves": []
+  },
+  "locations": [
+    {
+      "game": "Red",
+      "locations": [
+        "Pallet Town"
+      ]
+    },
+    {
+      "game": "Blue",
+      "locations": [
+        "Pallet Town"
+      ]
+    },
+    {
+      "game": "Yellow",
+      "locations": [
+        "Route 24"
+      ]
+    },
+    {
+      "game": "Gold",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Silver",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Crystal",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Ruby",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Sapphire",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "FireRed",
+      "locations": [
+        "Pallet Town"
+      ]
+    },
+    {
+      "game": "LeafGreen",
+      "locations": [
+        "Pallet Town"
+      ]
+    },
+    {
+      "game": "Emerald",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Diamond",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Pearl",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Platinum",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "HeartGold",
+      "locations": [
+        "Pallet Town"
+      ]
+    },
+    {
+      "game": "SoulSilver",
+      "locations": [
+        "Pallet Town"
+      ]
+    },
+    {
+      "game": "Black",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "White",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Black 2",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "White 2",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "X",
+      "locations": [
+        "Lumiose City"
+      ]
+    },
+    {
+      "game": "Y",
+      "locations": [
+        "Lumiose City"
+      ]
+    },
+    {
+      "game": "Omega Ruby",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Alpha Sapphire",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Sun",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Moon",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Ultra Sun",
+      "locations": [
+        "Route 3"
+      ]
+    },
+    {
+      "game": "Ultra Moon",
+      "locations": [
+        "Route 3"
+      ]
+    },
+    {
+      "game": "Let's Go Pikachu",
+      "locations": [
+        "Route 3",
+        "Route 4",
+        "Route 24",
+        "Rock Tunnel"
+      ]
+    },
+    {
+      "game": "Let's Go Eevee",
+      "locations": [
+        "Route 3",
+        "Route 4",
+        "Route 24",
+        "Rock Tunnel"
+      ]
+    },
+    {
+      "game": "Sword",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Shield",
+      "locations": [
+        "Trade/migrate from another game"
+      ]
+    },
+    {
+      "game": "Brilliant Diamond",
+      "locations": [
+        "Volcanic Cave",
+        "Sandsear Cave",
+        "Typhlo Cavern"
+      ]
+    },
+    {
+      "game": "Shining Pearl",
+      "locations": [
+        "Volcanic Cave",
+        "Sandsear Cave",
+        "Typhlo Cavern"
+      ]
+    },
+    {
+      "game": "Legends: Arceus",
+      "locations": [
+        "Not available in this game"
+      ]
+    },
+    {
+      "game": "Scarlet",
+      "locations": [
+        "Location data not yet available"
+      ]
+    },
+    {
+      "game": "Violet",
+      "locations": [
+        "Location data not yet available"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "det1-4",
+      "name": "Charmander",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Reckless Charge",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "This Pokémon does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "det1",
+        "name": "Detective Pikachu",
+        "series": "Sun & Moon",
+        "printedTotal": 18,
+        "total": 18,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "DET",
+        "releaseDate": "2019/04/05",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/det1/symbol.png",
+          "logo": "https://images.pokemontcg.io/det1/logo.png"
+        }
+      },
+      "number": "4",
+      "rarity": "Common",
+      "artist": "MPC Film",
+      "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+      "imageUrl": "https://images.pokemontcg.io/det1/4_hires.png",
+      "market": {
+        "trendPrice": 0.42,
+        "url": "https://prices.pokemontcg.io/cardmarket/det1-4"
+      }
+    },
+    {
+      "id": "sm75-1",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Fire Fang",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Your opponent's Active Pokémon is now Burned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm75",
+        "name": "Dragon Majesty",
+        "series": "Sun & Moon",
+        "printedTotal": 70,
+        "total": 80,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "DRM",
+        "releaseDate": "2018/09/07",
+        "updatedAt": "2018/10/01 21:54:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm75/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm75/logo.png"
+        }
+      },
+      "number": "1",
+      "rarity": "Common",
+      "artist": "tetsuya koizumi",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/sm75/1_hires.png",
+      "market": {
+        "trendPrice": 1.31,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm75-1"
+      }
+    },
+    {
+      "id": "sm115-7",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Gnaw",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm115",
+        "name": "Hidden Fates",
+        "series": "Sun & Moon",
+        "printedTotal": 68,
+        "total": 69,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "HIF",
+        "releaseDate": "2019/08/23",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm115/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm115/logo.png"
+        }
+      },
+      "number": "7",
+      "rarity": "Common",
+      "artist": "Megumi Mizutani",
+      "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+      "imageUrl": "https://images.pokemontcg.io/sm115/7_hires.png",
+      "market": {
+        "trendPrice": 0.07,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm115-7"
+      }
+    },
+    {
+      "id": "sm9-11",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Reprisal",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "This attack does 20 damage for each damage counter on this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm9",
+        "name": "Team Up",
+        "series": "Sun & Moon",
+        "printedTotal": 181,
+        "total": 198,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "TEU",
+        "releaseDate": "2019/02/01",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm9/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm9/logo.png"
+        }
+      },
+      "number": "11",
+      "rarity": "Common",
+      "artist": "Naoyo Kimura",
+      "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+      "imageUrl": "https://images.pokemontcg.io/sm9/11_hires.png",
+      "market": {
+        "trendPrice": 0.34,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm9-11"
+      }
+    },
+    {
+      "id": "sm9-12",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "Discard an Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm9",
+        "name": "Team Up",
+        "series": "Sun & Moon",
+        "printedTotal": 181,
+        "total": 198,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "TEU",
+        "releaseDate": "2019/02/01",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm9/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm9/logo.png"
+        }
+      },
+      "number": "12",
+      "rarity": "Common",
+      "artist": "Atsuko Nishida",
+      "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+      "imageUrl": "https://images.pokemontcg.io/sm9/12_hires.png",
+      "market": {
+        "trendPrice": 0.34,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm9-12"
+      }
+    },
+    {
+      "id": "sma-SV6",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Fire Fang",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Your opponent's Active Pokémon is now Burned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "sma",
+        "name": "Hidden Fates Shiny Vault",
+        "series": "Sun & Moon",
+        "printedTotal": 94,
+        "total": 94,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2019/08/23",
+        "updatedAt": "2021/09/01 05:37:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sma/symbol.png",
+          "logo": "https://images.pokemontcg.io/sma/logo.png"
+        }
+      },
+      "number": "SV6",
+      "rarity": "Rare Shiny",
+      "artist": "kirisAki",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/sma/SV6_hires.png",
+      "market": {
+        "trendPrice": 17.87,
+        "url": "https://prices.pokemontcg.io/cardmarket/sma-SV6"
+      }
+    },
+    {
+      "id": "bw11-17",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Draw In",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach 2 Fire Energy cards from your discard pile to this Pokémon."
+        },
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "bw11",
+        "name": "Legendary Treasures",
+        "series": "Black & White",
+        "printedTotal": 113,
+        "total": 140,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "LTR",
+        "releaseDate": "2013/11/06",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/bw11/symbol.png",
+          "logo": "https://images.pokemontcg.io/bw11/logo.png"
+        }
+      },
+      "number": "17",
+      "rarity": "Common",
+      "artist": "match",
+      "flavorText": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+      "imageUrl": "https://images.pokemontcg.io/bw11/17_hires.png",
+      "market": {
+        "trendPrice": 1.47,
+        "url": "https://prices.pokemontcg.io/cardmarket/bw11-17"
+      }
+    },
+    {
+      "id": "pop5-10",
+      "name": "Charmander δ",
+      "hp": "50",
+      "types": [
+        "Lightning"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Bite",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "pop5",
+        "name": "POP Series 5",
+        "series": "POP",
+        "printedTotal": 17,
+        "total": 17,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "releaseDate": "2007/03/01",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/pop5/symbol.png",
+          "logo": "https://images.pokemontcg.io/pop5/logo.png"
+        }
+      },
+      "number": "10",
+      "rarity": "Common",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/pop5/10_hires.png",
+      "market": {
+        "trendPrice": 8.37,
+        "url": "https://prices.pokemontcg.io/cardmarket/pop5-10"
+      }
+    },
+    {
+      "id": "xy12-9",
+      "name": "Charmander",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Discard a Fire Energy attached to this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "xy12",
+        "name": "Evolutions",
+        "series": "XY",
+        "printedTotal": 108,
+        "total": 113,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "EVO",
+        "releaseDate": "2016/11/02",
+        "updatedAt": "2020/09/25 10:09:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/xy12/symbol.png",
+          "logo": "https://images.pokemontcg.io/xy12/logo.png"
+        }
+      },
+      "number": "9",
+      "rarity": "Common",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/xy12/9_hires.png",
+      "market": {
+        "trendPrice": 0.09,
+        "url": "https://prices.pokemontcg.io/cardmarket/xy12-9"
+      }
+    },
+    {
+      "id": "bw7-18",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Draw In",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Attach 2 Fire Energy cards from your discard pile to this Pokémon."
+        },
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "bw7",
+        "name": "Boundaries Crossed",
+        "series": "Black & White",
+        "printedTotal": 149,
+        "total": 153,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "BCR",
+        "releaseDate": "2012/11/07",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/bw7/symbol.png",
+          "logo": "https://images.pokemontcg.io/bw7/logo.png"
+        }
+      },
+      "number": "18",
+      "rarity": "Common",
+      "artist": "Akira Komayama",
+      "flavorText": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+      "imageUrl": "https://images.pokemontcg.io/bw7/18_hires.png",
+      "market": {
+        "trendPrice": 2.92,
+        "url": "https://prices.pokemontcg.io/cardmarket/bw7-18"
+      }
+    },
+    {
+      "id": "sm3-18",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Flame Tail",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm3",
+        "name": "Burning Shadows",
+        "series": "Sun & Moon",
+        "printedTotal": 147,
+        "total": 177,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "BUS",
+        "releaseDate": "2017/08/05",
+        "updatedAt": "2022/10/11 21:39:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm3/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm3/logo.png"
+        }
+      },
+      "number": "18",
+      "rarity": "Common",
+      "artist": "Kagemaru Himeno",
+      "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+      "imageUrl": "https://images.pokemontcg.io/sm3/18_hires.png",
+      "market": {
+        "trendPrice": 0.07,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm3-18"
+      }
+    },
+    {
+      "id": "sm3-18a",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Flame Tail",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sm3",
+        "name": "Burning Shadows",
+        "series": "Sun & Moon",
+        "printedTotal": 147,
+        "total": 177,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "BUS",
+        "releaseDate": "2017/08/05",
+        "updatedAt": "2022/10/11 21:39:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sm3/symbol.png",
+          "logo": "https://images.pokemontcg.io/sm3/logo.png"
+        }
+      },
+      "number": "18a",
+      "rarity": "Common",
+      "artist": "Masakazu Fukuda",
+      "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+      "imageUrl": "https://images.pokemontcg.io/sm3/18a_hires.png",
+      "market": {
+        "trendPrice": 7.1,
+        "url": "https://prices.pokemontcg.io/cardmarket/sm3-18a"
+      }
+    },
+    {
+      "id": "swsh4-23",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Collect",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Draw a card."
+        },
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "swsh4",
+        "name": "Vivid Voltage",
+        "series": "Sword & Shield",
+        "printedTotal": 185,
+        "total": 203,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "VIV",
+        "releaseDate": "2020/11/13",
+        "updatedAt": "2020/11/13 16:20:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swsh4/symbol.png",
+          "logo": "https://images.pokemontcg.io/swsh4/logo.png"
+        }
+      },
+      "number": "23",
+      "rarity": "Common",
+      "artist": "MAHOU",
+      "flavorText": "It has a preference for hot things. When it rains, steam is said to spout from the tip of its tail.",
+      "imageUrl": "https://images.pokemontcg.io/swsh4/23_hires.png",
+      "market": {
+        "trendPrice": 0.11,
+        "url": "https://prices.pokemontcg.io/cardmarket/swsh4-23"
+      }
+    },
+    {
+      "id": "base1-46",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Discard 1 Fire Energy card attached to Charmander in order to use this attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "base1",
+        "name": "Base",
+        "series": "Base",
+        "printedTotal": 102,
+        "total": 102,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "BS",
+        "releaseDate": "1999/01/09",
+        "updatedAt": "2022/10/10 15:12:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/base1/symbol.png",
+          "logo": "https://images.pokemontcg.io/base1/logo.png"
+        }
+      },
+      "number": "46",
+      "rarity": "Common",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": "Obviously prefers hot places. If it gets caught in the rain, steam is said to spout from the tip of its tail.",
+      "imageUrl": "https://images.pokemontcg.io/base1/46_hires.png",
+      "market": {
+        "trendPrice": 30.31,
+        "url": "https://prices.pokemontcg.io/cardmarket/base1-46"
+      }
+    },
+    {
+      "id": "ex14-48",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Retaliate",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Does 10 damage times the number of damage counters on Charmander."
+        },
+        {
+          "name": "Flame Tail",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ex14",
+        "name": "Crystal Guardians",
+        "series": "EX",
+        "printedTotal": 100,
+        "total": 100,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "CG",
+        "releaseDate": "2006/08/01",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ex14/symbol.png",
+          "logo": "https://images.pokemontcg.io/ex14/logo.png"
+        }
+      },
+      "number": "48",
+      "rarity": "Common",
+      "artist": "Atsuko Nishida",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ex14/48_hires.png",
+      "market": {
+        "trendPrice": 1.39,
+        "url": "https://prices.pokemontcg.io/cardmarket/ex14-48"
+      }
+    },
+    {
+      "id": "ex14-49",
+      "name": "Charmander δ",
+      "hp": "50",
+      "types": [
+        "Lightning"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Bite",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ex14",
+        "name": "Crystal Guardians",
+        "series": "EX",
+        "printedTotal": 100,
+        "total": 100,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "CG",
+        "releaseDate": "2006/08/01",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ex14/symbol.png",
+          "logo": "https://images.pokemontcg.io/ex14/logo.png"
+        }
+      },
+      "number": "49",
+      "rarity": "Common",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ex14/49_hires.png",
+      "market": {
+        "trendPrice": 2.12,
+        "url": "https://prices.pokemontcg.io/cardmarket/ex14-49"
+      }
+    },
+    {
+      "id": "base5-50",
+      "name": "Charmander",
+      "hp": "40",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Fire Tail",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "base5",
+        "name": "Team Rocket",
+        "series": "Base",
+        "printedTotal": 82,
+        "total": 83,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "TR",
+        "releaseDate": "2000/04/24",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/base5/symbol.png",
+          "logo": "https://images.pokemontcg.io/base5/logo.png"
+        }
+      },
+      "number": "50",
+      "rarity": "Common",
+      "artist": "Kagemaru Himeno",
+      "flavorText": "Many people find it cute and try to hold it, only to be burned by its tail.",
+      "imageUrl": "https://images.pokemontcg.io/base5/50_hires.png",
+      "market": {
+        "trendPrice": 1.4,
+        "url": "https://prices.pokemontcg.io/cardmarket/base5-50"
+      }
+    },
+    {
+      "id": "ex16-48",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Smokescreen",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ex16",
+        "name": "Power Keepers",
+        "series": "EX",
+        "printedTotal": 108,
+        "total": 108,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "PK",
+        "releaseDate": "2007/02/02",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ex16/symbol.png",
+          "logo": "https://images.pokemontcg.io/ex16/logo.png"
+        }
+      },
+      "number": "48",
+      "rarity": "Common",
+      "artist": "Sachiko Adachi",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ex16/48_hires.png",
+      "market": {
+        "trendPrice": 0.32,
+        "url": "https://prices.pokemontcg.io/cardmarket/ex16-48"
+      }
+    },
+    {
+      "id": "pl4-59",
+      "name": "Charmander",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Call for Friends",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Search your deck for a Fire Basic Pokémon, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+        },
+        {
+          "name": "Steady Firebreathing",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "pl4",
+        "name": "Arceus",
+        "series": "Platinum",
+        "printedTotal": 99,
+        "total": 111,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "AR",
+        "releaseDate": "2009/11/04",
+        "updatedAt": "2021/07/15 11:30:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/pl4/symbol.png",
+          "logo": "https://images.pokemontcg.io/pl4/logo.png"
+        }
+      },
+      "number": "59",
+      "rarity": "Common",
+      "artist": "Suwama Chiaki",
+      "flavorText": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+      "imageUrl": "https://images.pokemontcg.io/pl4/59_hires.png",
+      "market": {
+        "trendPrice": 0.72,
+        "url": "https://prices.pokemontcg.io/cardmarket/pl4-59"
+      }
+    },
+    {
+      "id": "gym2-60",
+      "name": "Blaine's Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Fire Tail Slap",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "20",
+          "text": "Use this attack only if there are any Fire Energy cards attached to Blaine's Charmander. Flip a coin. If tails, discard 1 of those cards."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "gym2",
+        "name": "Gym Challenge",
+        "series": "Gym",
+        "printedTotal": 132,
+        "total": 132,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "G2",
+        "releaseDate": "2000/10/16",
+        "updatedAt": "2022/10/10 15:12:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/gym2/symbol.png",
+          "logo": "https://images.pokemontcg.io/gym2/logo.png"
+        }
+      },
+      "number": "60",
+      "rarity": "Common",
+      "artist": "Ken Sugimori",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/gym2/60_hires.png",
+      "market": {
+        "trendPrice": 2.7,
+        "url": "https://prices.pokemontcg.io/cardmarket/gym2-60"
+      }
+    },
+    {
+      "id": "gym1-61",
+      "name": "Blaine's Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Kindle",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Discard 1 Energy card attached to Blaine's Charmander in order to use this attack. If the Defending Pokémon has any Energy cards attached to it, choose 1 of them and discard it."
+        },
+        {
+          "name": "Slash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "gym1",
+        "name": "Gym Heroes",
+        "series": "Gym",
+        "printedTotal": 132,
+        "total": 132,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "G1",
+        "releaseDate": "2000/08/14",
+        "updatedAt": "2022/10/10 15:12:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/gym1/symbol.png",
+          "logo": "https://images.pokemontcg.io/gym1/logo.png"
+        }
+      },
+      "number": "61",
+      "rarity": "Common",
+      "artist": "Ken Sugimori",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/gym1/61_hires.png",
+      "market": {
+        "trendPrice": 2.42,
+        "url": "https://prices.pokemontcg.io/cardmarket/gym1-61"
+      }
+    },
+    {
+      "id": "ex6-57",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Singe",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "The Defending Pokémon is now Burned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ex6",
+        "name": "FireRed & LeafGreen",
+        "series": "EX",
+        "printedTotal": 112,
+        "total": 116,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "RG",
+        "releaseDate": "2004/09/01",
+        "updatedAt": "2019/01/28 16:44:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ex6/symbol.png",
+          "logo": "https://images.pokemontcg.io/ex6/logo.png"
+        }
+      },
+      "number": "57",
+      "rarity": "Common",
+      "artist": "Kouki Saitou",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ex6/57_hires.png",
+      "market": {
+        "trendPrice": 3.39,
+        "url": "https://prices.pokemontcg.io/cardmarket/ex6-57"
+      }
+    },
+    {
+      "id": "ex6-58",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Slash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ex6",
+        "name": "FireRed & LeafGreen",
+        "series": "EX",
+        "printedTotal": 112,
+        "total": 116,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "RG",
+        "releaseDate": "2004/09/01",
+        "updatedAt": "2019/01/28 16:44:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ex6/symbol.png",
+          "logo": "https://images.pokemontcg.io/ex6/logo.png"
+        }
+      },
+      "number": "58",
+      "rarity": "Common",
+      "artist": "Midori Harada",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ex6/58_hires.png",
+      "market": {
+        "trendPrice": 0.71,
+        "url": "https://prices.pokemontcg.io/cardmarket/ex6-58"
+      }
+    },
+    {
+      "id": "base4-69",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Discard 1 Fire Energy card attached to Charmander in order to use this attack."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "base4",
+        "name": "Base Set 2",
+        "series": "Base",
+        "printedTotal": 130,
+        "total": 130,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "B2",
+        "releaseDate": "2000/02/24",
+        "updatedAt": "2022/10/10 15:12:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/base4/symbol.png",
+          "logo": "https://images.pokemontcg.io/base4/logo.png"
+        }
+      },
+      "number": "69",
+      "rarity": "Common",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": "Obviously prefers hot places. If it gets caught in the rain, steam is said to spout from the tip of its tail.",
+      "imageUrl": "https://images.pokemontcg.io/base4/69_hires.png",
+      "market": {
+        "trendPrice": 1.44,
+        "url": "https://prices.pokemontcg.io/cardmarket/base4-69"
+      }
+    },
+    {
+      "id": "base6-70",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Discard 1 Fire Energy card attached to Charmander or this attack does nothing."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "base6",
+        "name": "Legendary Collection",
+        "series": "Other",
+        "printedTotal": 110,
+        "total": 110,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "LC",
+        "releaseDate": "2002/05/24",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/base6/symbol.png",
+          "logo": "https://images.pokemontcg.io/base6/logo.png"
+        }
+      },
+      "number": "70",
+      "rarity": "Common",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": "Obviously prefers hot places. If it gets caught in the rain, steam is said to spout from the tip of its tail.",
+      "imageUrl": "https://images.pokemontcg.io/base6/70_hires.png",
+      "market": {
+        "trendPrice": 1.85,
+        "url": "https://prices.pokemontcg.io/cardmarket/base6-70"
+      }
+    },
+    {
+      "id": "dp3-82",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Gnaw",
+          "cost": [],
+          "convertedEnergyCost": 0,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Lava Burn",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "+10"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "dp3",
+        "name": "Secret Wonders",
+        "series": "Diamond & Pearl",
+        "printedTotal": 132,
+        "total": 132,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "SW",
+        "releaseDate": "2007/11/01",
+        "updatedAt": "2018/03/04 10:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/dp3/symbol.png",
+          "logo": "https://images.pokemontcg.io/dp3/logo.png"
+        }
+      },
+      "number": "82",
+      "rarity": "Common",
+      "artist": "Masakazu Fukuda",
+      "flavorText": "The fire on the tip of its tail is a measure of its life. If healthy, its tail burns intensely.",
+      "imageUrl": "https://images.pokemontcg.io/dp3/82_hires.png",
+      "market": {
+        "trendPrice": 0.4,
+        "url": "https://prices.pokemontcg.io/cardmarket/dp3-82"
+      }
+    },
+    {
+      "id": "ex3-98",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Rage",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Does 10 damage plus 10 more damage for each damage counter on Charmander."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ex3",
+        "name": "Dragon",
+        "series": "EX",
+        "printedTotal": 97,
+        "total": 100,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "DR",
+        "releaseDate": "2003/11/24",
+        "updatedAt": "2023/02/16 05:47:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ex3/symbol.png",
+          "logo": "https://images.pokemontcg.io/ex3/logo.png"
+        }
+      },
+      "number": "98",
+      "rarity": "Rare Secret",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ex3/98_hires.png",
+      "market": {
+        "trendPrice": 52.43,
+        "url": "https://prices.pokemontcg.io/cardmarket/ex3-98"
+      }
+    },
+    {
+      "id": "g1-RC3",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Playful",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20×",
+          "text": "Flip a coin. If heads, this attack does 20 damage times the number of damage counters on this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless",
+        "Colorless"
+      ],
+      "set": {
+        "id": "g1",
+        "name": "Generations",
+        "series": "XY",
+        "printedTotal": 83,
+        "total": 117,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "GEN",
+        "releaseDate": "2016/02/22",
+        "updatedAt": "2020/08/14 09:35:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/g1/symbol.png",
+          "logo": "https://images.pokemontcg.io/g1/logo.png"
+        }
+      },
+      "number": "RC3",
+      "rarity": "Common",
+      "artist": "Akira Komayama",
+      "flavorText": "My Charmander is so rambunctious! I wonder if we can become good friends?",
+      "imageUrl": "https://images.pokemontcg.io/g1/RC3_hires.png",
+      "market": {
+        "trendPrice": 4.89,
+        "url": "https://prices.pokemontcg.io/cardmarket/g1-RC3"
+      }
+    },
+    {
+      "id": "ecard1-97",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Tail Rap",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10×",
+          "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+        },
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ecard1",
+        "name": "Expedition Base Set",
+        "series": "E-Card",
+        "printedTotal": 165,
+        "total": 165,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "EX",
+        "releaseDate": "2002/09/15",
+        "updatedAt": "2022/10/10 15:12:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ecard1/symbol.png",
+          "logo": "https://images.pokemontcg.io/ecard1/logo.png"
+        }
+      },
+      "number": "97",
+      "rarity": "Common",
+      "artist": "Masako Yamashita",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ecard1/97_hires.png",
+      "market": {
+        "trendPrice": 2.65,
+        "url": "https://prices.pokemontcg.io/cardmarket/ecard1-97"
+      }
+    },
+    {
+      "id": "ecard1-98",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Gnaw",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Searing Flame",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10",
+          "text": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ecard1",
+        "name": "Expedition Base Set",
+        "series": "E-Card",
+        "printedTotal": 165,
+        "total": 165,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "EX",
+        "releaseDate": "2002/09/15",
+        "updatedAt": "2022/10/10 15:12:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ecard1/symbol.png",
+          "logo": "https://images.pokemontcg.io/ecard1/logo.png"
+        }
+      },
+      "number": "98",
+      "rarity": "Common",
+      "artist": "Yuichi Sawayama",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ecard1/98_hires.png",
+      "market": {
+        "trendPrice": 7.41,
+        "url": "https://prices.pokemontcg.io/cardmarket/ecard1-98"
+      }
+    },
+    {
+      "id": "dp7-101",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": "Discard a Fire Energy attached to Charmander."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "dp7",
+        "name": "Stormfront",
+        "series": "Diamond & Pearl",
+        "printedTotal": 100,
+        "total": 106,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "SF",
+        "releaseDate": "2008/11/01",
+        "updatedAt": "2020/05/01 16:06:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/dp7/symbol.png",
+          "logo": "https://images.pokemontcg.io/dp7/logo.png"
+        }
+      },
+      "number": "101",
+      "rarity": "Rare Secret",
+      "artist": "Mitsuhiro Arita",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/dp7/101_hires.png",
+      "market": {
+        "trendPrice": 27.78,
+        "url": "https://prices.pokemontcg.io/cardmarket/dp7-101"
+      }
+    },
+    {
+      "id": "ex6-113",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Rage",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "10+",
+          "text": "Does 10 damage plus 10 more damage for each damage counter on Charmander."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "ex6",
+        "name": "FireRed & LeafGreen",
+        "series": "EX",
+        "printedTotal": 112,
+        "total": 116,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "ptcgoCode": "RG",
+        "releaseDate": "2004/09/01",
+        "updatedAt": "2019/01/28 16:44:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/ex6/symbol.png",
+          "logo": "https://images.pokemontcg.io/ex6/logo.png"
+        }
+      },
+      "number": "113",
+      "rarity": "Rare Secret",
+      "artist": "Ken Sugimori",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/ex6/113_hires.png",
+      "market": {
+        "trendPrice": 38.68,
+        "url": "https://prices.pokemontcg.io/cardmarket/ex6-113"
+      }
+    },
+    {
+      "id": "swshp-SWSH092",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Collect",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Draw a card."
+        },
+        {
+          "name": "Flare",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "swshp",
+        "name": "SWSH Black Star Promos",
+        "series": "Sword & Shield",
+        "printedTotal": 307,
+        "total": 304,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SW",
+        "releaseDate": "2019/11/15",
+        "updatedAt": "2022/07/23 20:15:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swshp/symbol.png",
+          "logo": "https://images.pokemontcg.io/swshp/logo.png"
+        }
+      },
+      "number": "SWSH092",
+      "rarity": "Promo",
+      "artist": "Uta",
+      "flavorText": "It has a preference for hot things. When it rains, steam is said to spout from the tip of its tail.",
+      "imageUrl": "https://images.pokemontcg.io/swshp/SWSH092_hires.png",
+      "market": {
+        "trendPrice": 4.47,
+        "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH092"
+      }
+    },
+    {
+      "id": "mcd21-9",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Scratch",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Flame Tail",
+          "cost": [
+            "Fire",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "mcd21",
+        "name": "McDonald's Collection 2021",
+        "series": "Other",
+        "printedTotal": 25,
+        "total": 25,
+        "legalities": {
+          "unlimited": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2021/02/09",
+        "updatedAt": "2022/10/10 15:12:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/mcd21/symbol.png",
+          "logo": "https://images.pokemontcg.io/mcd21/logo.png"
+        }
+      },
+      "number": "9",
+      "rarity": null,
+      "artist": "Kagemaru Himeno",
+      "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+      "imageUrl": "https://images.pokemontcg.io/mcd21/9_hires.png",
+      "market": {
+        "trendPrice": 2.79,
+        "url": "https://prices.pokemontcg.io/cardmarket/mcd21-9"
+      }
+    },
+    {
+      "id": "tk2b-2",
+      "name": "Charmander",
+      "hp": "50",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Headbutt",
+          "cost": [
+            "Colorless"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": ""
+        },
+        {
+          "name": "Slash",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "20",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "tk2b",
+        "name": "EX Trainer Kit 2 Minun",
+        "series": "EX",
+        "printedTotal": 12,
+        "total": 12,
+        "legalities": {
+          "unlimited": "Legal"
+        },
+        "releaseDate": "2006/03/01",
+        "updatedAt": "2022/01/13 20:44:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/tk2b/symbol.png",
+          "logo": "https://images.pokemontcg.io/tk2b/logo.png"
+        }
+      },
+      "number": "2",
+      "rarity": null,
+      "artist": "Midori Harada",
+      "flavorText": null,
+      "imageUrl": "https://images.pokemontcg.io/tk2b/2_hires.png",
+      "market": {
+        "trendPrice": null,
+        "url": "https://prices.pokemontcg.io/cardmarket/tk2b-2"
+      }
+    },
+    {
+      "id": "pgo-8",
+      "name": "Charmander",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Tail on Fire",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Search your deck for a Fire Energy card and attach it to this Pokémon. Then, shuffle your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "pgo",
+        "name": "Pokémon GO",
+        "series": "Sword & Shield",
+        "printedTotal": 78,
+        "total": 88,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PGO",
+        "releaseDate": "2022/07/01",
+        "updatedAt": "2022/07/06 17:07:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/pgo/symbol.png",
+          "logo": "https://images.pokemontcg.io/pgo/logo.png"
+        }
+      },
+      "number": "8",
+      "rarity": "Common",
+      "artist": "saino misaki",
+      "flavorText": "It has a preference for hot things. When it rains, steam is said to spout from the tip of its tail.",
+      "imageUrl": "https://images.pokemontcg.io/pgo/8_hires.png",
+      "market": {
+        "trendPrice": 0.05,
+        "url": "https://prices.pokemontcg.io/cardmarket/pgo-8"
+      }
+    },
+    {
+      "id": "swshp-SWSH232",
+      "name": "Charmander",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Tail on Fire",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "10",
+          "text": "Search your deck for a Fire Energy card and attach it to this Pokémon. Then, shuffle your deck."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "swshp",
+        "name": "SWSH Black Star Promos",
+        "series": "Sword & Shield",
+        "printedTotal": 307,
+        "total": 304,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SW",
+        "releaseDate": "2019/11/15",
+        "updatedAt": "2022/07/23 20:15:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/swshp/symbol.png",
+          "logo": "https://images.pokemontcg.io/swshp/logo.png"
+        }
+      },
+      "number": "SWSH232",
+      "rarity": "Promo",
+      "artist": "Saya Tsuruta",
+      "flavorText": "It has a preference for hot things. When it rains, steam is said to spout from the tip of its tail.",
+      "imageUrl": "https://images.pokemontcg.io/swshp/SWSH232_hires.png",
+      "market": {
+        "trendPrice": 2.67,
+        "url": "https://prices.pokemontcg.io/cardmarket/swshp-SWSH232"
+      }
+    },
+    {
+      "id": "sv3-26",
+      "name": "Charmander",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Heat Tackle",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv3",
+        "name": "Obsidian Flames",
+        "series": "Scarlet & Violet",
+        "printedTotal": 197,
+        "total": 230,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2023/08/11",
+        "updatedAt": "2023/08/11 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv3/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv3/logo.png"
+        }
+      },
+      "number": "26",
+      "rarity": "Common",
+      "artist": "DOM",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/sv3/26_hires.png",
+      "market": {
+        "trendPrice": 0.44,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv3-26"
+      }
+    },
+    {
+      "id": "svp-44",
+      "name": "Charmander",
+      "hp": "60",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Heat Tackle",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "30",
+          "text": "This Pokémon also does 10 damage to itself."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "svp",
+        "name": "Scarlet & Violet Black Star Promos",
+        "series": "Scarlet & Violet",
+        "printedTotal": 215,
+        "total": 196,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SV",
+        "releaseDate": "2023/01/01",
+        "updatedAt": "2024/11/09 13:20:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/svp/symbol.png",
+          "logo": "https://images.pokemontcg.io/svp/logo.png"
+        }
+      },
+      "number": "44",
+      "rarity": "Promo",
+      "artist": "MINAMINAMI Take",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/svp/44_hires.png",
+      "market": {
+        "trendPrice": 30.72,
+        "url": "https://prices.pokemontcg.io/cardmarket/svp-44"
+      }
+    },
+    {
+      "id": "sv3pt5-4",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Blazing Destruction",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard a Stadium in play."
+        },
+        {
+          "name": "Steady Firebreathing",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv3pt5",
+        "name": "151",
+        "series": "Scarlet & Violet",
+        "printedTotal": 165,
+        "total": 207,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2023/09/22",
+        "updatedAt": "2023/09/22 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv3pt5/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv3pt5/logo.png"
+        }
+      },
+      "number": "4",
+      "rarity": "Common",
+      "artist": "GIDORA",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/sv3pt5/4_hires.png",
+      "market": {
+        "trendPrice": 60.54,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv3pt5-4"
+      }
+    },
+    {
+      "id": "sv3pt5-168",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Blazing Destruction",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard a Stadium in play."
+        },
+        {
+          "name": "Steady Firebreathing",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv3pt5",
+        "name": "151",
+        "series": "Scarlet & Violet",
+        "printedTotal": 165,
+        "total": 207,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2023/09/22",
+        "updatedAt": "2023/09/22 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv3pt5/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv3pt5/logo.png"
+        }
+      },
+      "number": "168",
+      "rarity": "Illustration Rare",
+      "artist": "miki kudo",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/sv3pt5/168_hires.png",
+      "market": {
+        "trendPrice": 53.66,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv3pt5-168"
+      }
+    },
+    {
+      "id": "svp-47",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [],
+      "attacks": [
+        {
+          "name": "Ember",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "40",
+          "text": "Discard an Energy from this Pokémon."
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "svp",
+        "name": "Scarlet & Violet Black Star Promos",
+        "series": "Scarlet & Violet",
+        "printedTotal": 215,
+        "total": 196,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "ptcgoCode": "PR-SV",
+        "releaseDate": "2023/01/01",
+        "updatedAt": "2024/11/09 13:20:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/svp/symbol.png",
+          "logo": "https://images.pokemontcg.io/svp/logo.png"
+        }
+      },
+      "number": "47",
+      "rarity": "Promo",
+      "artist": "NC Empire",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/svp/47_hires.png",
+      "market": {
+        "trendPrice": 0.38,
+        "url": "https://prices.pokemontcg.io/cardmarket/svp-47"
+      }
+    },
+    {
+      "id": "sv4pt5-7",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Blazing Destruction",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard a Stadium in play."
+        },
+        {
+          "name": "Steady Firebreathing",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv4pt5",
+        "name": "Paldean Fates",
+        "series": "Scarlet & Violet",
+        "printedTotal": 91,
+        "total": 245,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2024/01/26",
+        "updatedAt": "2024/01/25 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv4pt5/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv4pt5/logo.png"
+        }
+      },
+      "number": "7",
+      "rarity": "Common",
+      "artist": "GIDORA",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/sv4pt5/7_hires.png",
+      "market": {
+        "trendPrice": 0.06,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv4pt5-7"
+      }
+    },
+    {
+      "id": "sv4pt5-109",
+      "name": "Charmander",
+      "hp": "70",
+      "types": [
+        "Fire"
+      ],
+      "subtypes": [
+        "Basic"
+      ],
+      "evolvesTo": [
+        "Charmeleon"
+      ],
+      "attacks": [
+        {
+          "name": "Blazing Destruction",
+          "cost": [
+            "Fire"
+          ],
+          "convertedEnergyCost": 1,
+          "damage": "",
+          "text": "Discard a Stadium in play."
+        },
+        {
+          "name": "Steady Firebreathing",
+          "cost": [
+            "Fire",
+            "Fire"
+          ],
+          "convertedEnergyCost": 2,
+          "damage": "30",
+          "text": ""
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "Water",
+          "value": "×2"
+        }
+      ],
+      "retreatCost": [
+        "Colorless"
+      ],
+      "set": {
+        "id": "sv4pt5",
+        "name": "Paldean Fates",
+        "series": "Scarlet & Violet",
+        "printedTotal": 91,
+        "total": 245,
+        "legalities": {
+          "unlimited": "Legal",
+          "standard": "Legal",
+          "expanded": "Legal"
+        },
+        "releaseDate": "2024/01/26",
+        "updatedAt": "2024/01/25 15:00:00",
+        "images": {
+          "symbol": "https://images.pokemontcg.io/sv4pt5/symbol.png",
+          "logo": "https://images.pokemontcg.io/sv4pt5/logo.png"
+        }
+      },
+      "number": "109",
+      "rarity": "Shiny Rare",
+      "artist": "sowsow",
+      "flavorText": "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
+      "imageUrl": "https://images.pokemontcg.io/sv4pt5/109_hires.png",
+      "market": {
+        "trendPrice": 20.04,
+        "url": "https://prices.pokemontcg.io/cardmarket/sv4pt5-109"
+      }
+    }
+  ],
+  "sprites": [
+    "https://archives.bulbagarden.net/media/upload/2/22/Spr_1g_004.png",
+    "https://archives.bulbagarden.net/media/upload/4/45/Spr_b_g1_004.png",
+    "https://archives.bulbagarden.net/media/upload/9/9d/Spr_1b_004.png",
+    "https://archives.bulbagarden.net/media/upload/4/45/Spr_b_g1_004.png",
+    "https://archives.bulbagarden.net/media/upload/c/c5/Spr_1y_004.png",
+    "https://archives.bulbagarden.net/media/upload/4/45/Spr_b_g1_004.png",
+    "https://archives.bulbagarden.net/media/upload/6/6f/Spr_2g_004.png",
+    "https://archives.bulbagarden.net/media/upload/6/6d/Spr_b_2g_004.png",
+    "https://archives.bulbagarden.net/media/upload/2/2b/Spr_2s_004.png",
+    "https://archives.bulbagarden.net/media/upload/6/6d/Spr_b_2g_004.png",
+    "https://archives.bulbagarden.net/media/upload/c/c6/Spr_2c_004.png",
+    "https://archives.bulbagarden.net/media/upload/b/b4/Spr_b_2c_004.png",
+    "https://archives.bulbagarden.net/media/upload/7/7a/Spr_2g_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/8/81/Spr_b_2g_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/1/1d/Spr_2s_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/8/81/Spr_b_2g_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/a/a3/Spr_2c_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/a/a1/Spr_b_2c_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/f/fe/Spr_3r_004.png",
+    "https://archives.bulbagarden.net/media/upload/2/20/Spr_b_3r_004.png",
+    "https://archives.bulbagarden.net/media/upload/d/d8/Spr_3e_004.png",
+    "https://archives.bulbagarden.net/media/upload/2/20/Spr_b_3r_004.png",
+    "https://archives.bulbagarden.net/media/upload/e/e9/Spr_3f_004.png",
+    "https://archives.bulbagarden.net/media/upload/6/6f/Spr_b_3f_004.png",
+    "https://archives.bulbagarden.net/media/upload/6/62/Spr_3r_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/4/45/Spr_b_3r_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/d/d7/Spr_3e_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/4/45/Spr_b_3r_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/1/18/Spr_3f_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/5/59/Spr_b_3f_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/f/f2/Spr_4d_004.png",
+    "https://archives.bulbagarden.net/media/upload/1/19/Spr_b_4d_004.png",
+    "https://archives.bulbagarden.net/media/upload/f/f2/Spr_4d_004.png",
+    "https://archives.bulbagarden.net/media/upload/e/ec/Spr_b_4p_004.png",
+    "https://archives.bulbagarden.net/media/upload/9/99/Spr_4h_004.png",
+    "https://archives.bulbagarden.net/media/upload/e/ec/Spr_b_4p_004.png",
+    "https://archives.bulbagarden.net/media/upload/0/0e/Spr_4d_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/77/Spr_b_4d_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/0/0e/Spr_4d_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/a/a2/Spr_b_4p_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/75/Spr_4h_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/a/a2/Spr_b_4p_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/0/0a/Spr_5b_004.png",
+    "https://archives.bulbagarden.net/media/upload/5/54/Spr_b_5b_004.png",
+    "https://archives.bulbagarden.net/media/upload/0/0a/Spr_5b_004.png",
+    "https://archives.bulbagarden.net/media/upload/5/54/Spr_b_5b_004.png",
+    "https://archives.bulbagarden.net/media/upload/1/15/Spr_5b_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/b/bf/Spr_b_5b_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/1/15/Spr_5b_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/b/bf/Spr_b_5b_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/4/49/Spr_6x_004.png",
+    "https://archives.bulbagarden.net/media/upload/f/fe/Spr_b_6x_004.png",
+    "https://archives.bulbagarden.net/media/upload/4/49/Spr_6x_004.png",
+    "https://archives.bulbagarden.net/media/upload/f/fe/Spr_b_6x_004.png",
+    "https://archives.bulbagarden.net/media/upload/8/88/Spr_6x_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/79/Spr_b_6x_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/8/88/Spr_6x_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/79/Spr_b_6x_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/5/5d/Spr_7s_004.png",
+    "https://archives.bulbagarden.net/media/upload/7/7a/Spr_b_7s_004.png",
+    "https://archives.bulbagarden.net/media/upload/5/5d/Spr_7s_004.png",
+    "https://archives.bulbagarden.net/media/upload/7/7a/Spr_b_7s_004.png",
+    "https://archives.bulbagarden.net/media/upload/7/77/Spr_7s_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/8/81/Spr_b_7s_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/7/77/Spr_7s_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/8/81/Spr_b_7s_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/c/c6/Spr_7p_004.png/400px-Spr_7p_004.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/4/4a/Spr_7p_004_s.png/400px-Spr_7p_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/9/97/Spr_8s_004.png/400px-Spr_8s_004.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/c/ce/Spr_8s_004_s.png/400px-Spr_8s_004_s.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/7/7d/HOME0004.png/200px-HOME0004.png",
+    "https://archives.bulbagarden.net/media/upload/thumb/5/5e/HOME0004_s.png/200px-HOME0004_s.png"
+  ]
+}

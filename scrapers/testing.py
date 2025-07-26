@@ -28,29 +28,33 @@ def get_html_moves(movesSoup):
             moves_tbody = title_h3.find_next('tbody')
             if moves_tbody:
 
-                for tr in moves_tbody.find_all('tr'):          
-                    if tr:
-                        this_tr_move_dict = {}
+                if moves_tbody.find_all('tr'):
+                    for tr in moves_tbody.find_all('tr'):   
+                        try:       
+                            if tr:
+                                this_tr_move_dict = {}
 
-                        if title in ["Egg moves", "Transfer-only moves", "Pre-evolution moves", "Special moves", "Move Tutor moves", "Moves learnt on evolution"]:
-                            this_tr_move_dict["move"] = tr.find_all('td')[0].get_text()
-                            this_tr_move_dict["type"] = tr.find_all('td')[1].get_text()
-                            this_tr_move_dict["category"] = tr.find_all('td')[2]['data-sort-value']
-                            this_tr_move_dict["power"] = tr.find_all('td')[3].get_text()
-                            this_tr_move_dict["accuracy"] = tr.find_all('td')[4].get_text()
-                            moves.append(this_tr_move_dict)
-                        
-                        else:
-                            this_tr_move_dict["level"] = tr.find_all('td')[0].get_text()
-                            this_tr_move_dict["move"] = tr.find_all('td')[1].get_text()
-                            this_tr_move_dict["type"] = tr.find_all('td')[2].get_text()
-                            this_tr_move_dict["category"] = tr.find_all('td')[3]['data-sort-value']
-                            this_tr_move_dict["power"] = tr.find_all('td')[4].get_text()
-                            this_tr_move_dict["accuracy"] = tr.find_all('td')[5].get_text()
-                            moves.append(this_tr_move_dict)
+                                if title in ["Egg moves", "Transfer-only moves", "Pre-evolution moves", "Special moves", "Move Tutor moves", "Moves learnt on evolution"]:
+                                    this_tr_move_dict["move"] = tr.find_all('td')[0].get_text()
+                                    this_tr_move_dict["type"] = tr.find_all('td')[1].get_text()
+                                    this_tr_move_dict["category"] = tr.find_all('td')[2]['data-sort-value']
+                                    this_tr_move_dict["power"] = tr.find_all('td')[3].get_text()
+                                    this_tr_move_dict["accuracy"] = tr.find_all('td')[4].get_text()
+                                    moves.append(this_tr_move_dict)
+                                
+                                else:
+                                    this_tr_move_dict["level"] = tr.find_all('td')[0].get_text()
+                                    this_tr_move_dict["move"] = tr.find_all('td')[1].get_text()
+                                    this_tr_move_dict["type"] = tr.find_all('td')[2].get_text()
+                                    this_tr_move_dict["category"] = tr.find_all('td')[3]['data-sort-value']
+                                    this_tr_move_dict["power"] = tr.find_all('td')[4].get_text()
+                                    this_tr_move_dict["accuracy"] = tr.find_all('td')[5].get_text()
+                                    moves.append(this_tr_move_dict)
 
-                # print(moves)
-                movesDict[title.lower().strip().replace(" ", "_").replace("-", "_")] = moves
+                        except Exception as e:
+                            print(f"Failed: {e}")
+
+                    movesDict[title.lower().strip().replace(" ", "_").replace("-", "_")] = moves
 
 
 
@@ -58,33 +62,6 @@ def get_html_moves(movesSoup):
 
 # gets all the moves for a pokemon
 def get_all_moves(pokemonSoup):
-    movesLearnt = {
-        "moves_learnt_by_level_up":[],
-        "egg_moves": [],
-        "moves_learnt_by_tm": [],
-        "moves_learnt_by_hm": [],
-        "move_tutor_moves": [],
-        "eventMoves": [],
-        "formMoves": [],
-        "specialMoves": [],
-        "pre-evolution_moves": []
-    }
-        
-
-    movesLearnt = {
-        'moves_learnt_by_level_up': [],
-        'moves_learnt_by_hm': [],
-        'moves_learnt_by_tm': [],
-        'egg_moves': [],
-        'transfer_only_moves': [],
-        'pre_evolution_moves': [],
-        'special_moves': [],
-        'move_tutor_moves': [],
-        'moves_learnt_on_evolution': [],
-        'event_moves': [],
-        'form_moves': []
-    }
-
     movesLearnt = {
         'moves_learnt_by_level_up': [],
         'moves_learnt_by_hm': [],
@@ -136,8 +113,6 @@ def get_all_moves(pokemonSoup):
         print(f"Ending {link}")
 
     return movesLearnt
-
-
 
 # helper function that gets selenium scraper for each individual game moves
 def get_game_html_for_href(url, text):
@@ -201,7 +176,7 @@ def save_data_locally(pokemonObject, pokemonName):
         json.dump(pokemonObject, f, ensure_ascii=False, indent=2)
 
 
-pokemon = "greninja"
+pokemon = "charmander"
 
 soup = get_pokemon_soup(f"https://pokemondb.net/pokedex/{pokemon}")
 entries = get_all_moves(soup)

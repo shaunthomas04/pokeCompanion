@@ -22,16 +22,20 @@ const typeColors = {
 };
 
 const moveCategories = [
-  { key: "levelUp", label: "Level Up" },
-  { key: "eggMoves", label: "Egg Moves" },
-  { key: "tmMoves", label: "TM Moves" },
-  { key: "hmMoves", label: "HM Moves" },
-  { key: "tutorMoves", label: "Tutor Moves" },
-  { key: "transferMoves", label: "Transfer Moves" },
-  { key: "eventMoves", label: "Event Moves" },
-  { key: "formMoves", label: "Form Moves" },
-  { key: "specialMoves", label: "Special Moves" },
+  { key: "moves_learnt_by_level_up", label: "Level Up" },
+  { key: "egg_moves", label: "Egg Moves" },
+  { key: "moves_learnt_by_tm", label: "TM Moves" },
+  { key: "moves_learnt_by_hm", label: "HM Moves" },
+  { key: "move_tutor_moves", label: "Tutor Moves" },
+  { key: "transfer_only_moves", label: "Transfer Moves" },
+  { key: "event_moves", label: "Event Moves" },
+  { key: "form_moves", label: "Form Moves" },
+  { key: "special_moves", label: "Special Moves" },
+  { key: "pre_evolution_moves", label: "Pre-Evolution Moves" },
+  { key: "moves_learnt_on_evolution", label: "Evolution Moves" },
+
 ];
+
 
 export default function MovesDisplay({ pokemonJson, selectedCategory, setSelectedCategory}) {
   // const [selectedCategory, setSelectedCategory] = useState(null);

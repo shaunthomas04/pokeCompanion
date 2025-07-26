@@ -3120,6 +3120,1225 @@ const piplupJson = {
     "shining-pearl": "It lives along the shore in northern countries. A skilled swimmer, it dives for over 10 minutes while hunting.",
     "legends:-arceus": "Prefers cold climes and appears along coasts. It’s an adorable little thing—as cute as any child—but it’s also prideful, unwilling to accept handouts from people."
   },
+  "movesLearnt": {
+    "moves_learnt_by_level_up": [
+      {
+        "level": "1",
+        "move": "Pound",
+        "type": "Normal",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "4",
+        "move": "Growl",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "8",
+        "move": "Bubble",
+        "type": "Water",
+        "category": "special",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "level": "11",
+        "move": "Water Sport",
+        "type": "Water",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "15",
+        "move": "Peck",
+        "type": "Flying",
+        "category": "physical",
+        "power": "35",
+        "accuracy": "100"
+      },
+      {
+        "level": "18",
+        "move": "Bide",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "22",
+        "move": "BubbleBeam",
+        "type": "Water",
+        "category": "special",
+        "power": "65",
+        "accuracy": "100"
+      },
+      {
+        "level": "25",
+        "move": "Fury Attack",
+        "type": "Normal",
+        "category": "physical",
+        "power": "15",
+        "accuracy": "85"
+      },
+      {
+        "level": "29",
+        "move": "Brine",
+        "type": "Water",
+        "category": "special",
+        "power": "65",
+        "accuracy": "100"
+      },
+      {
+        "level": "32",
+        "move": "Whirlpool",
+        "type": "Water",
+        "category": "special",
+        "power": "15",
+        "accuracy": "70"
+      },
+      {
+        "level": "36",
+        "move": "Mist",
+        "type": "Ice",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "39",
+        "move": "Drill Peck",
+        "type": "Flying",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "43",
+        "move": "Hydro Pump",
+        "type": "Water",
+        "category": "special",
+        "power": "120",
+        "accuracy": "80"
+      },
+      {
+        "level": "18",
+        "move": "BubbleBeam",
+        "type": "Water",
+        "category": "special",
+        "power": "65",
+        "accuracy": "100"
+      },
+      {
+        "level": "22",
+        "move": "Bide",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "18",
+        "move": "Bubble Beam",
+        "type": "Water",
+        "category": "special",
+        "power": "65",
+        "accuracy": "100"
+      },
+      {
+        "level": "6",
+        "move": "Water Gun",
+        "type": "Water",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "11",
+        "move": "Charm",
+        "type": "Fairy",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "22",
+        "move": "Swagger",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "85"
+      },
+      {
+        "level": "8",
+        "move": "Water Gun",
+        "type": "Water",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      }
+    ],
+    "moves_learnt_by_hm": [
+      {
+        "level": "01",
+        "move": "Cut",
+        "type": "Normal",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "95"
+      },
+      {
+        "level": "03",
+        "move": "Surf",
+        "type": "Water",
+        "category": "special",
+        "power": "95",
+        "accuracy": "100"
+      },
+      {
+        "level": "05",
+        "move": "Defog",
+        "type": "Flying",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "07",
+        "move": "Waterfall",
+        "type": "Water",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "05",
+        "move": "Waterfall",
+        "type": "Water",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "06",
+        "move": "Dive",
+        "type": "Water",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      }
+    ],
+    "tmMoves": [
+      {
+        "level": "03",
+        "move": "Water Pulse",
+        "type": "Water",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "06",
+        "move": "Toxic",
+        "type": "Poison",
+        "category": "status",
+        "power": "—",
+        "accuracy": "85"
+      },
+      {
+        "level": "07",
+        "move": "Hail",
+        "type": "Ice",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "10",
+        "move": "Hidden Power",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "13",
+        "move": "Ice Beam",
+        "type": "Ice",
+        "category": "special",
+        "power": "95",
+        "accuracy": "100"
+      },
+      {
+        "level": "14",
+        "move": "Blizzard",
+        "type": "Ice",
+        "category": "special",
+        "power": "120",
+        "accuracy": "70"
+      },
+      {
+        "level": "17",
+        "move": "Protect",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "18",
+        "move": "Rain Dance",
+        "type": "Water",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "21",
+        "move": "Frustration",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "27",
+        "move": "Return",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "28",
+        "move": "Dig",
+        "type": "Ground",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "31",
+        "move": "Brick Break",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "32",
+        "move": "Double Team",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "39",
+        "move": "Rock Tomb",
+        "type": "Rock",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "80"
+      },
+      {
+        "level": "40",
+        "move": "Aerial Ace",
+        "type": "Flying",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "level": "42",
+        "move": "Facade",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "43",
+        "move": "Secret Power",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "44",
+        "move": "Rest",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "45",
+        "move": "Attract",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "55",
+        "move": "Brine",
+        "type": "Water",
+        "category": "special",
+        "power": "65",
+        "accuracy": "100"
+      },
+      {
+        "level": "56",
+        "move": "Fling",
+        "type": "Dark",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "58",
+        "move": "Endure",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "76",
+        "move": "Stealth Rock",
+        "type": "Rock",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "78",
+        "move": "Captivate",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "82",
+        "move": "Sleep Talk",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "83",
+        "move": "Natural Gift",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "86",
+        "move": "Grass Knot",
+        "type": "Grass",
+        "category": "special",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "87",
+        "move": "Swagger",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "90"
+      },
+      {
+        "level": "88",
+        "move": "Pluck",
+        "type": "Flying",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "90",
+        "move": "Substitute",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "48",
+        "move": "Round",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "49",
+        "move": "Echoed Voice",
+        "type": "Normal",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "55",
+        "move": "Scald",
+        "type": "Water",
+        "category": "special",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "60",
+        "move": "Quash",
+        "type": "Dark",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "88",
+        "move": "Sleep Talk",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "100",
+        "move": "Confide",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "01",
+        "move": "Work Up",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "94",
+        "move": "Surf",
+        "type": "Water",
+        "category": "special",
+        "power": "90",
+        "accuracy": "100"
+      },
+      {
+        "level": "98",
+        "move": "Waterfall",
+        "type": "Water",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "1",
+        "move": "Pound",
+        "type": "Normal",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "4",
+        "move": "Growl",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "6",
+        "move": "Water Gun",
+        "type": "Water",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "level": "11",
+        "move": "Charm",
+        "type": "Fairy",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "15",
+        "move": "Peck",
+        "type": "Flying",
+        "category": "physical",
+        "power": "35",
+        "accuracy": "100"
+      },
+      {
+        "level": "18",
+        "move": "Bubble Beam",
+        "type": "Water",
+        "category": "special",
+        "power": "65",
+        "accuracy": "100"
+      },
+      {
+        "level": "22",
+        "move": "Swagger",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "85"
+      },
+      {
+        "level": "25",
+        "move": "Fury Attack",
+        "type": "Normal",
+        "category": "physical",
+        "power": "15",
+        "accuracy": "85"
+      },
+      {
+        "level": "29",
+        "move": "Brine",
+        "type": "Water",
+        "category": "special",
+        "power": "65",
+        "accuracy": "100"
+      },
+      {
+        "level": "32",
+        "move": "Whirlpool",
+        "type": "Water",
+        "category": "special",
+        "power": "35",
+        "accuracy": "85"
+      },
+      {
+        "level": "36",
+        "move": "Mist",
+        "type": "Ice",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "39",
+        "move": "Drill Peck",
+        "type": "Flying",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "43",
+        "move": "Hydro Pump",
+        "type": "Water",
+        "category": "special",
+        "power": "110",
+        "accuracy": "80"
+      },
+      {
+        "level": "02",
+        "move": "Charm",
+        "type": "Fairy",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "04",
+        "move": "Agility",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "07",
+        "move": "Protect",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "11",
+        "move": "Water Pulse",
+        "type": "Water",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "19",
+        "move": "Disarming Voice",
+        "type": "Fairy",
+        "category": "special",
+        "power": "40",
+        "accuracy": "∞"
+      },
+      {
+        "level": "22",
+        "move": "Chilling Water",
+        "type": "Water",
+        "category": "special",
+        "power": "50",
+        "accuracy": "100"
+      },
+      {
+        "level": "25",
+        "move": "Facade",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "level": "27",
+        "move": "Aerial Ace",
+        "type": "Flying",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "level": "32",
+        "move": "Swift",
+        "type": "Normal",
+        "category": "special",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "level": "34",
+        "move": "Icy Wind",
+        "type": "Ice",
+        "category": "special",
+        "power": "55",
+        "accuracy": "95"
+      },
+      {
+        "level": "36",
+        "move": "Rock Tomb",
+        "type": "Rock",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "95"
+      },
+      {
+        "level": "43",
+        "move": "Fling",
+        "type": "Dark",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "47",
+        "move": "Endure",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "50",
+        "move": "Rain Dance",
+        "type": "Water",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "52",
+        "move": "Snowscape",
+        "type": "Ice",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "58",
+        "move": "Brick Break",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "level": "70",
+        "move": "Sleep Talk",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "77",
+        "move": "Waterfall",
+        "type": "Water",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "81",
+        "move": "Grass Knot",
+        "type": "Grass",
+        "category": "special",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "level": "85",
+        "move": "Rest",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "103",
+        "move": "Substitute",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "110",
+        "move": "Liquidation",
+        "type": "Water",
+        "category": "physical",
+        "power": "85",
+        "accuracy": "100"
+      },
+      {
+        "level": "123",
+        "move": "Surf",
+        "type": "Water",
+        "category": "special",
+        "power": "90",
+        "accuracy": "100"
+      },
+      {
+        "level": "124",
+        "move": "Ice Spinner",
+        "type": "Ice",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "130",
+        "move": "Helping Hand",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "135",
+        "move": "Ice Beam",
+        "type": "Ice",
+        "category": "special",
+        "power": "90",
+        "accuracy": "100"
+      },
+      {
+        "level": "142",
+        "move": "Hydro Pump",
+        "type": "Water",
+        "category": "special",
+        "power": "110",
+        "accuracy": "80"
+      },
+      {
+        "level": "143",
+        "move": "Blizzard",
+        "type": "Ice",
+        "category": "special",
+        "power": "110",
+        "accuracy": "70"
+      },
+      {
+        "level": "145",
+        "move": "Water Pledge",
+        "type": "Water",
+        "category": "special",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "171",
+        "move": "Tera Blast",
+        "type": "Normal",
+        "category": "special",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "level": "174",
+        "move": "Haze",
+        "type": "Ice",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "193",
+        "move": "Weather Ball",
+        "type": "Normal",
+        "category": "special",
+        "power": "50",
+        "accuracy": "100"
+      },
+      {
+        "level": "196",
+        "move": "Flip Turn",
+        "type": "Water",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "level": "203",
+        "move": "Psych Up",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "level": "208",
+        "move": "Whirlpool",
+        "type": "Water",
+        "category": "special",
+        "power": "35",
+        "accuracy": "85"
+      },
+      {
+        "level": "212",
+        "move": "Triple Axel",
+        "type": "Ice",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "90"
+      },
+      {
+        "level": "216",
+        "move": "Feather Dance",
+        "type": "Flying",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      }
+    ],
+    "egg_moves": [
+      {
+        "move": "Agility",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Aqua Ring",
+        "type": "Water",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Double Hit",
+        "type": "Normal",
+        "category": "physical",
+        "power": "35",
+        "accuracy": "90"
+      },
+      {
+        "move": "Flail",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Hydro Pump",
+        "type": "Water",
+        "category": "special",
+        "power": "120",
+        "accuracy": "80"
+      },
+      {
+        "move": "Mud Sport",
+        "type": "Ground",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Mud-Slap",
+        "type": "Ground",
+        "category": "special",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "move": "Snore",
+        "type": "Normal",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "move": "Supersonic",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "55"
+      },
+      {
+        "move": "Yawn",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Bide",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "FeatherDance",
+        "type": "Flying",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Icy Wind",
+        "type": "Ice",
+        "category": "special",
+        "power": "55",
+        "accuracy": "95"
+      },
+      {
+        "move": "Feather Dance",
+        "type": "Flying",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Power Trip",
+        "type": "Dark",
+        "category": "physical",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "move": "Roost",
+        "type": "Flying",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      }
+    ],
+    "transfer_only_moves": [
+      {
+        "move": "Captivate",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Defog",
+        "type": "Flying",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Endure",
+        "type": "Normal",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Headbutt",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "move": "Natural Gift",
+        "type": "Normal",
+        "category": "physical",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Secret Power",
+        "type": "Normal",
+        "category": "physical",
+        "power": "70",
+        "accuracy": "100"
+      },
+      {
+        "move": "Water Pulse",
+        "type": "Water",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "move": "Pluck",
+        "type": "Flying",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "100"
+      },
+      {
+        "move": "Cut",
+        "type": "Normal",
+        "category": "physical",
+        "power": "50",
+        "accuracy": "95"
+      },
+      {
+        "move": "Dig",
+        "type": "Ground",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "move": "Dive",
+        "type": "Water",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      }
+    ],
+    "pre_evolution_moves": [],
+    "special_moves": [],
+    "move_tutor_moves": [
+      {
+        "move": "Dive",
+        "type": "Water",
+        "category": "physical",
+        "power": "80",
+        "accuracy": "100"
+      },
+      {
+        "move": "Icy Wind",
+        "type": "Ice",
+        "category": "special",
+        "power": "55",
+        "accuracy": "95"
+      },
+      {
+        "move": "Mud-Slap",
+        "type": "Ground",
+        "category": "special",
+        "power": "20",
+        "accuracy": "100"
+      },
+      {
+        "move": "Signal Beam",
+        "type": "Bug",
+        "category": "special",
+        "power": "75",
+        "accuracy": "100"
+      },
+      {
+        "move": "Snore",
+        "type": "Normal",
+        "category": "special",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "move": "Water Pledge",
+        "type": "Water",
+        "category": "special",
+        "power": "50",
+        "accuracy": "100"
+      },
+      {
+        "move": "Aerial Ace",
+        "type": "Flying",
+        "category": "physical",
+        "power": "60",
+        "accuracy": "∞"
+      },
+      {
+        "move": "Baby-Doll Eyes",
+        "type": "Fairy",
+        "category": "status",
+        "power": "—",
+        "accuracy": "100"
+      },
+      {
+        "move": "Ice Beam",
+        "type": "Ice",
+        "category": "special",
+        "power": "90",
+        "accuracy": "100"
+      },
+      {
+        "move": "Rest",
+        "type": "Psychic",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Rock Smash",
+        "type": "Fighting",
+        "category": "physical",
+        "power": "40",
+        "accuracy": "100"
+      },
+      {
+        "move": "Stealth Rock",
+        "type": "Rock",
+        "category": "status",
+        "power": "—",
+        "accuracy": "—"
+      },
+      {
+        "move": "Water Pulse",
+        "type": "Water",
+        "category": "special",
+        "power": "60",
+        "accuracy": "100"
+      }
+    ],
+    "moves_learnt_on_evolution": [],
+    "event_moves": [],
+    "form_moves": []
+  },
   "locations": [
     {
       "game": "Diamond",
@@ -3614,7 +4833,7 @@ const piplupJson = {
       "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
       "imageUrl": "https://images.pokemontcg.io/sm5/31_hires.png",
       "market": {
-        "trendPrice": 0.1,
+        "trendPrice": 0.09,
         "url": "https://prices.pokemontcg.io/cardmarket/sm5-31"
       }
     },
@@ -3676,7 +4895,7 @@ const piplupJson = {
       "flavorText": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
       "imageUrl": "https://images.pokemontcg.io/bw11/33_hires.png",
       "market": {
-        "trendPrice": 0.33,
+        "trendPrice": 0.63,
         "url": "https://prices.pokemontcg.io/cardmarket/bw11-33"
       }
     },
@@ -3808,7 +5027,7 @@ const piplupJson = {
       "flavorText": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
       "imageUrl": "https://images.pokemontcg.io/bw5/27_hires.png",
       "market": {
-        "trendPrice": 0.44,
+        "trendPrice": 0.41,
         "url": "https://prices.pokemontcg.io/cardmarket/bw5-27"
       }
     },
@@ -3886,7 +5105,7 @@ const piplupJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sm12/38_hires.png",
       "market": {
-        "trendPrice": 28.35,
+        "trendPrice": 26.15,
         "url": "https://prices.pokemontcg.io/cardmarket/sm12-38"
       }
     },
@@ -3948,7 +5167,7 @@ const piplupJson = {
       "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
       "imageUrl": "https://images.pokemontcg.io/xy8/36_hires.png",
       "market": {
-        "trendPrice": 0.16,
+        "trendPrice": 0.11,
         "url": "https://prices.pokemontcg.io/cardmarket/xy8-36"
       }
     },
@@ -4011,7 +5230,7 @@ const piplupJson = {
       "flavorText": "It doesn't like to be taken care of. It's difficult to bond with since it won't listen to its Trainer.",
       "imageUrl": "https://images.pokemontcg.io/sm12/54_hires.png",
       "market": {
-        "trendPrice": 0.08,
+        "trendPrice": 0.06,
         "url": "https://prices.pokemontcg.io/cardmarket/sm12-54"
       }
     },
@@ -4279,7 +5498,7 @@ const piplupJson = {
       "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
       "imageUrl": "https://images.pokemontcg.io/dp1/93_hires.png",
       "market": {
-        "trendPrice": 0.27,
+        "trendPrice": 0.25,
         "url": "https://prices.pokemontcg.io/cardmarket/dp1-93"
       }
     },
@@ -4420,7 +5639,7 @@ const piplupJson = {
       "flavorText": "A poor walker, it often falls down. However, its strong pride makes it puff up its chest without a care.",
       "imageUrl": "https://images.pokemontcg.io/pl3/121_hires.png",
       "market": {
-        "trendPrice": 0.34,
+        "trendPrice": 0.32,
         "url": "https://prices.pokemontcg.io/cardmarket/pl3-121"
       }
     },
@@ -4498,7 +5717,7 @@ const piplupJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sm12/214_hires.png",
       "market": {
-        "trendPrice": 28.97,
+        "trendPrice": 28.38,
         "url": "https://prices.pokemontcg.io/cardmarket/sm12-214"
       }
     },
@@ -4576,7 +5795,7 @@ const piplupJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sm12/215_hires.png",
       "market": {
-        "trendPrice": 130.1,
+        "trendPrice": 142.56,
         "url": "https://prices.pokemontcg.io/cardmarket/sm12-215"
       }
     },
@@ -4717,7 +5936,7 @@ const piplupJson = {
       "flavorText": null,
       "imageUrl": "https://images.pokemontcg.io/sm12/253_hires.png",
       "market": {
-        "trendPrice": 79.6,
+        "trendPrice": 93.14,
         "url": "https://prices.pokemontcg.io/cardmarket/sm12-253"
       }
     },
@@ -4849,7 +6068,7 @@ const piplupJson = {
       "flavorText": "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold.",
       "imageUrl": "https://images.pokemontcg.io/swsh9/35_hires.png",
       "market": {
-        "trendPrice": 0.05,
+        "trendPrice": 0.04,
         "url": "https://prices.pokemontcg.io/cardmarket/swsh9-35"
       }
     }
