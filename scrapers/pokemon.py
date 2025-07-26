@@ -837,17 +837,32 @@ def get_game_html_for_href(url, text):
         driver.quit()
 
 # function to get the links for the sprites
-def get_sprite_links(pokemon):
-    url = f"https://bulbapedia.bulbagarden.net/wiki/{pokemon}_(Pok%C3%A9mon)#Sprites"
-    response = requests.get(url)
-    soup = BeautifulSoup(response.text, "html.parser")
+def get_sprite_links(pokemonName):
+    sprites = []
     
-    sprites_h3_tag = soup.find('h3', string="Sprites")
-    sprites_table = sprites_h3_tag.find_next('table')
-    image_tags = sprites_table.find_all('img')
-    image_srcs = [img['src'] for img in image_tags if img.get('src')]
-
-    return image_srcs
+    # sprite urls
+    sprite_url = f"https://pokemondb.net/sprites/{pokemonName}"
+    response = requests.get(sprite_url)
+    soup = BeautifulSoup(response.content, "html.parser")  
+    
+    images = soup.find_all("img")
+    for image in images:
+        if image["src"] and image["alt"]:
+            if "sprites" in image["src"]:
+                sprites.append({"url": image["src"], "description": image["alt"].replace(" sprite ", " ")})
+    
+    # additional art urls
+    additional_art_url = f"https://pokemondb.net/artwork/{pokemonName}"
+    response = requests.get(additional_art_url)
+    soup = BeautifulSoup(response.content, "html.parser")    
+    
+    images = soup.find_all("img")
+    for image in images:
+        if image["src"] and image["alt"]:
+            if "artwork" in image["src"]:
+                sprites.append({"url": image["src"], "description": image["alt"]})
+    
+    return sprites
 
 # function to get the entries from all the games of the pokemon a little sketchy
 def get_evolution_data(pokemonSoup):
@@ -952,7 +967,7 @@ def save_data_locally(pokemonObject, pokemonName):
 
 
 
-pokemonName = "Charmander"
+pokemonName = "charmander"
 pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
 pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
