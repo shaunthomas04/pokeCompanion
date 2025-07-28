@@ -15,6 +15,9 @@ import time
 import requests
 from bs4 import BeautifulSoup, NavigableString
 import json
+import copy
+import re
+
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -936,38 +939,116 @@ def get_evolution_data(pokemonSoup):
 
     return pokemon_in_tree
 
+def click_all_variation_links_and_get_html(pokemonurl):
+    html_snapshots = []
+
+    # Setup the Selenium driver
+    options = Options()
+    options.add_argument("--headless")  # run without GUI
+    options.add_argument("--disable-gpu")
+    options.add_argument("--no-sandbox")
+    options.add_argument("--disable-dev-shm-usage")
+    options.add_argument("--log-level=3")  # suppress logs
+
+    # Create Chrome driver with service and options
+    driver = webdriver.Chrome(
+        service=Service(ChromeDriverManager().install()),
+        options=options
+    )
+
+    try:
+        driver.get(pokemonurl)
+
+        # Wait for the parent container to load
+        WebDriverWait(driver, 10).until(
+            EC.presence_of_element_located((By.CSS_SELECTOR, "div.tabset-basics.sv-tabs-wrapper"))
+        )
+
+        # Get all the <a> elements inside the tab list
+        variations_container = driver.find_element(By.CLASS_NAME, "sv-tabs-tab-list")
+        a_tags = variations_container.find_elements(By.TAG_NAME, "a")
+
+        for i in range(len(a_tags)):
+            # Re-find the tab list and <a> tags each time to avoid stale references
+            variations_container = WebDriverWait(driver, 10).until(
+                EC.presence_of_element_located((By.CLASS_NAME, "sv-tabs-tab-list"))
+            )
+            a_tags = variations_container.find_elements(By.TAG_NAME, "a")
+
+            print(f"Clicking: {a_tags[i].text}")
+            a_tags[i].click()
+
+            # Wait for any potential content change
+            time.sleep(1)
+
+            # Get and store the current HTML snapshot
+            html_snapshots.append([BeautifulSoup(driver.page_source, 'html.parser'), a_tags[i].text])
+
+    except Exception as e:
+        print(f"Not multiple variations")
+        return None
+
+
+    finally:
+        # Always quit the driver to avoid leaving browser processes open
+        driver.quit()
+
+    return html_snapshots
+
 # function to get whole pokemon item
 def get_pokemon_object(pokemonSoup, pokemonName):
+    pokemon_objects = []
     pokemonInfo = {}
     pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
     
-    pokemonInfo['name'] = pokemonName.strip().capitalize()
+    # constant for multiple variants of pokemon 
     pokemonInfo['description'] = get_pokemon_description(pokemonName)
-    pokemonInfo['pokemonData'] = get_pokemon_data(pokemonSoup)
-    pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
-    pokemonInfo['typeDefenses'] = get_defense_data(pokemonSoup, pokemonUrl)
-    # work on evolution key
     pokemonInfo['evolution'] = get_evolution_data(pokemonSoup)
     pokemonInfo['pokedexEntries'] = get_entries_data(pokemonSoup) 
-    # moves learnt needs to still be worked on
     pokemonInfo['movesLearnt'] = get_all_moves(pokemonSoup) 
     pokemonInfo['locations'] = get_locations_data(pokemonSoup) 
     pokemonInfo['cards'] = get_all_cards_for_pokemon(pokemonName)
     pokemonInfo['sprites'] = get_sprite_links(pokemonName)
-    return pokemonInfo
+
+
+    # For variations of pokemon
+    variations = click_all_variation_links_and_get_html(pokemonUrl)
+    if variations:
+        for variation in variations:
+            cloned_pokemon_object = copy.deepcopy(pokemonInfo)
+            cloned_pokemon_object['name'] = variation[1]
+            cloned_pokemon_object['pokemonData'] = get_pokemon_data(variation[0])
+            cloned_pokemon_object['baseStats'] = get_base_stats(variation[0])
+            cloned_pokemon_object['typeDefenses'] = get_defense_data(variation[0], pokemonUrl)
+
+            img_tag = variation[0].find("img", alt=re.compile(cloned_pokemon_object['name'], re.IGNORECASE))
+            if img_tag:
+               cloned_pokemon_object['pokemonData']['url'] = img_tag['src'] 
+
+            pokemon_objects.append(cloned_pokemon_object)
+
+    else:
+        pokemonInfo['name'] = pokemonName.strip().capitalize()
+        pokemonInfo['pokemonData'] = get_pokemon_data(pokemonSoup)
+        pokemonInfo['baseStats'] = get_base_stats(pokemonSoup)
+        pokemonInfo['typeDefenses'] = get_defense_data(pokemonSoup, pokemonUrl)
+        pokemon_objects.append(pokemonInfo)
+
+    return pokemon_objects
 
 # function to save data as a json locally
 def save_data_locally(pokemonObject, pokemonName):
      # Save to local JSON file
-    output_dir = f"scrapers/data"
-    os.makedirs(output_dir, exist_ok=True)
-    output_path = f"{output_dir}/{pokemonName}.json"
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(pokemonObject, f, ensure_ascii=False, indent=2)
+    for object in pokemonObject:
+        output_dir = f"scrapers/data"
+        os.makedirs(output_dir, exist_ok=True)
+        output_path = f"{output_dir}/{object['name']}.json"
+        with open(output_path, "w", encoding="utf-8") as f:
+            json.dump(object, f, ensure_ascii=False, indent=2)
 
 
 
-pokemonName = "charmander"
+pokemonName = "charizard"
 pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
 pokemonSoup = get_pokemon_soup(pokemonUrl)
 pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
