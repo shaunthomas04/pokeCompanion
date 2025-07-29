@@ -1046,10 +1046,26 @@ def save_data_locally(pokemonObject, pokemonName):
         with open(output_path, "w", encoding="utf-8") as f:
             json.dump(object, f, ensure_ascii=False, indent=2)
 
+# function to grab all pokemon names
+def get_all_pokemon_names():
+    pokemon = []
+
+    parent_url = "https://pokemondb.net/pokedex/national"
+    response = requests.get(parent_url)
+    soup = BeautifulSoup(response.content, "html.parser")
+
+    outer_info_cards = soup.find_all('div', class_="infocard")
+    for info_card in outer_info_cards:
+        span_container = info_card.find('span', class_=['infocard-lg-data', 'text-muted'])
+        if span_container:
+            a_tag = span_container.find('a')
+            if a_tag:
+                pokemon.append(a_tag.get_text().strip())
+
+    
+    output_path = "pokemon.json"
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(pokemon, f, ensure_ascii=False, indent=2)
 
 
-pokemonName = "charizard"
-pokemonUrl = f"https://pokemondb.net/pokedex/{pokemonName}"
-pokemonSoup = get_pokemon_soup(pokemonUrl)
-pokemonObject = get_pokemon_object(pokemonSoup, pokemonName)
-save_data_locally(pokemonObject, pokemonName)
+    return pokemon
