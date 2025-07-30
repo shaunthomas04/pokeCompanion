@@ -640,7 +640,7 @@ def get_all_cards_for_pokemon(pokemon_name):
 
     # Get total number of cards first (pageSize=1 to get count)
     params = {
-        "q": f'name:"{pokemon_name}"',
+        "q": f"name:{pokemon_name}",
         "pageSize": 1,
         "page": 1,
     }
@@ -659,7 +659,7 @@ def get_all_cards_for_pokemon(pokemon_name):
 
     for page in range(1, total_pages + 1):
         params = {
-            "q": f'name:"{pokemon_name}"',
+            "q": f"name:{pokemon_name}",
             "pageSize": 250,
             "page": page,
         }
