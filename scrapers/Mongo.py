@@ -17,7 +17,7 @@ with open("scrapers/failed.json", "r") as f:
 
 remaining_pokemon = all_pokemon.copy()
 
-for this_pokemon in remaining_pokemon[:1]:
+for this_pokemon in remaining_pokemon:
     try:
         pokemon_url = f"https://pokemondb.net/pokedex/{this_pokemon}"
         pokemon_soup = get_pokemon_soup(pokemon_url)
