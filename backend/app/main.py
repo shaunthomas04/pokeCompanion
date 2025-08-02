@@ -1,7 +1,8 @@
-# to run locally - fastapi dev backend/app/main.py 
+# to run locally: fastapi dev backend/app/main.py 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pokedex_llm import query_pokemon_llm
+from query_mongo import find_pokemon
 
 app = FastAPI()
 
@@ -12,7 +13,7 @@ origins = [
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,       # or ["*"] to allow all (not recommended for production)
+    allow_origins=origins,       # ["*"] to allow all (not recommended for production)
     allow_credentials=True,
     allow_methods=["*"],       
     allow_headers=["*"],         
@@ -26,3 +27,8 @@ def root():
 def query_llm(query: str):
     llm_response = query_pokemon_llm(query)
     return llm_response
+
+@app.get("/query_pokemon/{pokemon}")
+def query_pokemon(pokemon: str):
+    pokemon_response = find_pokemon(pokemon)
+    return pokemon_response

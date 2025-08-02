@@ -116,18 +116,6 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ASudowoodo&pageSize=1&page=1"
   },
   {
-    "name": "Phanpy",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APhanpy&pageSize=1&page=1"
-  },
-  {
-    "name": "Smeargle",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ASmeargle&pageSize=1&page=1"
-  },
-  {
-    "name": "Tyrogue",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATyrogue&pageSize=1&page=1"
-  },
-  {
     "name": "Hitmontop",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AHitmontop&pageSize=1&page=1"
   },
