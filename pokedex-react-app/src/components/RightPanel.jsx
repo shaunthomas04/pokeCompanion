@@ -1,6 +1,6 @@
 import React from "react";
 import { useState, useEffect } from "react";
-import { queryLlm } from "../functions/ai_mode"
+import { queryLlm, queryPokemon } from "../functions/ai_mode"
 
 const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
   switch (index) {
@@ -39,7 +39,7 @@ const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
   }
 }
 
-export default function RightPanel({setScreenType, setLlmResponse}) {
+export default function RightPanel({setScreenType, setLlmResponse, currentPokemonJsonState}) {
   // State to toggle between classic and ai mode when mode is changed
   const [isClassicMode, setIsClassicMode] = useState(true);
   const apiColor = isClassicMode ? "green" : "black";
@@ -72,23 +72,36 @@ export default function RightPanel({setScreenType, setLlmResponse}) {
 
   // Function to submit the text of LLM function
   async function submitText() {
-    if (userText.trim() === "" || isClassicMode) return; 
+    if (userText.trim() === "") return; 
     const queryText = userText;
     setUserText("");
-    const responseData = await queryLlm(queryText);   
-    setResponseDictionary({
-      "response": responseData.response,
-      "1": responseData.follow_up_1,
-      "2": responseData.follow_up_2,
-      "3": responseData.follow_up_3,
-      "4": responseData.follow_up_4,
-      "5": responseData.follow_up_5,
-      "6": responseData.follow_up_6,
-      "7": responseData.follow_up_7,
-      "8": responseData.follow_up_8,
-      "9": responseData.follow_up_9,
-      "10": responseData.follow_up_10
-    })
+
+    if (isClassicMode){
+      const responseData = await queryPokemon(queryText);   
+      if (responseData != null){
+        currentPokemonJsonState(responseData)
+        setScreenType("generalInfo");
+      }
+    }
+    else{      
+      const responseData = await queryLlm(queryText);   
+      if (responseData != null){
+
+        setResponseDictionary({
+          "response": responseData.response,
+          "1": responseData.follow_up_1,
+          "2": responseData.follow_up_2,
+          "3": responseData.follow_up_3,
+          "4": responseData.follow_up_4,
+          "5": responseData.follow_up_5,
+          "6": responseData.follow_up_6,
+          "7": responseData.follow_up_7,
+          "8": responseData.follow_up_8,
+          "9": responseData.follow_up_9,
+          "10": responseData.follow_up_10
+        })
+      }
+    }
   }
 
  async function submitFollowUpQuestion(followUpIndex) {
@@ -121,6 +134,9 @@ useEffect(() => {
 useEffect(() => {
   if (!isClassicMode) {
     setScreenType("ai");
+  }
+  else{
+    setScreenType("generalInfo");
   }
 }, [isClassicMode]);
 

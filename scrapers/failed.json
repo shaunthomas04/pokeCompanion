@@ -116,26 +116,6 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ASudowoodo&pageSize=1&page=1"
   },
   {
-    "name": "Hitmontop",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AHitmontop&pageSize=1&page=1"
-  },
-  {
-    "name": "Smoochum",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ASmoochum&pageSize=1&page=1"
-  },
-  {
-    "name": "Tyranitar",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATyranitar&pageSize=1&page=1"
-  },
-  {
-    "name": "Ho-oh",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AHo-oh&pageSize=1&page=1"
-  },
-  {
-    "name": "Combusken",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACombusken&pageSize=1&page=1"
-  },
-  {
     "name": "Blaziken",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABlaziken&pageSize=1&page=1"
   },

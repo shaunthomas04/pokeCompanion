@@ -11,11 +11,14 @@ export default function PokedexShell() {
   const [screenType, setScreenType] = useState("generalInfo");
   const [AiPayload, setAiPayload] = useState(null);
 
+  //allow for pokemonJson to change
+  const [currentPokemonJson, setCurrentPokemonJson] = useState(test_data)
+
   return (
     <div className="outer-shell">
-      <LeftPanel pokemonJson={test_data} currentScreen={screenType} LlmResponse={AiPayload}/>
+      <LeftPanel pokemonJson={currentPokemonJson} currentScreen={screenType} LlmResponse={AiPayload}/>
       <MiddlePanel />
-      <RightPanel setScreenType={setScreenType} setLlmResponse={setAiPayload}/>
+      <RightPanel setScreenType={setScreenType} setLlmResponse={setAiPayload} currentPokemonJsonState={setCurrentPokemonJson}/>
     </div>
   );
 }
