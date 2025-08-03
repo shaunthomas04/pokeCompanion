@@ -78,7 +78,7 @@ export default function RightPanel({setScreenType, setLlmResponse, currentPokemo
 
     if (isClassicMode){
       const responseData = await queryPokemon(queryText);   
-      if (responseData != null){
+      if (responseData.detail != "Pokemon not found"){
         currentPokemonJsonState(responseData)
         setScreenType("generalInfo");
       }
@@ -153,7 +153,7 @@ useEffect(() => {
             className="black-screen"
             rows="4"
             cols="50"
-            placeholder="Start typing here..."
+            placeholder={isClassicMode ? "Enter in a Pokemon..." : "Got a Pokémon question?..."}
             id="text-area"
             value={userText}
             onChange={(e) => setUserText(e.target.value)}
