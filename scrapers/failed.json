@@ -16,28 +16,8 @@
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AGrimer&pageSize=1&page=1"
   },
   {
-    "name": "Marowak",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMarowak&pageSize=1&page=1"
-  },
-  {
-    "name": "Hitmonchan",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AHitmonchan&pageSize=1&page=1"
-  },
-  {
-    "name": "Seaking",
-    "error": "HTTPConnectionPool(host='localhost', port=63009): Read timed out. (read timeout=120)"
-  },
-  {
     "name": "Mr. Mime",
     "error": "'NoneType' object has no attribute 'find_all'"
-  },
-  {
-    "name": "Scyther",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AScyther&pageSize=1&page=1"
-  },
-  {
-    "name": "Magmar",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMagmar&pageSize=1&page=1"
   },
   {
     "name": "Gyarados",

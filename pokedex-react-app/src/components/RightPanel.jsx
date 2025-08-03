@@ -39,7 +39,7 @@ const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
   }
 }
 
-export default function RightPanel({setScreenType, setLlmResponse, currentPokemonJsonState, pokemonJson}) {
+export default function RightPanel({setScreenType, setLlmResponse, currentPokemonJsonState, pokemonJson, LlmResponse}) {
   // State to toggle between classic and ai mode when mode is changed
   const [isClassicMode, setIsClassicMode] = useState(true);
   const apiColor = isClassicMode ? "green" : "black";
@@ -100,6 +100,8 @@ export default function RightPanel({setScreenType, setLlmResponse, currentPokemo
           "9": responseData.follow_up_9,
           "10": responseData.follow_up_10
         })
+
+        setScreenType("ai");
       }
     }
   }
@@ -133,7 +135,12 @@ useEffect(() => {
 
 useEffect(() => {
   if (!isClassicMode) {
-    setScreenType("aiHome");
+    if (LlmResponse != null){
+      setScreenType("ai")
+    }
+    else{
+      setScreenType("aiHome");
+    }
   }
   else{
     if (!pokemonJson){

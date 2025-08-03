@@ -107,6 +107,8 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
 
          {currentScreen === "aiHome" ? (
             <AiHomeDisplay />
+          ) : currentScreen === "ai" ? (
+            <LlmDisplay AiResponseObject={LlmResponse} />
           ) : !pokemonJson ? (
             <ClassicHomeDisplay />
           ) : (
@@ -120,6 +122,7 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
               setSelectedCategory={setSelectedCategory}
             />
           )}
+
 
                     
           </div>

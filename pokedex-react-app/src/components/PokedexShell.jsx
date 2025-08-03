@@ -18,7 +18,7 @@ export default function PokedexShell() {
     <div className="outer-shell">
       <LeftPanel pokemonJson={currentPokemonJson} currentScreen={screenType} LlmResponse={AiPayload}/>
       <MiddlePanel />
-      <RightPanel setScreenType={setScreenType} setLlmResponse={setAiPayload} currentPokemonJsonState={setCurrentPokemonJson} pokemonJson={currentPokemonJson}/>
+      <RightPanel setScreenType={setScreenType} setLlmResponse={setAiPayload} currentPokemonJsonState={setCurrentPokemonJson} pokemonJson={currentPokemonJson} LlmResponse={AiPayload}/>
     </div>
   );
 }
