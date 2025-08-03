@@ -11,6 +11,7 @@ import GeneralInfoDisplay from "../screens/GeneralInfoDisplay";
 import TrainingDisplay from "../screens/TrainingDisplay";
 import LlmDisplay  from "../screens/LlmDisplay";
 import ClassicHomeDisplay from "../screens/ClassicHomeDisplay";
+import AiHomeDisplay from "../screens/AiHomeDisplay";
 
 import{ pikachuJson, greninjaJson, piplupJson }  from "../functions/classic_mode"
 import { useState, useEffect, useRef } from "react";
@@ -28,7 +29,8 @@ const screenComponents = {
   generalInfo: GeneralInfoDisplay,
   training: TrainingDisplay,
   ai: LlmDisplay,
-  classicHome: ClassicHomeDisplay
+  classicHome: ClassicHomeDisplay,
+  aiHome: AiHomeDisplay
 }
 
 
@@ -38,19 +40,17 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
 
   //Set state to get the current screen component needed to be displayed
   const ScreenComponent = screenComponents[currentScreen] || ClassicHomeDisplay;
-  // const ScreenComponent = ClassicHomeDisplay;
-
 
   // get the sprite image data from the pokemonJson
-  const totalSprites = pokemonJson["sprites"].length;
+  const totalSprites = pokemonJson?.sprites?.length || 0;
   const [currentIndexSprites, setCurrentIndexSprites] = useState(0);
 
   // get the card data from the pokemonJson
-  const totalCards = pokemonJson.cards.length;
+  const totalCards = pokemonJson?.cards?.length || 0;
   const [currentIndexCards, setCurrentIndexCards] = useState(0);
 
   // get the card data from the pokemonJson
-  const totalEvolution = pokemonJson.evolution.length;
+  const totalEvolution = pokemonJson?.evolution?.length || 0;
   const [currentEvolutionIndex, setEvolutionIndex] = useState(0);
 
   //Effect to turn the state to null when the screen is changed
@@ -104,8 +104,22 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
             <div className="red-light"></div>
           </div>
           <div className="screen" id="screen">
-            <ScreenComponent AiResponseObject={LlmResponse} pokemonJson={pokemonJson} currentCardIndex={currentIndexCards}
-             currentSpriteIndex={currentIndexSprites} evolutionIndex={currentEvolutionIndex} selectedCategory={selectedCategory} setSelectedCategory={setSelectedCategory}/>
+           {pokemonJson ? (
+              <ScreenComponent
+                AiResponseObject={LlmResponse}
+                pokemonJson={pokemonJson}
+                currentCardIndex={currentIndexCards}
+                currentSpriteIndex={currentIndexSprites}
+                evolutionIndex={currentEvolutionIndex}
+                selectedCategory={selectedCategory}
+                setSelectedCategory={setSelectedCategory}
+              />
+            ) : (
+              <ClassicHomeDisplay />
+            )}
+                    
+         
+         
           </div>
           <div className="bottom-screen-container">
             <div className="bottom-screen-button" id="bottom-screen-button" onClick={() => setSelectedCategory(null)}></div>
@@ -134,7 +148,6 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
             <div className="middle-dpad">
 
               {/* left arrow */}
-              {/* TODO Know issue where using the dpad to scroll through the cards or sprites will cause both to scroll when only one should */}
               <div className="nested-dpad-button" style={{ borderTopLeftRadius: '5px', borderBottomLeftRadius: '5px'}} onClick={handleLeftClick}>
                 <div className="triangle-left "></div>
               </div>

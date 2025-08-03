@@ -8,17 +8,17 @@ import { useState } from "react";
 
 export default function PokedexShell() {
   // allow changing the screen of the pokedex
-  const [screenType, setScreenType] = useState("generalInfo");
+  const [screenType, setScreenType] = useState("classicHome");
   const [AiPayload, setAiPayload] = useState(null);
 
   //allow for pokemonJson to change
-  const [currentPokemonJson, setCurrentPokemonJson] = useState(test_data)
+  const [currentPokemonJson, setCurrentPokemonJson] = useState(null)
 
   return (
     <div className="outer-shell">
       <LeftPanel pokemonJson={currentPokemonJson} currentScreen={screenType} LlmResponse={AiPayload}/>
       <MiddlePanel />
-      <RightPanel setScreenType={setScreenType} setLlmResponse={setAiPayload} currentPokemonJsonState={setCurrentPokemonJson}/>
+      <RightPanel setScreenType={setScreenType} setLlmResponse={setAiPayload} currentPokemonJsonState={setCurrentPokemonJson} pokemonJson={currentPokemonJson}/>
     </div>
   );
 }
