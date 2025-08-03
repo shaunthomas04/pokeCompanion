@@ -120,34 +120,6 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABlaziken&pageSize=1&page=1"
   },
   {
-    "name": "Mightyena",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMightyena&pageSize=1&page=1"
-  },
-  {
-    "name": "Zigzagoon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AZigzagoon&pageSize=1&page=1"
-  },
-  {
-    "name": "Wurmple",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AWurmple&pageSize=250&page=1"
-  },
-  {
-    "name": "Beautifly",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABeautifly&pageSize=1&page=1"
-  },
-  {
-    "name": "Dustox",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADustox&pageSize=250&page=1"
-  },
-  {
-    "name": "Lotad",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ALotad&pageSize=1&page=1"
-  },
-  {
-    "name": "Nuzleaf",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ANuzleaf&pageSize=1&page=1"
-  },
-  {
     "name": "Gulpin",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGulpin&pageSize=1&page=1"
   },
@@ -160,120 +132,8 @@
     "error": "'NoneType' object has no attribute 'find'"
   },
   {
-    "name": "Flygon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AFlygon&pageSize=1&page=1"
-  },
-  {
-    "name": "Claydol",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AClaydol&pageSize=1&page=1"
-  },
-  {
-    "name": "Lileep",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ALileep&pageSize=1&page=1"
-  },
-  {
-    "name": "Kecleon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AKecleon&pageSize=1&page=1"
-  },
-  {
-    "name": "Absol",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AAbsol&pageSize=250&page=1"
-  },
-  {
-    "name": "Spheal",
-    "error": "'NoneType' object has no attribute 'find'"
-  },
-  {
     "name": "Sealeo",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ASealeo&pageSize=250&page=1"
-  },
-  {
-    "name": "Walrein",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AWalrein&pageSize=1&page=1"
-  },
-  {
-    "name": "Huntail",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AHuntail&pageSize=1&page=1"
-  },
-  {
-    "name": "Gorebyss",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AGorebyss&pageSize=1&page=1"
-  },
-  {
-    "name": "Relicanth",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ARelicanth&pageSize=1&page=1"
-  },
-  {
-    "name": "Luvdisc",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ALuvdisc&pageSize=250&page=1"
-  },
-  {
-    "name": "Bagon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABagon&pageSize=1&page=1"
-  },
-  {
-    "name": "Beldum",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABeldum&pageSize=1&page=1"
-  },
-  {
-    "name": "Metang",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMetang&pageSize=1&page=1"
-  },
-  {
-    "name": "Metagross",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMetagross&pageSize=250&page=1"
-  },
-  {
-    "name": "Regirock",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ARegirock&pageSize=1&page=1"
-  },
-  {
-    "name": "Regice",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ARegice&pageSize=250&page=1"
-  },
-  {
-    "name": "Registeel",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ARegisteel&pageSize=1&page=1"
-  },
-  {
-    "name": "Kyogre",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AKyogre&pageSize=1&page=1"
-  },
-  {
-    "name": "Jirachi",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AJirachi&pageSize=250&page=1"
-  },
-  {
-    "name": "Deoxys",
-    "error": "'NoneType' object has no attribute 'find'"
-  },
-  {
-    "name": "Turtwig",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ATurtwig&pageSize=1&page=1"
-  },
-  {
-    "name": "Grotle",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGrotle&pageSize=1&page=1"
-  },
-  {
-    "name": "Torterra",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATorterra&pageSize=250&page=1"
-  },
-  {
-    "name": "Chimchar",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AChimchar&pageSize=1&page=1"
-  },
-  {
-    "name": "Monferno",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AMonferno&pageSize=1&page=1"
-  },
-  {
-    "name": "Infernape",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AInfernape&pageSize=250&page=1"
-  },
-  {
-    "name": "Piplup",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APiplup&pageSize=1&page=1"
   },
   {
     "name": "Prinplup",

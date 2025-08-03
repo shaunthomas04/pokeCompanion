@@ -35,7 +35,7 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
   const [selectedCategory, setSelectedCategory] = useState(null);
 
   //Set state to get the current screen component needed to be displayed
-  const ScreenComponent = screenComponents[currentScreen] || SpritesDisplay;
+  const ScreenComponent = screenComponents[currentScreen] || GeneralInfoDisplay;
 
   // get the sprite image data from the pokemonJson
   const totalSprites = pokemonJson["sprites"].length;
@@ -52,8 +52,34 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
   //Effect to turn the state to null when the screen is changed
   useEffect(() => {
     setSelectedCategory(null);
+    setEvolutionIndex(0)
+    setCurrentIndexSprites(0)
+    setCurrentIndexCards(0);
   }, [ScreenComponent]);
 
+  const handleLeftClick = () => {
+    if (currentScreen == "evolution"){
+      setEvolutionIndex(prev => (prev - 1 + totalEvolution) % totalEvolution)
+    }
+    if (currentScreen == "sprites"){
+      setCurrentIndexSprites(prev => (prev - 1 + totalSprites) % totalSprites)
+    }
+    if (currentScreen == "cards"){
+      setCurrentIndexCards(prev => (prev - 1 + totalCards) % totalCards);  
+    }
+  }
+
+  const handleRightClick = () => {
+    if (currentScreen == "evolution"){
+      setEvolutionIndex(prev => (prev + 1) % totalEvolution)
+    }
+    if (currentScreen == "sprites"){
+      setCurrentIndexSprites(prev => (prev + 1) % totalSprites);    
+    }
+    if (currentScreen == "cards"){
+      setCurrentIndexCards(prev => (prev + 1) % totalCards);
+    }
+  }
 
   return (
     <div className="outer-left-red-shell">
@@ -105,7 +131,7 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
 
               {/* left arrow */}
               {/* TODO Know issue where using the dpad to scroll through the cards or sprites will cause both to scroll when only one should */}
-              <div className="nested-dpad-button" style={{ borderTopLeftRadius: '5px', borderBottomLeftRadius: '5px'}} onClick={() => {setCurrentIndexSprites(prev => (prev - 1 + totalSprites) % totalSprites); setCurrentIndexCards(prev => (prev - 1 + totalCards) % totalCards); setEvolutionIndex(prev => (prev - 1 + totalEvolution) % totalEvolution)}}>
+              <div className="nested-dpad-button" style={{ borderTopLeftRadius: '5px', borderBottomLeftRadius: '5px'}} onClick={handleLeftClick}>
                 <div className="triangle-left "></div>
               </div>
               <div className="dpad-center-div">
@@ -113,7 +139,7 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
 
               </div>
               {/* right arrow */}
-              <div className="nested-dpad-button" style={{ borderTopRightRadius: '5px', borderBottomRightRadius: '5px'}} onClick={() => {setCurrentIndexSprites(prev => (prev + 1) % totalSprites); setCurrentIndexCards(prev => (prev + 1) % totalCards), setEvolutionIndex(prev => (prev + 1) % totalEvolution)}}>
+              <div className="nested-dpad-button" style={{ borderTopRightRadius: '5px', borderBottomRightRadius: '5px'}} onClick={handleRightClick}>
                 <div className="triangle-right"></div>
               </div>
             </div>
