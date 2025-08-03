@@ -172,52 +172,8 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABudew&pageSize=1&page=1"
   },
   {
-    "name": "Roserade",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ARoserade&pageSize=1&page=1"
-  },
-  {
-    "name": "Shieldon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AShieldon&pageSize=1&page=1"
-  },
-  {
-    "name": "Bastiodon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABastiodon&pageSize=1&page=1"
-  },
-  {
-    "name": "Burmy",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABurmy&pageSize=1&page=1"
-  },
-  {
-    "name": "Wormadam",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AWormadam&pageSize=1&page=1"
-  },
-  {
-    "name": "Mothim",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMothim&pageSize=1&page=1"
-  },
-  {
-    "name": "Vespiquen",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AVespiquen&pageSize=1&page=1"
-  },
-  {
     "name": "Pachirisu",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APachirisu&pageSize=250&page=1"
-  },
-  {
-    "name": "Buizel",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABuizel&pageSize=250&page=1"
-  },
-  {
-    "name": "Gastrodon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGastrodon&pageSize=250&page=1"
-  },
-  {
-    "name": "Ambipom",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AAmbipom&pageSize=250&page=1"
-  },
-  {
-    "name": "Purugly",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3APurugly&pageSize=250&page=1"
   },
   {
     "name": "Stunky",
@@ -236,16 +192,8 @@
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AHappiny&pageSize=1&page=1"
   },
   {
-    "name": "Spiritomb",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ASpiritomb&pageSize=1&page=1"
-  },
-  {
     "name": "Gible",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGible&pageSize=250&page=1"
-  },
-  {
-    "name": "Garchomp",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGarchomp&pageSize=250&page=1"
   },
   {
     "name": "Munchlax",
@@ -256,32 +204,8 @@
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ARiolu&pageSize=1&page=1"
   },
   {
-    "name": "Hippopotas",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AHippopotas&pageSize=1&page=1"
-  },
-  {
-    "name": "Skorupi",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ASkorupi&pageSize=1&page=1"
-  },
-  {
-    "name": "Drapion",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADrapion&pageSize=1&page=1"
-  },
-  {
-    "name": "Toxicroak",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AToxicroak&pageSize=250&page=1"
-  },
-  {
-    "name": "Carnivine",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACarnivine&pageSize=1&page=1"
-  },
-  {
     "name": "Mantyke",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AMantyke&pageSize=1&page=1"
-  },
-  {
-    "name": "Abomasnow",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AAbomasnow&pageSize=1&page=1"
   },
   {
     "name": "Lickilicky",
@@ -300,32 +224,8 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AYanmega&pageSize=250&page=1"
   },
   {
-    "name": "Leafeon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ALeafeon&pageSize=1&page=1"
-  },
-  {
-    "name": "Glaceon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGlaceon&pageSize=1&page=1"
-  },
-  {
-    "name": "Gliscor",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGliscor&pageSize=1&page=1"
-  },
-  {
     "name": "Mamoswine",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMamoswine&pageSize=250&page=1"
-  },
-  {
-    "name": "Porygon-Z",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APorygon-Z&pageSize=250&page=1"
-  },
-  {
-    "name": "Gallade",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGallade&pageSize=1&page=1"
-  },
-  {
-    "name": "Probopass",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AProbopass&pageSize=250&page=1"
   },
   {
     "name": "Dusknoir",
@@ -336,24 +236,12 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AFroslass&pageSize=250&page=1"
   },
   {
-    "name": "Rotom",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ARotom&pageSize=1&page=1"
-  },
-  {
     "name": "Mesprit",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMesprit&pageSize=1&page=1"
   },
   {
     "name": "Azelf",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AAzelf&pageSize=1&page=1"
-  },
-  {
-    "name": "Dialga",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ADialga&pageSize=1&page=1"
-  },
-  {
-    "name": "Palkia",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3APalkia&pageSize=1&page=1"
   },
   {
     "name": "Heatran",
@@ -364,32 +252,8 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ARegigigas&pageSize=250&page=1"
   },
   {
-    "name": "Victini",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AVictini&pageSize=1&page=1"
-  },
-  {
     "name": "Servine",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AServine&pageSize=1&page=1"
-  },
-  {
-    "name": "Serperior",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ASerperior&pageSize=1&page=1"
-  },
-  {
-    "name": "Emboar",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AEmboar&pageSize=250&page=1"
-  },
-  {
-    "name": "Samurott",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ASamurott&pageSize=1&page=1"
-  },
-  {
-    "name": "Stoutland",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AStoutland&pageSize=1&page=1"
-  },
-  {
-    "name": "Pansear",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3APansear&pageSize=1&page=1"
   },
   {
     "name": "Munna",
@@ -400,76 +264,16 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATranquill&pageSize=1&page=1"
   },
   {
-    "name": "Zebstrika",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AZebstrika&pageSize=250&page=1"
-  },
-  {
-    "name": "Roggenrola",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ARoggenrola&pageSize=250&page=1"
-  },
-  {
-    "name": "Excadrill",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AExcadrill&pageSize=250&page=1"
-  },
-  {
-    "name": "Audino",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AAudino&pageSize=250&page=1"
-  },
-  {
-    "name": "Timburr",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATimburr&pageSize=1&page=1"
-  },
-  {
-    "name": "Gurdurr",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGurdurr&pageSize=250&page=1"
-  },
-  {
-    "name": "Tympole",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATympole&pageSize=1&page=1"
-  },
-  {
-    "name": "Palpitoad",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3APalpitoad&pageSize=1&page=1"
-  },
-  {
     "name": "Throh",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AThroh&pageSize=250&page=1"
-  },
-  {
-    "name": "Scolipede",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AScolipede&pageSize=1&page=1"
-  },
-  {
-    "name": "Krokorok",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AKrokorok&pageSize=250&page=1"
-  },
-  {
-    "name": "Darumaka",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADarumaka&pageSize=250&page=1"
   },
   {
     "name": "Darmanitan",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADarmanitan&pageSize=1&page=1"
   },
   {
-    "name": "Crustle",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACrustle&pageSize=1&page=1"
-  },
-  {
     "name": "Scrafty",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AScrafty&pageSize=1&page=1"
-  },
-  {
-    "name": "Sigilyph",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ASigilyph&pageSize=1&page=1"
-  },
-  {
-    "name": "Yamask",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AYamask&pageSize=1&page=1"
-  },
-  {
-    "name": "Cofagrigus",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACofagrigus&pageSize=1&page=1"
   },
   {
     "name": "Tirtouga",
@@ -498,10 +302,6 @@
   {
     "name": "Zoroark",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AZoroark&pageSize=1&page=1"
-  },
-  {
-    "name": "Gothorita",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AGothorita&pageSize=250&page=1"
   },
   {
     "name": "Solosis",
@@ -540,80 +340,24 @@
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AAlomomola&pageSize=1&page=1"
   },
   {
-    "name": "Joltik",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AJoltik&pageSize=1&page=1"
-  },
-  {
     "name": "Galvantula",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AGalvantula&pageSize=1&page=1"
-  },
-  {
-    "name": "Ferroseed",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AFerroseed&pageSize=1&page=1"
   },
   {
     "name": "Ferrothorn",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AFerrothorn&pageSize=1&page=1"
   },
   {
-    "name": "Klink",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AKlink&pageSize=1&page=1"
-  },
-  {
     "name": "Klang",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AKlang&pageSize=1&page=1"
-  },
-  {
-    "name": "Klinklang",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AKlinklang&pageSize=1&page=1"
-  },
-  {
-    "name": "Tynamo",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ATynamo&pageSize=1&page=1"
   },
   {
     "name": "Eelektrik",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AEelektrik&pageSize=1&page=1"
   },
   {
-    "name": "Beheeyem",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABeheeyem&pageSize=250&page=1"
-  },
-  {
     "name": "Lampent",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ALampent&pageSize=1&page=1"
-  },
-  {
-    "name": "Chandelure",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AChandelure&pageSize=1&page=1"
-  },
-  {
-    "name": "Axew",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AAxew&pageSize=1&page=1"
-  },
-  {
-    "name": "Fraxure",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AFraxure&pageSize=1&page=1"
-  },
-  {
-    "name": "Haxorus",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AHaxorus&pageSize=1&page=1"
-  },
-  {
-    "name": "Cubchoo",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACubchoo&pageSize=1&page=1"
-  },
-  {
-    "name": "Beartic",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABeartic&pageSize=1&page=1"
-  },
-  {
-    "name": "Cryogonal",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACryogonal&pageSize=1&page=1"
-  },
-  {
-    "name": "Shelmet",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AShelmet&pageSize=1&page=1"
   },
   {
     "name": "Mienfoo",
@@ -624,56 +368,8 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMienshao&pageSize=1&page=1"
   },
   {
-    "name": "Druddigon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADruddigon&pageSize=250&page=1"
-  },
-  {
-    "name": "Golett",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGolett&pageSize=1&page=1"
-  },
-  {
     "name": "Golurk",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGolurk&pageSize=1&page=1"
-  },
-  {
-    "name": "Pawniard",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3APawniard&pageSize=1&page=1"
-  },
-  {
-    "name": "Cobalion",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACobalion&pageSize=250&page=1"
-  },
-  {
-    "name": "Genesect",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGenesect&pageSize=1&page=1"
-  },
-  {
-    "name": "Quilladin",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AQuilladin&pageSize=1&page=1"
-  },
-  {
-    "name": "Chesnaught",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AChesnaught&pageSize=1&page=1"
-  },
-  {
-    "name": "Fennekin",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AFennekin&pageSize=1&page=1"
-  },
-  {
-    "name": "Braixen",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABraixen&pageSize=1&page=1"
-  },
-  {
-    "name": "Delphox",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADelphox&pageSize=1&page=1"
-  },
-  {
-    "name": "Greninja",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AGreninja&pageSize=1&page=1"
-  },
-  {
-    "name": "Bunnelby",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ABunnelby&pageSize=1&page=1"
   },
   {
     "name": "Fletchling",
@@ -684,48 +380,8 @@
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
-    "name": "Skrelp",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ASkrelp&pageSize=250&page=1"
-  },
-  {
-    "name": "Goodra",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGoodra&pageSize=1&page=1"
-  },
-  {
-    "name": "Trevenant",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATrevenant&pageSize=1&page=1"
-  },
-  {
-    "name": "Pumpkaboo",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APumpkaboo&pageSize=1&page=1"
-  },
-  {
-    "name": "Noivern",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ANoivern&pageSize=1&page=1"
-  },
-  {
     "name": "Volcanion",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AVolcanion&pageSize=1&page=1"
-  },
-  {
-    "name": "Rowlet",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ARowlet&pageSize=250&page=1"
-  },
-  {
-    "name": "Incineroar",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AIncineroar&pageSize=1&page=1"
-  },
-  {
-    "name": "Popplio",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APopplio&pageSize=250&page=1"
-  },
-  {
-    "name": "Brionne",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABrionne&pageSize=250&page=1"
-  },
-  {
-    "name": "Primarina",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APrimarina&pageSize=1&page=1"
   },
   {
     "name": "Yungoos",
@@ -734,14 +390,6 @@
   {
     "name": "Gumshoos",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGumshoos&pageSize=1&page=1"
-  },
-  {
-    "name": "Grubbin",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGrubbin&pageSize=1&page=1"
-  },
-  {
-    "name": "Wishiwashi",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AWishiwashi&pageSize=1&page=1"
   },
   {
     "name": "NidoranÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬",
@@ -776,10 +424,6 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Dewpider (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF9460>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Araquanid",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Araquanid (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81B770>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Fomantis",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Fomantis (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B2FF0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
@@ -808,36 +452,12 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Stufful (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818770>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Bewear",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Bewear (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B0E90>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Bounsweet",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Bounsweet (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252083950>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Steenee",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Steenee (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B16D0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Tsareena",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Tsareena (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81A090>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Comfey",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Comfey (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B2ED0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Oranguru",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Oranguru (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B01D0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Passimian",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Passimian (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252083140>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Wimpod",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Wimpod (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252350890>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Golisopod",
@@ -848,40 +468,8 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Sandygast (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B2A20>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Palossand",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Palossand (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B1C40>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Pyukumuku",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Pyukumuku (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252520836B0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Type: Null",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Type:%20Null (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81AB70>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Silvally",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Silvally (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B0E60>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Minior",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Minior (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B2CC0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Komala",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Komala (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF8C50>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Turtonator",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Turtonator (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081190>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Togedemaru",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Togedemaru (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF8CE0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Mimikyu",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Mimikyu (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B0050>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Bruxish",
@@ -894,18 +482,6 @@
   {
     "name": "Dhelmise",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Dhelmise (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524EE92F30>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Jangmo-o",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Jangmo-o (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252520837D0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Hakamo-o",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Hakamo-o (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252082FF0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Kommo-o",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Kommo-o (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252082C90>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Tapu Koko",
@@ -924,88 +500,16 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Tapu%20Fini (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081D90>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Cosmog",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Cosmog (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252083F80>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Cosmoem",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Cosmoem (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252083F20>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Solgaleo",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Solgaleo (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252520801D0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Lunala",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Lunala (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081BE0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Nihilego",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Nihilego (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080230>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Buzzwole",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Buzzwole (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252082CC0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Pheromosa",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Pheromosa (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF8350>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Xurkitree",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Xurkitree (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B2D80>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Celesteela",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Celesteela (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DFBF20>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Kartana",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Kartana (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080F50>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Guzzlord",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Guzzlord (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252082FF0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Necrozma",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Necrozma (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081F10>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Magearna",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Magearna (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B13D0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Marshadow",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Marshadow (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252083020>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Poipole",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Poipole (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081970>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Naganadel",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Naganadel (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080F50>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Stakataka",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Stakataka (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DFA570>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Blacephalon",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Blacephalon (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B0050>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Zeraora",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Zeraora (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF9B50>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Meltan",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Meltan (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080C20>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Melmetal",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Melmetal (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080FE0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Grookey",
@@ -1016,48 +520,8 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Thwackey (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252350CB0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Rillaboom",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Rillaboom (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B1730>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Scorbunny",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Scorbunny (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF8A70>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Raboot",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Raboot (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080DA0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Cinderace",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Cinderace (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252082FF0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Sobble",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Sobble (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81AA80>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Drizzile",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Drizzile (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080830>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Inteleon",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Inteleon (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081070>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Skwovet",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Skwovet (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF8C50>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Greedent",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Greedent (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B1820>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Rookidee",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Rookidee (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819940>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Corvisquire",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Corvisquire (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF8380>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Corviknight",
@@ -1112,44 +576,8 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Yamper (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF9F70>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Boltund",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Boltund (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819D90>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Rolycoly",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Rolycoly (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF9580>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Carkol",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Carkol (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B18E0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Coalossal",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Coalossal (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252083920>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Applin",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Applin (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080E00>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Flapple",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Flapple (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524EE93D40>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Appletun",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Appletun (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819910>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Silicobra",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Silicobra (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818E30>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Sandaconda",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Sandaconda (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81AE40>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Cramorant",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Cramorant (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818320>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Arrokuda",
@@ -1158,14 +586,6 @@
   {
     "name": "Barraskewda",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Barraskewda (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819B80>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Toxel",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Toxel (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81BB60>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Toxtricity",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Toxtricity (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81BD70>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Sizzlipede",
@@ -1196,24 +616,8 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Hatenna (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B2FC0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Hattrem",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Hattrem (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81BC20>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Hatterene",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Hatterene (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81B3E0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Impidimp",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Impidimp (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818380>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Morgrem",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Morgrem (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818FB0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Grimmsnarl",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Grimmsnarl (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B1640>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Obstagoon",
@@ -1224,20 +628,12 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Perrserker (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81ACF0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Cursola",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Cursola (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F8193A0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Sirfetch'd",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Sirfetch'd (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81A330>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Mr. Rime",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Mr.%20Rime (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B04A0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Runerigus",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Runerigus (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818E30>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Milcery",
@@ -1252,140 +648,16 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Falinks (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B39E0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Pincurchin",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Pincurchin (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081E20>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Snom",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Snom (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B1910>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Frosmoth",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Frosmoth (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819550>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Stonjourner",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Stonjourner (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81ACC0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Eiscue",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Eiscue (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81A060>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Indeedee",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Indeedee (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252082FC0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Morpeko",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Morpeko (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819760>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Cufant",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Cufant (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81B5C0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Copperajah",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Copperajah (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F8191C0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Dracozolt",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Dracozolt (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B2960>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Arctozolt",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Arctozolt (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252082540>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Dracovish",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Dracovish (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B3A10>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Arctovish",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Arctovish (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819040>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Duraludon",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Duraludon (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818FE0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Dreepy",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Dreepy (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081580>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Drakloak",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Drakloak (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252520831D0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Dragapult",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Dragapult (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B2ED0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Zacian",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Zacian (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819460>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Zamazenta",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Zamazenta (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81BD70>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Eternatus",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Eternatus (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252082870>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Kubfu",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Kubfu (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF9BB0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Urshifu",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Urshifu (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B3BF0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Zarude",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Zarude (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080050>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Regieleki",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Regieleki (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819130>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Regidrago",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Regidrago (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F819250>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Glastrier",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Glastrier (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818920>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Spectrier",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Spectrier (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81AAB0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Calyrex",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Calyrex (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818FB0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Wyrdeer",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Wyrdeer (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081A90>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Kleavor",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Kleavor (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DFBF20>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Ursaluna",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Ursaluna (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524EE91CD0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Basculegion",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Basculegion (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025251DF80B0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Sneasler",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Sneasler (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252081370>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Overqwil",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Overqwil (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080980>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Enamorus",

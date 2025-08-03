@@ -10,6 +10,7 @@ import EvolutionDisplay from "../screens/EvolutionDisplay";
 import GeneralInfoDisplay from "../screens/GeneralInfoDisplay";
 import TrainingDisplay from "../screens/TrainingDisplay";
 import LlmDisplay  from "../screens/LlmDisplay";
+import ClassicHomeDisplay from "../screens/ClassicHomeDisplay";
 
 import{ pikachuJson, greninjaJson, piplupJson }  from "../functions/classic_mode"
 import { useState, useEffect, useRef } from "react";
@@ -26,7 +27,8 @@ const screenComponents = {
   evolution: EvolutionDisplay,
   generalInfo: GeneralInfoDisplay,
   training: TrainingDisplay,
-  ai: LlmDisplay
+  ai: LlmDisplay,
+  classicHome: ClassicHomeDisplay
 }
 
 
@@ -35,7 +37,9 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
   const [selectedCategory, setSelectedCategory] = useState(null);
 
   //Set state to get the current screen component needed to be displayed
-  const ScreenComponent = screenComponents[currentScreen] || GeneralInfoDisplay;
+  const ScreenComponent = screenComponents[currentScreen] || ClassicHomeDisplay;
+  // const ScreenComponent = ClassicHomeDisplay;
+
 
   // get the sprite image data from the pokemonJson
   const totalSprites = pokemonJson["sprites"].length;
