@@ -135,7 +135,7 @@ useEffect(() => {
 
 useEffect(() => {
   if (!isClassicMode) {
-    if (LlmResponse != null){
+    if (LlmResponse.response != null){
       setScreenType("ai")
     }
     else{
@@ -150,7 +150,8 @@ useEffect(() => {
       setScreenType("generalInfo");
     }
   }
-}, [isClassicMode]);
+}, [isClassicMode, LlmResponse, pokemonJson]);
+
 
   return (
     <div className="red-right-cover">

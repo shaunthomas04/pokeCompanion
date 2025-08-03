@@ -28,10 +28,6 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ALapras&pageSize=1&page=1"
   },
   {
-    "name": "Dragonite",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADragonite&pageSize=1&page=1"
-  },
-  {
     "name": "Meganium",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AMeganium&pageSize=1&page=1"
   },
