@@ -104,22 +104,24 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
             <div className="red-light"></div>
           </div>
           <div className="screen" id="screen">
-           {pokemonJson ? (
-              <ScreenComponent
-                AiResponseObject={LlmResponse}
-                pokemonJson={pokemonJson}
-                currentCardIndex={currentIndexCards}
-                currentSpriteIndex={currentIndexSprites}
-                evolutionIndex={currentEvolutionIndex}
-                selectedCategory={selectedCategory}
-                setSelectedCategory={setSelectedCategory}
-              />
-            ) : (
-              <ClassicHomeDisplay />
-            )}
+
+         {currentScreen === "aiHome" ? (
+            <AiHomeDisplay />
+          ) : !pokemonJson ? (
+            <ClassicHomeDisplay />
+          ) : (
+            <ScreenComponent
+              AiResponseObject={LlmResponse}
+              pokemonJson={pokemonJson}
+              currentCardIndex={currentIndexCards}
+              currentSpriteIndex={currentIndexSprites}
+              evolutionIndex={currentEvolutionIndex}
+              selectedCategory={selectedCategory}
+              setSelectedCategory={setSelectedCategory}
+            />
+          )}
+
                     
-         
-         
           </div>
           <div className="bottom-screen-container">
             <div className="bottom-screen-button" id="bottom-screen-button" onClick={() => setSelectedCategory(null)}></div>

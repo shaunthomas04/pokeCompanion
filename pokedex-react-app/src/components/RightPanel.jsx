@@ -133,7 +133,7 @@ useEffect(() => {
 
 useEffect(() => {
   if (!isClassicMode) {
-    setScreenType("ai");
+    setScreenType("aiHome");
   }
   else{
     if (!pokemonJson){

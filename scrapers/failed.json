@@ -8,44 +8,12 @@
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
-    "name": "Paras",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AParas&pageSize=1&page=1"
-  },
-  {
-    "name": "Poliwrath",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APoliwrath&pageSize=250&page=1"
-  },
-  {
-    "name": "Abra",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AAbra&pageSize=1&page=1"
-  },
-  {
     "name": "Farfetch'd",
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
-    "name": "Doduo",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADoduo&pageSize=1&page=1"
-  },
-  {
     "name": "Grimer",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AGrimer&pageSize=1&page=1"
-  },
-  {
-    "name": "Cloyster",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACloyster&pageSize=1&page=1"
-  },
-  {
-    "name": "Gengar",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGengar&pageSize=250&page=1"
-  },
-  {
-    "name": "Voltorb",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AVoltorb&pageSize=250&page=1"
-  },
-  {
-    "name": "Cubone",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ACubone&pageSize=1&page=1"
   },
   {
     "name": "Marowak",
