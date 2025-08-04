@@ -1,10 +1,10 @@
 [
   {
-    "name": "NidoranÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬",
+    "name": "NidoranÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¾ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬",
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
-    "name": "NidoranÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡",
+    "name": "NidoranÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¾ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¦ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡",
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
@@ -12,180 +12,32 @@
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
-    "name": "Grimer",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AGrimer&pageSize=1&page=1"
-  },
-  {
     "name": "Mr. Mime",
     "error": "'NoneType' object has no attribute 'find_all'"
-  },
-  {
-    "name": "Gyarados",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGyarados&pageSize=250&page=1"
-  },
-  {
-    "name": "Lapras",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ALapras&pageSize=1&page=1"
-  },
-  {
-    "name": "Meganium",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AMeganium&pageSize=1&page=1"
   },
   {
     "name": "Totodile",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ATotodile&pageSize=1&page=1"
   },
   {
-    "name": "Feraligatr",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AFeraligatr&pageSize=1&page=1"
-  },
-  {
-    "name": "Noctowl",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ANoctowl&pageSize=1&page=1"
-  },
-  {
-    "name": "Togepi",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATogepi&pageSize=1&page=1"
-  },
-  {
-    "name": "Natu",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ANatu&pageSize=1&page=1"
-  },
-  {
-    "name": "Mareep",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMareep&pageSize=250&page=1"
-  },
-  {
-    "name": "Sudowoodo",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ASudowoodo&pageSize=1&page=1"
-  },
-  {
     "name": "Blaziken",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABlaziken&pageSize=1&page=1"
-  },
-  {
-    "name": "Gulpin",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGulpin&pageSize=1&page=1"
-  },
-  {
-    "name": "Swalot",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ASwalot&pageSize=1&page=1"
-  },
-  {
-    "name": "Spoink",
-    "error": "'NoneType' object has no attribute 'find'"
-  },
-  {
-    "name": "Sealeo",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ASealeo&pageSize=250&page=1"
-  },
-  {
-    "name": "Prinplup",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APrinplup&pageSize=250&page=1"
-  },
-  {
-    "name": "Empoleon",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AEmpoleon&pageSize=250&page=1"
-  },
-  {
-    "name": "Staraptor",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AStaraptor&pageSize=1&page=1"
-  },
-  {
-    "name": "Bidoof",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABidoof&pageSize=1&page=1"
-  },
-  {
-    "name": "Bibarel",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABibarel&pageSize=1&page=1"
-  },
-  {
-    "name": "Kricketot",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AKricketot&pageSize=250&page=1"
-  },
-  {
-    "name": "Kricketune",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AKricketune&pageSize=250&page=1"
   },
   {
     "name": "Luxio",
     "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ALuxio&pageSize=1&page=1"
   },
   {
-    "name": "Budew",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABudew&pageSize=1&page=1"
-  },
-  {
     "name": "Pachirisu",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3APachirisu&pageSize=250&page=1"
-  },
-  {
-    "name": "Stunky",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AStunky&pageSize=1&page=1"
-  },
-  {
-    "name": "Bronzong",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ABronzong&pageSize=1&page=1"
   },
   {
     "name": "Mime Jr.",
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
-    "name": "Happiny",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AHappiny&pageSize=1&page=1"
-  },
-  {
-    "name": "Gible",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGible&pageSize=250&page=1"
-  },
-  {
-    "name": "Munchlax",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMunchlax&pageSize=1&page=1"
-  },
-  {
-    "name": "Riolu",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ARiolu&pageSize=1&page=1"
-  },
-  {
-    "name": "Mantyke",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AMantyke&pageSize=1&page=1"
-  },
-  {
-    "name": "Lickilicky",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3ALickilicky&pageSize=1&page=1"
-  },
-  {
-    "name": "Magmortar",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMagmortar&pageSize=250&page=1"
-  },
-  {
-    "name": "Togekiss",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ATogekiss&pageSize=250&page=1"
-  },
-  {
     "name": "Yanmega",
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AYanmega&pageSize=250&page=1"
-  },
-  {
-    "name": "Mamoswine",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMamoswine&pageSize=250&page=1"
-  },
-  {
-    "name": "Dusknoir",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3ADusknoir&pageSize=1&page=1"
-  },
-  {
-    "name": "Froslass",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AFroslass&pageSize=250&page=1"
-  },
-  {
-    "name": "Mesprit",
-    "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AMesprit&pageSize=1&page=1"
-  },
-  {
-    "name": "Azelf",
-    "error": "404 Client Error: Not Found for url: https://api.pokemontcg.io/v2/cards?q=name%3AAzelf&pageSize=1&page=1"
   },
   {
     "name": "Heatran",
@@ -320,7 +172,7 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AFletchling&pageSize=250&page=1"
   },
   {
-    "name": "FlabÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©bÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©",
+    "name": "FlabÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©bÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©",
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
@@ -336,15 +188,15 @@
     "error": "504 Server Error: Gateway Timeout for url: https://api.pokemontcg.io/v2/cards?q=name%3AGumshoos&pageSize=1&page=1"
   },
   {
-    "name": "NidoranÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬",
+    "name": "NidoranÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¬",
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
-    "name": "NidoranÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡",
+    "name": "NidoranÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡",
     "error": "'NoneType' object has no attribute 'find_all'"
   },
   {
-    "name": "FlabÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©bÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©",
+    "name": "FlabÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©bÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Flab%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A9b%C3%83%C6%92%C3%86%E2%80%99%C3%83%E2%80%9A%C3%82%C2%A9 (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F8188C0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {

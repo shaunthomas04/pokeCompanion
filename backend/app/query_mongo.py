@@ -1,7 +1,10 @@
 from pymongo import MongoClient
+from dotenv import load_dotenv
+import os
 
-# setup connection
-uri = "mongodb://localhost:27017/"
+# Load environment variables and setup mongoclient
+load_dotenv()
+uri = os.getenv("MONGO_API_KEY")
 client = MongoClient(uri)
 db = client["poke_companion"]
 collection = db["pokemon"]
