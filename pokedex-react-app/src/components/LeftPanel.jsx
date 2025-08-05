@@ -34,7 +34,7 @@ const screenComponents = {
 }
 
 
-export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
+export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse, resetFunction} ) {
   //State for the back buttons to work
   const [selectedCategory, setSelectedCategory] = useState(null);
 
@@ -136,7 +136,7 @@ export default function LeftPanel( {pokemonJson, currentScreen, LlmResponse} ) {
       <div className="bottom-section">
         <div className="bottom-section-left">
           <div className="button-container">
-            <div className="circle-button"></div>
+            <div className="circle-button" onClick={resetFunction}></div>
             <div className="oval-button" style={{ backgroundColor: "red" }}></div>
             <div className="oval-button" style={{ backgroundColor: "green" }}></div>
           </div>

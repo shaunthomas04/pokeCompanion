@@ -87,38 +87,27 @@
     align-items: center;
     height:50px
 }
-.circle-button{
-    width: 2.4rem;
-    height: 2.4rem;
-    border-radius: 50%;
-    margin-left: 10px;
-    background-color: rgb(41, 35, 35);
-}
-
 .circle-button {
     width: 2.4rem;
     height: 2.4rem;
     border-radius: 50%;
     margin-left: 10px;
-    background-color: rgb(41, 35, 35); /* Retain the black color */
-
-    /* Adding depth with shadow */
-    box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3), /* Shadow to the bottom-right */
-                -3px -3px 6px rgba(255, 255, 255, 0.3); /* Highlight to the top-left */
-
-    /* Smooth transition for hover effect */
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    background-color: rgb(41, 35, 35);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4); /* Deeper outer shadow */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-/* Hover effect to make the button appear lifted */
+/* Hover: subtle press */
 .circle-button:hover {
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4), /* Stronger shadow */
-                -5px -5px 10px rgba(255, 255, 255, 0.4); /* Brighter highlight */
-    transform: translateY(-3px); /* Slightly lift the button */
+    transform: translateY(2px);
+    box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.3); /* Slightly deeper inset */
 }
 
-
-
+/* Clicked: pressed look */
+.circle-button:active {
+    transform: translateY(3px);
+    box-shadow: inset 3px 3px 5px rgba(0, 0, 0, 0.35);
+}
 
 .oval-button{
     width: 3rem;
@@ -127,8 +116,6 @@
     border: solid 2px black;
     margin-left:10px;
 }   
-
-
 
 .green-screen{
 
@@ -480,6 +467,7 @@
   height: 60px;
   overflow: hidden;
   cursor: pointer;
+   user-select: none;
 }
 
 .blue-button span {
@@ -529,6 +517,7 @@
     position: relative;
     cursor: pointer;
     overflow: hidden;
+    user-select: none;
 }
 
 /* Fast fade-in for text inside */

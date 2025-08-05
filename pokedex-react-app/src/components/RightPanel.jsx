@@ -39,9 +39,8 @@ const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
   }
 }
 
-export default function RightPanel({setScreenType, setLlmResponse, currentPokemonJsonState, pokemonJson, LlmResponse}) {
-  // State to toggle between classic and ai mode when mode is changed
-  const [isClassicMode, setIsClassicMode] = useState(true);
+export default function RightPanel({setScreenType, setLlmResponse, currentPokemonJsonState, pokemonJson, LlmResponse, isClassicMode, setIsClassicMode}) {
+ 
   const apiColor = isClassicMode ? "green" : "black";
   const llmColor = isClassicMode ? "black" : "green";
   var buttonLabels = [];
@@ -135,8 +134,10 @@ useEffect(() => {
 
 useEffect(() => {
   if (!isClassicMode) {
-    if (LlmResponse.response != null){
-      setScreenType("ai")
+    if (LlmResponse != null){
+      if(LlmResponse.response != null){
+        setScreenType("ai")
+      }
     }
     else{
       setScreenType("aiHome");
@@ -205,7 +206,7 @@ useEffect(() => {
                   style={{ backgroundColor: llmColor, marginLeft: "1px" }}
                 ></div>
               </div>
-              <div className="yellow-button" id="yellow-enter-button" onClick={handleYellowButtonClick}>^</div>
+              <div className="yellow-button" id="yellow-enter-button" onClick={handleYellowButtonClick}></div>
             </div>
           </div>
 
