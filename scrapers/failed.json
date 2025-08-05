@@ -100,10 +100,6 @@
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Drednaw (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F5B1310>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
-    "name": "Obstagoon",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Obstagoon (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F818FB0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
     "name": "Sirfetch'd",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Sirfetch'd (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81A330>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
@@ -114,14 +110,6 @@
   {
     "name": "Cufant",
     "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Cufant (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000002524F81B5C0>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Dracovish",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Dracovish (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x00000252519B3A10>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
-  },
-  {
-    "name": "Zarude",
-    "error": "HTTPSConnectionPool(host='pokemondb.net', port=443): Max retries exceeded with url: /pokedex/Zarude (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x0000025252080050>: Failed to resolve 'pokemondb.net' ([Errno 11001] getaddrinfo failed)\"))"
   },
   {
     "name": "Sprigatito",

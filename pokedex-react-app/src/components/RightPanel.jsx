@@ -134,12 +134,11 @@ useEffect(() => {
 
 useEffect(() => {
   if (!isClassicMode) {
-    if (LlmResponse != null){
-      if(LlmResponse.response != null){
-        setScreenType("ai")
-      }
-    }
-    else{
+    if (LlmResponse == null) {
+      setScreenType("aiHome");
+    } else if (LlmResponse.response != null) {
+      setScreenType("ai");
+    } else {
       setScreenType("aiHome");
     }
   }
