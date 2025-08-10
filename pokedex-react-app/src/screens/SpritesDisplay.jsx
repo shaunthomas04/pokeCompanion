@@ -1,6 +1,4 @@
 import "./screens.css";
-import { genToFullName } from "../functions/general";
-import { convertSpritesToList } from "../functions/classic_mode";
 
 export default function SpritesDisplay({ pokemonJson, currentSpriteIndex }) {
   const sprites = pokemonJson.sprites;
@@ -32,8 +30,9 @@ export default function SpritesDisplay({ pokemonJson, currentSpriteIndex }) {
           alignItems: "center",
           border: "3px solid #999",
           borderRadius: "12px",
-          backgroundColor: "#f5f5f5",
+          backgroundColor: "#ffffffff",
           marginBottom: "16px",
+          flexShrink: 0,
         }}
       >
         <img
@@ -51,7 +50,7 @@ export default function SpritesDisplay({ pokemonJson, currentSpriteIndex }) {
       {/* Bold Description Heading */}
       <div
         style={{
-          fontSize: "18px",
+          fontSize: "20px",
           fontWeight: "bold",
           lineHeight: 1.4,
           color: "#333",
