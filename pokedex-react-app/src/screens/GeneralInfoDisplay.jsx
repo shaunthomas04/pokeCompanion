@@ -59,7 +59,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
     return game
       .toLowerCase()
       .trim()
-      .split(/\s*-\s*/)[0]; // split by dash with optional spaces around it, take first part
+      .split(/\s*[-–—]\s*/)[0];
   }
 
   return (
