@@ -175,11 +175,11 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           width: "100%",
           maxWidth: 360,
           textAlign: "center",
-          marginBottom: 8,
+          marginBottom: 0, // reduced space here
           fontWeight: "bold",
         }}
       >
-        <h2>General Info</h2>
+        <h2 style={{ margin: 0 }}>General Info</h2>
       </div>
 
       {/* General Info Section */}
@@ -187,7 +187,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         style={{
           width: "100%",
           maxWidth: 360,
-          marginBottom: 24,
+          marginBottom: 10,
           fontSize: "18px",
           lineHeight: 1.6,
           userSelect: "none",
@@ -274,7 +274,11 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         )}
 
         {abilities.length > 0 && (
-          <div>
+          <div
+            style={{
+              marginBottom: 0, // remove bottom margin to reduce space
+            }}
+          >
             <span style={{ fontWeight: "700", fontSize: 18 }}>Abilities:</span>
             <ul
               style={{
@@ -304,10 +308,11 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
             maxWidth: 360,
             alignContent: "center",
             textAlign: "center",
+            marginTop: 0,
             marginBottom: 0,
           }}
         >
-          <h2 style={{}}>Local Dex Numbers</h2>
+          <h2 style={{ margin: 0, marginBottom: 20 }}>Local Dex Numbers</h2>
           <ul
             style={{
               marginTop: 6,
@@ -388,7 +393,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           marginBottom: 4,
         }}
       >
-        <h2 style={{ margin: 0 }}>Description</h2>
+        <h2 style={{ margin: 0, marginBottom: 5 }}>Description</h2>
       </div>
 
       {/* Description */}
