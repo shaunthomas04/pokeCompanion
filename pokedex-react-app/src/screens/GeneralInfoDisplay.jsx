@@ -54,7 +54,6 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
     localNumbers = {},
   } = pokemonData;
 
-  // Utility to clean game names: lowercase + trim + remove anything after any dash with optional spaces
   function cleanGameName(game) {
     return game
       .toLowerCase()
@@ -77,7 +76,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         scrollbarWidth: "none",
         msOverflowStyle: "none",
         maxWidth: 400,
-        margin: "0 auto", // center horizontally
+        margin: "0 auto",
       }}
     >
       {/* Name + National Number */}
@@ -116,7 +115,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         )}
       </div>
 
-      {/* Artwork container (styled like sprite box) */}
+      {/* Artwork container */}
       {url && (
         <div
           style={{
@@ -203,7 +202,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           </div>
         )}
 
-        {/* Local Dex Numbers with split games, cleaned, vertical list */}
+        {/* Local Dex Numbers */}
         {localNumbers && Object.keys(localNumbers).length > 0 && (
           <div
             style={{
@@ -212,12 +211,14 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
               maxWidth: 360,
               alignContent: "center",
               textAlign: "center",
+              marginBottom: 0, // remove bottom margin here
             }}
           >
-            <h2>Local Dex Numbers</h2>
+            <h2 style={{ marginBottom: 6 }}>Local Dex Numbers</h2>
             <ul
               style={{
                 marginTop: 6,
+                marginBottom: 0, // remove bottom margin on ul
                 paddingLeft: 0,
                 listStyle: "none",
                 display: "flex",
@@ -283,11 +284,26 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         )}
       </div>
 
+      {/* Description Header */}
+      <div
+        style={{
+          fontSize: "18px",
+          width: "100%",
+          maxWidth: 360,
+          alignContent: "center",
+          textAlign: "center",
+          marginTop: 0, // remove top margin here
+          marginBottom: 4,
+        }}
+      >
+        <h2 style={{ margin: 0 }}>Description</h2>
+      </div>
+
       {/* Description */}
       <div
         style={{
           maxWidth: 360,
-          fontSize: "14px",
+          fontSize: "16px",
           lineHeight: 1.5,
           color: "#444",
           whiteSpace: "pre-wrap",
@@ -297,7 +313,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           width: "100%",
         }}
       >
-        {description}
+        {description.replace(/\s+/g, " ").trim()}
       </div>
     </div>
   );
