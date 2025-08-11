@@ -1,11 +1,7 @@
 import React from "react";
 
 export default function GeneralInfoDisplay({ pokemonJson }) {
-  const {
-    name,
-    description = "",
-    pokemonData = {},
-  } = pokemonJson;
+  const { name, description = "", pokemonData = {} } = pokemonJson;
 
   const {
     nationalNumber,
@@ -39,8 +35,9 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         style={{
           display: "flex",
           alignItems: "center",
-          marginBottom: 12,
+          marginBottom: 16,
           userSelect: "none",
+          gap: 10,
         }}
       >
         <h1
@@ -57,8 +54,8 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
             style={{
               fontSize: "18px",
               color: "#666",
-              marginLeft: 10,
               userSelect: "none",
+              fontWeight: "600",
             }}
           >
             #{nationalNumber}
@@ -66,59 +63,83 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         )}
       </div>
 
-      {/* Artwork */}
+      {/* Artwork container (styled like sprite box) */}
       {url && (
-        <img
-          src={url}
-          alt={`${name} artwork`}
+        <div
           style={{
-            width: 180,
-            height: 180,
-            objectFit: "contain",
-            marginBottom: 20,
-            borderRadius: 12,
-            border: "1px solid #ccc",
-            backgroundColor: "#fafafa",
+            width: "180px",
+            height: "180px",
+            display: "flex",
+            justifyContent: "center",
+            alignItems: "center",
+            border: "3px solid #999",
+            borderRadius: "12px",
+            backgroundColor: "#ffffffff",
+            marginBottom: 24,
+            flexShrink: 0,
           }}
-          draggable={false}
-        />
+        >
+          <img
+            src={url}
+            alt={`${name} artwork`}
+            style={{
+              width: "90%",
+              height: "90%",
+              objectFit: "contain",
+              display: "block",
+              userSelect: "none",
+            }}
+            draggable={false}
+          />
+        </div>
       )}
 
       {/* Info Section */}
       <div
         style={{
           width: "100%",
-          maxWidth: 340,
-          marginBottom: 16,
+          maxWidth: 360,
+          marginBottom: 24,
           userSelect: "none",
           fontSize: "16px",
           lineHeight: 1.6,
+          color: "#333",
+          display: "flex",
+          flexDirection: "column",
+          gap: 12,
         }}
       >
         {type.length > 0 && (
-          <div style={{ marginBottom: 10 }}>
+          <div>
             <strong>Type:</strong> {type.join(" · ")}
           </div>
         )}
         {species && (
-          <div style={{ marginBottom: 10 }}>
+          <div>
             <strong>Species:</strong> {species}
           </div>
         )}
         {height && (
-          <div style={{ marginBottom: 10 }}>
+          <div>
             <strong>Height:</strong> {height}
           </div>
         )}
         {weight && (
-          <div style={{ marginBottom: 10 }}>
+          <div>
             <strong>Weight:</strong> {weight}
           </div>
         )}
         {abilities.length > 0 && (
-          <div style={{ marginBottom: 10 }}>
+          <div>
             <strong>Abilities:</strong>
-            <ul style={{ marginTop: 6, paddingLeft: 20 }}>
+            <ul
+              style={{
+                marginTop: 6,
+                paddingLeft: 20,
+                color: "#555",
+                fontWeight: "500",
+              }}
+            >
               {abilities.map(({ name, hidden }, i) => (
                 <li key={i}>
                   {name} {hidden ? "(hidden ability)" : ""}
@@ -128,7 +149,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           </div>
         )}
         {localNumbers && Object.keys(localNumbers).length > 0 && (
-          <div style={{ fontSize: "14px", color: "#444", marginBottom: 10 }}>
+          <div style={{ fontSize: "14px", color: "#666" }}>
             <strong>Local Dex Numbers:</strong>
             <ul style={{ marginTop: 6, paddingLeft: 20 }}>
               {Object.entries(localNumbers).map(([game, number], i) => (
@@ -144,7 +165,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
       {/* Description */}
       <div
         style={{
-          maxWidth: 340,
+          maxWidth: 360,
           fontSize: "14px",
           lineHeight: 1.5,
           color: "#444",
