@@ -179,7 +179,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           fontWeight: "bold",
         }}
       >
-        General Info
+        <h2>General Info</h2>
       </div>
 
       {/* General Info Section */}
@@ -188,22 +188,36 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           width: "100%",
           maxWidth: 360,
           marginBottom: 24,
-          fontSize: "16px",
+          fontSize: "18px",
           lineHeight: 1.6,
-          color: "#333",
           userSelect: "none",
           display: "flex",
           flexDirection: "column",
-          gap: 12,
+          gap: 6,
           alignItems: "flex-start",
         }}
       >
         {/* Type as colored boxes */}
         {type.length > 0 && (
-          <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-            <strong style={{ marginRight: 8, userSelect: "none" }}>
+          <div
+            style={{
+              display: "flex",
+              gap: 8,
+              flexWrap: "wrap",
+              alignItems: "center",
+            }}
+          >
+            <span
+              style={{
+                fontWeight: "700",
+                fontSize: 18,
+                userSelect: "none",
+                marginRight: 8,
+                minWidth: 60,
+              }}
+            >
               Type:
-            </strong>
+            </span>
             {type.map((t, i) => {
               const color = typeColors[t] || "#777";
               return (
@@ -219,6 +233,10 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
                     textTransform: "capitalize",
                     userSelect: "none",
                     boxShadow: `0 0 5px ${color}`,
+                    width: 50, // fixed width for all boxes
+                    display: "inline-flex",
+                    justifyContent: "center",
+                    alignItems: "center",
                   }}
                 >
                   {t}
@@ -230,31 +248,41 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
 
         {species && (
           <div>
-            <strong>Species:</strong> {species}
+            <span style={{ fontWeight: "700", fontSize: 18, marginRight: 6 }}>
+              Species:
+            </span>
+            <span style={{ fontSize: 16, color: "#333" }}>{species}</span>
           </div>
         )}
 
         {height && (
           <div>
-            <strong>Height:</strong> {height}
+            <span style={{ fontWeight: "700", fontSize: 18, marginRight: 6 }}>
+              Height:
+            </span>
+            <span style={{ fontSize: 16, color: "#333" }}>{height}</span>
           </div>
         )}
 
         {weight && (
           <div>
-            <strong>Weight:</strong> {weight}
+            <span style={{ fontWeight: "700", fontSize: 18, marginRight: 6 }}>
+              Weight:
+            </span>
+            <span style={{ fontSize: 16, color: "#333" }}>{weight}</span>
           </div>
         )}
 
         {abilities.length > 0 && (
           <div>
-            <strong>Abilities:</strong>
+            <span style={{ fontWeight: "700", fontSize: 18 }}>Abilities:</span>
             <ul
               style={{
                 marginTop: 6,
                 paddingLeft: 20,
                 color: "#555",
                 fontWeight: "500",
+                fontSize: 16,
               }}
             >
               {abilities.map(({ name, hidden }, i) => (
@@ -279,7 +307,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
             marginBottom: 0,
           }}
         >
-          <h2 style={{ marginBottom: 6 }}>Local Dex Numbers</h2>
+          <h2 style={{}}>Local Dex Numbers</h2>
           <ul
             style={{
               marginTop: 6,
