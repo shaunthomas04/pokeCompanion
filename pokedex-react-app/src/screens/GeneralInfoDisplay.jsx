@@ -1,5 +1,45 @@
 import React from "react";
 
+const gameColors = {
+  red: "#FF0000",
+  blue: "#3B4CCA",
+  yellow: "#FFDE00",
+  gold: "#FFD700",
+  silver: "#C0C0C0",
+  crystal: "#00FFFF",
+  ruby: "#E0115F",
+  sapphire: "#0F52BA",
+  emerald: "#50C878",
+  firered: "#FF4500",
+  leafgreen: "#32CD32",
+  diamond: "#B9F2FF",
+  pearl: "#E6E6FA",
+  platinum: "#E5E4E2",
+  heartgold: "#FFA500",
+  soulsilver: "#A9A9A9",
+  black: "#000000",
+  white: "#FFFFFF",
+  "black 2": "#111111",
+  "white 2": "#F0F0F0",
+  x: "#FF69B4",
+  y: "#8A2BE2",
+  "omega ruby": "#B22222",
+  "alpha sapphire": "#4682B4",
+  sun: "#FFD700",
+  moon: "#DDA0DD",
+  "ultra sun": "#FFA07A",
+  "ultra moon": "#9370DB",
+  "lets go pikachu": "#FFDDC1",
+  "lets go eevee": "#FFE4B5",
+  sword: "#C0C0C0",
+  shield: "#00008B",
+  "brilliant diamond": "#B9F2FF",
+  "shining pearl": "#E6E6FA",
+  "legends arceus": "#8B4513",
+  scarlet: "#FF6347",
+  violet: "#8A2BE2",
+};
+
 export default function GeneralInfoDisplay({ pokemonJson }) {
   const { name, description = "", pokemonData = {} } = pokemonJson;
 
@@ -13,6 +53,14 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
     abilities = [],
     localNumbers = {},
   } = pokemonData;
+
+  // Utility to clean game names: lowercase + trim + remove anything after any dash with optional spaces
+  function cleanGameName(game) {
+    return game
+      .toLowerCase()
+      .trim()
+      .split(/\s*-\s*/)[0]; // split by dash with optional spaces around it, take first part
+  }
 
   return (
     <div
@@ -28,6 +76,8 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         alignItems: "center",
         scrollbarWidth: "none",
         msOverflowStyle: "none",
+        maxWidth: 400,
+        margin: "0 auto", // center horizontally
       }}
     >
       {/* Name + National Number */}
@@ -38,6 +88,8 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           marginBottom: 16,
           userSelect: "none",
           gap: 10,
+          width: "100%",
+          justifyContent: "center",
         }}
       >
         <h1
@@ -45,6 +97,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
             fontSize: "35px",
             margin: 0,
             fontWeight: "bold",
+            textAlign: "center",
           }}
         >
           {name}
@@ -77,6 +130,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
             backgroundColor: "#ffffffff",
             marginBottom: 24,
             flexShrink: 0,
+            alignSelf: "center",
           }}
         >
           <img
@@ -98,7 +152,6 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
       <div
         style={{
           width: "100%",
-          maxWidth: 360,
           marginBottom: 24,
           userSelect: "none",
           fontSize: "16px",
@@ -107,30 +160,31 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           display: "flex",
           flexDirection: "column",
           gap: 12,
+          alignItems: "center",
         }}
       >
         {type.length > 0 && (
-          <div>
+          <div style={{ width: "100%", maxWidth: 360 }}>
             <strong>Type:</strong> {type.join(" · ")}
           </div>
         )}
         {species && (
-          <div>
+          <div style={{ width: "100%", maxWidth: 360 }}>
             <strong>Species:</strong> {species}
           </div>
         )}
         {height && (
-          <div>
+          <div style={{ width: "100%", maxWidth: 360 }}>
             <strong>Height:</strong> {height}
           </div>
         )}
         {weight && (
-          <div>
+          <div style={{ width: "100%", maxWidth: 360 }}>
             <strong>Weight:</strong> {weight}
           </div>
         )}
         {abilities.length > 0 && (
-          <div>
+          <div style={{ width: "100%", maxWidth: 360 }}>
             <strong>Abilities:</strong>
             <ul
               style={{
@@ -148,15 +202,82 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
             </ul>
           </div>
         )}
+
+        {/* Local Dex Numbers with split games, cleaned, vertical list */}
         {localNumbers && Object.keys(localNumbers).length > 0 && (
-          <div style={{ fontSize: "14px", color: "#666" }}>
-            <strong>Local Dex Numbers:</strong>
-            <ul style={{ marginTop: 6, paddingLeft: 20 }}>
-              {Object.entries(localNumbers).map(([game, number], i) => (
-                <li key={i}>
-                  {game}: {number}
-                </li>
-              ))}
+          <div
+            style={{
+              fontSize: "18px",
+              width: "100%",
+              maxWidth: 360,
+              alignContent: "center",
+              textAlign: "center",
+            }}
+          >
+            <h2>Local Dex Numbers</h2>
+            <ul
+              style={{
+                marginTop: 6,
+                paddingLeft: 0,
+                listStyle: "none",
+                display: "flex",
+                flexDirection: "column",
+                gap: "8px",
+                alignItems: "center",
+              }}
+            >
+              {Object.entries(localNumbers).flatMap(([games, number], i) => {
+                const splitGames = games.split("/").map(cleanGameName);
+                return splitGames.map((game, idx) => (
+                  <li
+                    key={`${i}-${idx}`}
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: "8px",
+                      backgroundColor: "#eee",
+                      padding: "6px 12px",
+                      borderRadius: "8px",
+                      userSelect: "none",
+                      width: 210,
+                      boxShadow: "0 1px 3px rgba(0,0,0,0.1)",
+                      justifyContent: "center",
+                    }}
+                  >
+                    <span
+                      style={{
+                        backgroundColor: gameColors[game] || "#999",
+                        color:
+                          game === "white" || game === "white 2"
+                            ? "#000"
+                            : "#fff",
+                        padding: "4px 12px",
+                        borderRadius: "6px",
+                        fontWeight: "bold",
+                        fontSize: "12px",
+                        whiteSpace: "nowrap",
+                        textTransform: "capitalize",
+                        userSelect: "none",
+                        display: "inline-block",
+                        width: 110,
+                        textAlign: "center",
+                      }}
+                    >
+                      {game}
+                    </span>
+                    <span
+                      style={{
+                        fontWeight: "600",
+                        color: "#444",
+                        width: 40,
+                        textAlign: "left",
+                      }}
+                    >
+                      {number}
+                    </span>
+                  </li>
+                ));
+              })}
             </ul>
           </div>
         )}
@@ -172,6 +293,8 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           whiteSpace: "pre-wrap",
           textAlign: "left",
           userSelect: "text",
+          alignSelf: "center",
+          width: "100%",
         }}
       >
         {description}
