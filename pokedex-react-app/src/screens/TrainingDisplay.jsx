@@ -7,82 +7,162 @@ export default function TrainingDisplay({ pokemonJson }) {
   const evYieldText = training.evYield
     ? Object.entries(training.evYield)
         .map(
-          ([stat, value]) =>
-            `${value} ${stat.charAt(0).toUpperCase() + stat.slice(1)}`
+          ([stat, val]) =>
+            `${val} ${stat.charAt(0).toUpperCase() + stat.slice(1)}`
         )
         .join(", ")
     : "—";
 
+  const catchRateText = training.catchRate
+    ? `${training.catchRate}${
+        training.catchRatePercent ? ` (${training.catchRatePercent})` : ""
+      }`
+    : "—";
+
   return (
-    <div
+    <section
       style={{
-        padding: "10px",
-        boxSizing: "border-box",
         fontFamily: "'Fredoka One', cursive",
-        height: "100%",
-        overflowY: "auto",
+        maxWidth: 460,
+        margin: "0 auto",
+        padding: 16,
         color: "#212121",
-        fontSize: "1.2rem",
-        lineHeight: 1.7,
-        scrollbarWidth: "none",
-        msOverflowStyle: "none",
+        display: "flex",
+        flexDirection: "column",
+        gap: 28,
       }}
     >
-      <style>
-        {`
-          div::-webkit-scrollbar {
-            display: none;
-          }
-        `}
-      </style>
-
       {/* Training Section */}
-      <h1
+      <div
         style={{
-          fontSize: "45px",
-          marginTop: "0px",
-          marginBottom: "16px",
-          textAlign: "center",
-          fontWeight: "900",
+          backgroundColor: "#fff",
+          padding: 20,
+          borderRadius: 16,
+          boxShadow: "0 4px 12px rgba(0, 0, 0, 0.05)",
+          display: "flex",
+          flexDirection: "column",
+          gap: 18,
+          alignItems: "center",
         }}
       >
-        TRAINING
-      </h1>
+        <h2
+          style={{
+            margin: 0,
+            fontSize: 36,
+            fontWeight: "900",
+            color: "#000",
+            userSelect: "none",
+            textTransform: "uppercase",
+            letterSpacing: 3,
+            textAlign: "center",
+            width: "100%",
+            borderBottom: "2px solid #212121",
+            paddingBottom: 10,
+          }}
+        >
+          Training
+        </h2>
 
-      <div style={{ padding: "0 10px" }}>
-        <div><strong>EV Yield:</strong> {evYieldText}</div>
-        <div><strong>Catch Rate:</strong> {training.catchRate || "—"}</div>
-        <div><strong>Base Friendship:</strong> {training.baseFriendship ?? "—"}</div>
-        <div><strong>Base Exp:</strong> {training.baseExp ?? "—"}</div>
-        <div><strong>Growth Rate:</strong> {training.growthRate || "—"}</div>
+        <DataBlock label="EV Yield" value={evYieldText} />
+        <DataBlock label="Catch Rate" value={catchRateText} />
+        <DataBlock
+          label="Base Friendship"
+          value={training.baseFriendship ?? "—"}
+        />
+        <DataBlock label="Base Exp" value={training.baseExp ?? "—"} />
+        <DataBlock label="Growth Rate" value={training.growthRate || "—"} />
       </div>
 
       {/* Breeding Section */}
-      <h1
+      <div
         style={{
-          fontSize: "45px",
-          marginTop: "25px",
-          marginBottom: "15px",
-          textAlign: "center",
-          fontWeight: "900",
+          backgroundColor: "#fff",
+          padding: 20,
+          borderRadius: 16,
+          boxShadow: "0 4px 12px rgba(0, 0, 0, 0.05)",
+          display: "flex",
+          flexDirection: "column",
+          gap: 18,
+          alignItems: "center",
         }}
       >
-        BREEDING
-      </h1>
+        <h2
+          style={{
+            margin: 0,
+            fontSize: 36,
+            fontWeight: "900",
+            color: "#000",
+            userSelect: "none",
+            textTransform: "uppercase",
+            letterSpacing: 3,
+            textAlign: "center",
+            width: "100%",
+            borderBottom: "2px solid #212121",
+            paddingBottom: 10,
+          }}
+        >
+          Breeding
+        </h2>
 
-      <div style={{ padding: "0 10px" }}>
-        <div><strong>Egg Groups:</strong> {breeding.eggGroups?.join(", ") || "—"}</div>
-        <div>
-          <strong>Gender:</strong>{" "}
-          {breeding.genderRatio
-            ? `${breeding.genderRatio.male} male, ${breeding.genderRatio.female} female`
-            : "—"}
-        </div>
-        <div>
-          <strong>Egg Cycles:</strong> {breeding.eggCycles ?? "—"}{" "}
-          {breeding.steps ? `(${breeding.steps})` : ""}
-        </div>
+        <DataBlock
+          label="Egg Groups"
+          value={breeding.eggGroups?.join(", ") || "—"}
+        />
+        <DataBlock
+          label="Gender"
+          value={
+            breeding.genderRatio
+              ? `${breeding.genderRatio.male} male, ${breeding.genderRatio.female} female`
+              : "—"
+          }
+        />
+        <DataBlock
+          label="Egg Cycles"
+          value={`${breeding.eggCycles ?? "—"} ${
+            breeding.steps ? `(${breeding.steps})` : ""
+          }`}
+        />
       </div>
+    </section>
+  );
+}
+
+function DataBlock({ label, value }) {
+  return (
+    <div
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: 2,
+        userSelect: "none",
+        maxWidth: "90%",
+        textAlign: "center",
+      }}
+    >
+      <span
+        style={{
+          fontWeight: "900",
+          fontSize: 22,
+          color: "#000",
+          textTransform: "capitalize",
+          whiteSpace: "nowrap",
+        }}
+      >
+        {label}:
+      </span>
+      <span
+        style={{
+          fontWeight: 500,
+          fontSize: 16,
+          color: "#444",
+          whiteSpace: "normal",
+          wordWrap: "break-word",
+        }}
+        title={value}
+      >
+        {value}
+      </span>
     </div>
   );
 }
