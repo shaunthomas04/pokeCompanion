@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 
 const gameColors = {
   red: "#FF0000",
@@ -75,6 +75,15 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
     localNumbers = {},
   } = pokemonData;
 
+  const containerRef = useRef(null);
+
+  // Scroll to top whenever pokemonJson changes
+  useEffect(() => {
+    if (containerRef.current) {
+      containerRef.current.scrollTo(0, 0);
+    }
+  }, [pokemonJson]);
+
   function cleanGameName(game) {
     return game
       .toLowerCase()
@@ -84,6 +93,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
 
   return (
     <div
+      ref={containerRef}
       style={{
         padding: 16,
         boxSizing: "border-box",
@@ -175,7 +185,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
           width: "100%",
           maxWidth: 360,
           textAlign: "center",
-          marginBottom: 0, // reduced space here
+          marginBottom: 0,
           fontWeight: "bold",
         }}
       >
@@ -274,11 +284,7 @@ export default function GeneralInfoDisplay({ pokemonJson }) {
         )}
 
         {abilities.length > 0 && (
-          <div
-            style={{
-              marginBottom: 0, // remove bottom margin to reduce space
-            }}
-          >
+          <div style={{ marginBottom: 0 }}>
             <span style={{ fontWeight: "700", fontSize: 18 }}>Abilities:</span>
             <ul
               style={{
