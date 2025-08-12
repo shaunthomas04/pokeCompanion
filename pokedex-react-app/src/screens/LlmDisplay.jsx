@@ -1,11 +1,31 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useRef } from "react";
 
 export default function LlmDisplay({ AiResponseObject }) {
   const [displayedText, setDisplayedText] = useState("");
   const [showFollowUps, setShowFollowUps] = useState(false);
+  const containerRef = useRef(null);
+  const userScrolledUp = useRef(false);
 
   const typingSpeed = 15; // ms per character
 
+  // Detect if user scrolls up
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    const onScroll = () => {
+      const scrollBottom =
+        container.scrollHeight - container.scrollTop - container.clientHeight;
+
+      // If user scrolled up more than 20px from bottom, mark as userScrolledUp
+      userScrolledUp.current = scrollBottom > 20;
+    };
+
+    container.addEventListener("scroll", onScroll);
+    return () => container.removeEventListener("scroll", onScroll);
+  }, []);
+
+  // Typing effect + control follow-ups
   useEffect(() => {
     if (!AiResponseObject || !AiResponseObject.response) {
       setDisplayedText("");
@@ -31,17 +51,33 @@ export default function LlmDisplay({ AiResponseObject }) {
     return () => clearInterval(timer);
   }, [AiResponseObject]);
 
+  // Auto-scroll while typing unless user scrolled up
+  useEffect(() => {
+    if (!containerRef.current) return;
+    if (userScrolledUp.current) return; // don't auto-scroll if user scrolled up
+
+    // Normal auto scroll during typing:
+    if (displayedText.length < (AiResponseObject?.response?.length || 0)) {
+      containerRef.current.scrollTop = containerRef.current.scrollHeight;
+    } else {
+      // When typing finished, scroll a bit more down for padding
+      containerRef.current.scrollTop =
+        containerRef.current.scrollHeight -
+        containerRef.current.clientHeight +
+        6000;
+    }
+  }, [displayedText, AiResponseObject]);
+
   const followUps = Array.from(
     { length: 10 },
     (_, i) => AiResponseObject?.[(i + 1).toString()]
   ).filter(Boolean);
 
-  // When no response, show placeholder vertically centered inside .screen
   if (!AiResponseObject || !AiResponseObject.response) {
     return (
       <div
         style={{
-          height: "100%", // fill .screen height
+          height: "100%",
           display: "flex",
           justifyContent: "center",
           alignItems: "center",
@@ -81,27 +117,14 @@ export default function LlmDisplay({ AiResponseObject }) {
           scrollbar-color: rgba(33, 33, 33, 0.2) rgba(0, 0, 0, 0.04);
         }
 
-        /* Fade-in and slide up animations */
         @keyframes fadeInUp {
-          0% {
-            opacity: 0;
-            transform: translateY(15px);
-          }
-          100% {
-            opacity: 1;
-            transform: translateY(0);
-          }
+          0% {opacity: 0; transform: translateY(15px);}
+          100% {opacity: 1; transform: translateY(0);}
         }
 
         @keyframes slideInLeft {
-          0% {
-            opacity: 0;
-            transform: translateX(-20px);
-          }
-          100% {
-            opacity: 1;
-            transform: translateX(0);
-          }
+          0% {opacity: 0; transform: translateX(-20px);}
+          100% {opacity: 1; transform: translateX(0);}
         }
 
         .response-bubble {
@@ -118,7 +141,6 @@ export default function LlmDisplay({ AiResponseObject }) {
           animation: fadeInUp 0.5s ease forwards;
         }
 
-        /* Typing cursor effect */
         .typing-cursor::after {
           content: '|';
           animation: blink 1s infinite;
@@ -131,18 +153,29 @@ export default function LlmDisplay({ AiResponseObject }) {
         }
       `}</style>
 
-      <div style={{ padding: "0 10px" }}>
+      <div
+        ref={containerRef}
+        style={{
+          padding: "0 10px",
+          height: "100%",
+          overflowY: "auto", // <-- enable scrolling
+          display: "flex",
+          flexDirection: "column",
+          boxSizing: "border-box",
+        }}
+      >
         {/* Header */}
         <h1
           style={{
             textAlign: "center",
             fontSize: "40px",
             fontWeight: "900",
-            marginTop: "0",
+            marginTop: 0,
             marginBottom: "15px",
             color: "#212121",
             fontFamily: "'Fredoka One', cursive",
             cursor: "default",
+            flexShrink: 0,
           }}
         >
           Chatbot
@@ -161,16 +194,19 @@ export default function LlmDisplay({ AiResponseObject }) {
             position: "relative",
             maxWidth: "85%",
             cursor: "default",
+            flexShrink: 0,
+            alignSelf: "center",
           }}
         >
           <p
             style={{
-              fontSize: "10x",
+              fontSize: "18px",
               fontWeight: "400",
               margin: 0,
               lineHeight: "1.3",
               color: "#000000ff",
               userSelect: "text",
+              whiteSpace: "pre-wrap",
             }}
             className={
               displayedText.length < (AiResponseObject?.response?.length || 0)
@@ -194,6 +230,8 @@ export default function LlmDisplay({ AiResponseObject }) {
               border: "1px solid rgba(0, 0, 0, 0.05)",
               maxWidth: "90%",
               marginLeft: "auto",
+              flexShrink: 0,
+              alignSelf: "center",
             }}
           >
             <h3
@@ -209,7 +247,9 @@ export default function LlmDisplay({ AiResponseObject }) {
               💭 Follow-up Questions:
             </h3>
 
-            <div style={{ space: "8px 0" }}>
+            <div
+              style={{ display: "flex", flexDirection: "column", gap: "10px" }}
+            >
               {followUps.map((question, index) => (
                 <div
                   key={index}
@@ -218,7 +258,6 @@ export default function LlmDisplay({ AiResponseObject }) {
                     fontSize: "14px",
                     lineHeight: "1.4",
                     color: "#444",
-                    marginBottom: index < followUps.length - 1 ? "10px" : "0",
                     padding: "8px 12px",
                     backgroundColor: "rgba(255, 255, 255, 0.6)",
                     borderRadius: "12px",
@@ -232,12 +271,14 @@ export default function LlmDisplay({ AiResponseObject }) {
                     gap: "8px",
                   }}
                   onMouseEnter={(e) => {
-                    e.target.style.backgroundColor = "rgba(255, 255, 255, 0.9)";
-                    e.target.style.transform = "translateY(-1px)";
+                    e.currentTarget.style.backgroundColor =
+                      "rgba(255, 255, 255, 0.9)";
+                    e.currentTarget.style.transform = "translateY(-1px)";
                   }}
                   onMouseLeave={(e) => {
-                    e.target.style.backgroundColor = "rgba(255, 255, 255, 0.6)";
-                    e.target.style.transform = "translateY(0)";
+                    e.currentTarget.style.backgroundColor =
+                      "rgba(255, 255, 255, 0.6)";
+                    e.currentTarget.style.transform = "translateY(0)";
                   }}
                 >
                   <span
