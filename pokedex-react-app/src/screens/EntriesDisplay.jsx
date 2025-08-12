@@ -8,6 +8,7 @@ export default function EntriesDisplay({
   const entries = pokemonJson.pokedexEntries || {};
   const containerRef = useRef(null);
 
+  console.log(entries);
   const gameColors = {
     red: "#FF0000",
     blue: "#3B4CCA",
@@ -37,15 +38,17 @@ export default function EntriesDisplay({
     moon: "#DDA0DD",
     "ultra sun": "#FFA07A",
     "ultra moon": "#9370DB",
-    "lets go pikachu": "#FFDDC1",
-    "lets go eevee": "#FFE4B5",
+    "let's go pikachu": "#FFDDC1",
+    "let's go eevee": "#FFE4B5",
     sword: "#C0C0C0",
     shield: "#00008B",
     "brilliant diamond": "#B9F2FF",
     "shining pearl": "#E6E6FA",
-    "legends arceus": "#8B4513",
+    "legends: arceus": "#8B4513",
     scarlet: "#FF6347",
     violet: "#8A2BE2",
+    "the isle of armor": "#7BA05B",
+    "the teal mask": "#008080",
   };
 
   const getBgColor = (name) => gameColors[name.toLowerCase()] || "#dbdbdb";
@@ -93,7 +96,7 @@ export default function EntriesDisplay({
           <h1
             style={{
               textAlign: "center",
-              fontSize: "45px",
+              fontSize: "40px",
               fontWeight: "900",
               marginTop: "0",
               marginBottom: "15px",
@@ -119,10 +122,12 @@ export default function EntriesDisplay({
                   width: "140px",
                   height: "36px",
                   marginBottom: "15px",
-                  background: getBgColor(key),
+                  background: getBgColor(
+                    key.replaceAll("-", " ").toLowerCase()
+                  ),
                   border: "1px solid rgba(0, 0, 0, 0.2)",
                   borderRadius: "6px",
-                  color: getTextColor(key),
+                  color: getTextColor(key.replaceAll("-", " ").toLowerCase()),
                   fontSize: "0.85rem",
                   fontWeight: "bold",
                   lineHeight: "1.5rem",
@@ -137,7 +142,7 @@ export default function EntriesDisplay({
                   userSelect: "none",
                 }}
               >
-                {key}
+                {key.replaceAll("-", " ").toLowerCase()}
               </div>
             ))}
           </div>

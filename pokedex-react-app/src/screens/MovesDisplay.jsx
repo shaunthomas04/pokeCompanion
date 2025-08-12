@@ -33,11 +33,13 @@ const moveCategories = [
   { key: "special_moves", label: "Special Moves" },
   { key: "pre_evolution_moves", label: "Pre-Evolution Moves" },
   { key: "moves_learnt_on_evolution", label: "Evolution Moves" },
-
 ];
 
-
-export default function MovesDisplay({ pokemonJson, selectedCategory, setSelectedCategory}) {
+export default function MovesDisplay({
+  pokemonJson,
+  selectedCategory,
+  setSelectedCategory,
+}) {
   // const [selectedCategory, setSelectedCategory] = useState(null);
   const movesData = pokemonJson.movesLearnt || {};
   const containerRef = useRef(null);
@@ -210,7 +212,7 @@ export default function MovesDisplay({ pokemonJson, selectedCategory, setSelecte
           <h1
             style={{
               textAlign: "center",
-              fontSize: "45px", 
+              fontSize: "40px",
               fontWeight: "900",
               marginTop: "0",
               marginBottom: "20px",
@@ -275,7 +277,7 @@ export default function MovesDisplay({ pokemonJson, selectedCategory, setSelecte
           <div
             style={{
               fontWeight: "bold",
-              fontSize: "28px", 
+              fontSize: "28px",
               userSelect: "none",
               textTransform: "uppercase",
               textAlign: "center",
@@ -295,7 +297,9 @@ export default function MovesDisplay({ pokemonJson, selectedCategory, setSelecte
               listStyle: "none",
             }}
           >
-            {movesData[selectedCategory].map((move, idx) => renderMove(move, idx))}
+            {movesData[selectedCategory].map((move, idx) =>
+              renderMove(move, idx)
+            )}
           </ul>
         </>
       )}
