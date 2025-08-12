@@ -1,117 +1,270 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useState } from "react";
 
 export default function LlmDisplay({ AiResponseObject }) {
-  const containerRef = useRef(null);
+  const [displayedText, setDisplayedText] = useState("");
+  const [showFollowUps, setShowFollowUps] = useState(false);
+
+  const typingSpeed = 15; // ms per character
 
   useEffect(() => {
-    if (containerRef.current) {
-      containerRef.current.scrollTo(0, 0);
+    if (!AiResponseObject || !AiResponseObject.response) {
+      setDisplayedText("");
+      setShowFollowUps(false);
+      return;
     }
+
+    let currentIndex = 0;
+    setDisplayedText("");
+    setShowFollowUps(false);
+
+    const fullText = AiResponseObject.response;
+
+    const timer = setInterval(() => {
+      currentIndex++;
+      setDisplayedText(fullText.slice(0, currentIndex));
+      if (currentIndex === fullText.length) {
+        clearInterval(timer);
+        setTimeout(() => setShowFollowUps(true), 500);
+      }
+    }, typingSpeed);
+
+    return () => clearInterval(timer);
   }, [AiResponseObject]);
 
+  const followUps = Array.from(
+    { length: 10 },
+    (_, i) => AiResponseObject?.[(i + 1).toString()]
+  ).filter(Boolean);
+
+  // When no response, show placeholder vertically centered inside .screen
   if (!AiResponseObject || !AiResponseObject.response) {
     return (
       <div
         style={{
-          backgroundColor: "#91eafe",
-          height: "17rem",
-          width: "18rem",
-          padding: "10px",
-          fontFamily: "'Fredoka One', cursive",
-          fontSize: "16px",
-          color: "#212121",
-          borderRadius: "10px",
-          border: "none",
+          height: "100%", // fill .screen height
           display: "flex",
           justifyContent: "center",
           alignItems: "center",
           textAlign: "center",
-          overflowY: "scroll",
-          scrollbarWidth: "none", // Firefox
+          color: "#212121",
+          opacity: 0.6,
+          userSelect: "none",
+          padding: "10px",
         }}
-        ref={containerRef}
       >
         <p>Enter a question about Pokémon!</p>
       </div>
     );
   }
 
-  const followUps = Array.from({ length: 10 }, (_, i) => AiResponseObject[(i + 1).toString()]);
-
   return (
-    <div
-      ref={containerRef}
-      style={{
-        backgroundColor: "#91eafe",
-        height: "17rem",
-        width: "18rem",
-        padding: "10px",
-        fontFamily: "'Fredoka One', cursive",
-        fontSize: "16px",
-        color: "#212121",
-        borderRadius: "10px",
-        border: "none",
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        overflowY: "scroll",
-        scrollbarWidth: "none", // Firefox
-        msOverflowStyle: "none", // IE/Edge
-      }}
-    >
-      {/* Chrome / Edge / Safari */}
-      <style>
-        {`
-          div::-webkit-scrollbar {
-            display: none;
+    <>
+      <style>{`
+        /* Minimalistic scrollbar */
+        .screen::-webkit-scrollbar {
+          width: 8px;
+        }
+        .screen::-webkit-scrollbar-track {
+          background: rgba(0, 0, 0, 0.04);
+          border-radius: 4px;
+        }
+        .screen::-webkit-scrollbar-thumb {
+          background-color: rgba(33, 33, 33, 0.2);
+          border-radius: 4px;
+          border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .screen::-webkit-scrollbar-thumb:hover {
+          background-color: rgba(33, 33, 33, 0.35);
+        }
+        .screen {
+          scrollbar-width: thin;
+          scrollbar-color: rgba(33, 33, 33, 0.2) rgba(0, 0, 0, 0.04);
+        }
+
+        /* Fade-in and slide up animations */
+        @keyframes fadeInUp {
+          0% {
+            opacity: 0;
+            transform: translateY(15px);
           }
-        `}
-      </style>
+          100% {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
 
-      <p
-        style={{
-          fontSize: "18px",
-          fontWeight: "bold",
-          marginBottom: "12px",
-          textAlign: "center",
-          width: "100%",
-        }}
-      >
-        {AiResponseObject.response}
-      </p>
+        @keyframes slideInLeft {
+          0% {
+            opacity: 0;
+            transform: translateX(-20px);
+          }
+          100% {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
 
-      {followUps.some(Boolean) && (
-        <>
-          <h3
+        .response-bubble {
+          animation: slideInLeft 0.6s ease forwards;
+        }
+
+        .followup-bubble {
+          animation: fadeInUp 0.8s ease forwards;
+          opacity: 0;
+        }
+
+        .followup-item {
+          opacity: 0;
+          animation: fadeInUp 0.5s ease forwards;
+        }
+
+        /* Typing cursor effect */
+        .typing-cursor::after {
+          content: '|';
+          animation: blink 1s infinite;
+          color: #666;
+        }
+
+        @keyframes blink {
+          0%, 50% { opacity: 1; }
+          51%, 100% { opacity: 0; }
+        }
+      `}</style>
+
+      <div style={{ padding: "0 10px" }}>
+        {/* Header */}
+        <h1
+          style={{
+            textAlign: "center",
+            fontSize: "40px",
+            fontWeight: "900",
+            marginTop: "0",
+            marginBottom: "15px",
+            color: "#212121",
+            fontFamily: "'Fredoka One', cursive",
+            cursor: "default",
+          }}
+        >
+          Chatbot
+        </h1>
+
+        {/* Main response bubble */}
+        <div
+          className="response-bubble"
+          style={{
+            backgroundColor: "#fafafa",
+            borderRadius: "18px",
+            padding: "16px 20px",
+            marginBottom: "16px",
+            boxShadow: "0 2px 10px rgba(0, 0, 0, 0.08)",
+            border: "1px solid rgba(0, 0, 0, 0.06)",
+            position: "relative",
+            maxWidth: "85%",
+            cursor: "default",
+          }}
+        >
+          <p
             style={{
-              fontSize: "14px",
-              color: "#555",
-              marginBottom: "6px",
-              alignSelf: "flex-start",
-            }}
-          >
-            Follow-up Suggestions:
-          </h3>
-
-          <ol
-            style={{
-              paddingLeft: "20px",
-              fontSize: "14px",
+              fontSize: "10x",
+              fontWeight: "400",
               margin: 0,
-              alignSelf: "flex-start",
+              lineHeight: "1.3",
+              color: "#000000ff",
+              userSelect: "text",
+            }}
+            className={
+              displayedText.length < (AiResponseObject?.response?.length || 0)
+                ? "typing-cursor"
+                : ""
+            }
+          >
+            {displayedText}
+          </p>
+        </div>
+
+        {/* Follow-up suggestions bubble */}
+        {showFollowUps && followUps.length > 0 && (
+          <div
+            className="followup-bubble"
+            style={{
+              backgroundColor: "#f5f5f7",
+              borderRadius: "18px",
+              padding: "16px 20px",
+              boxShadow: "0 2px 8px rgba(0, 0, 0, 0.06)",
+              border: "1px solid rgba(0, 0, 0, 0.05)",
+              maxWidth: "90%",
+              marginLeft: "auto",
             }}
           >
-            {followUps.map(
-              (question, index) =>
-                question && (
-                  <li key={index} style={{ marginBottom: "6px" }}>
-                    {question}
-                  </li>
-                )
-            )}
-          </ol>
-        </>
-      )}
-    </div>
+            <h3
+              style={{
+                fontSize: "14px",
+                color: "#666",
+                margin: "0 0 12px 0",
+                fontWeight: "600",
+                letterSpacing: "0.02em",
+                userSelect: "none",
+              }}
+            >
+              💭 Follow-up Questions:
+            </h3>
+
+            <div style={{ space: "8px 0" }}>
+              {followUps.map((question, index) => (
+                <div
+                  key={index}
+                  className="followup-item"
+                  style={{
+                    fontSize: "14px",
+                    lineHeight: "1.4",
+                    color: "#444",
+                    marginBottom: index < followUps.length - 1 ? "10px" : "0",
+                    padding: "8px 12px",
+                    backgroundColor: "rgba(255, 255, 255, 0.6)",
+                    borderRadius: "12px",
+                    border: "1px solid rgba(0, 0, 0, 0.08)",
+                    userSelect: "text",
+                    animationDelay: `${index * 0.1 + 0.3}s`,
+                    cursor: "default",
+                    transition: "all 0.2s ease",
+                    display: "flex",
+                    alignItems: "flex-start",
+                    gap: "8px",
+                  }}
+                  onMouseEnter={(e) => {
+                    e.target.style.backgroundColor = "rgba(255, 255, 255, 0.9)";
+                    e.target.style.transform = "translateY(-1px)";
+                  }}
+                  onMouseLeave={(e) => {
+                    e.target.style.backgroundColor = "rgba(255, 255, 255, 0.6)";
+                    e.target.style.transform = "translateY(0)";
+                  }}
+                >
+                  <span
+                    style={{
+                      backgroundColor: "#7db2ebff",
+                      color: "white",
+                      fontSize: "12px",
+                      fontWeight: "600",
+                      borderRadius: "50%",
+                      width: "20px",
+                      height: "20px",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      flexShrink: 0,
+                      marginTop: "1px",
+                    }}
+                  >
+                    {index + 1}
+                  </span>
+                  <span style={{ flex: 1 }}>{question}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </>
   );
 }
