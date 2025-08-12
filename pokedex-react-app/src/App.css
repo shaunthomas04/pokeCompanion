@@ -1,168 +1,167 @@
-.outer-shell{
-    display: flex;
+.outer-shell {
+  display: flex;
 }
 
 .outer-left-red-shell {
-    background-color: #f44336;
-    border-radius: 10px;
-    border-top-right-radius: 0;
-    border-bottom-right-radius: 0;
-    height: 650px;
-    width: 400px;  
-    border: 5px solid black;
-    border-right: none;
-  }
-
-  .top-section {
-    background-color: rgb(255, 47, 47);
-    height: 110px;
-    width: 100%;
-    display: flex; /* Prevent margin collapse and enable better layout control */
-    position: relative; 
-  }
-
-    
-  .camera {
-    width: 4rem;           
-    height: 4rem;         
-    background-color: rgb(0, 174, 255); /* Blue center */
-    border: 6px solid white; /* White border */
-    border-radius: 50%; /* Make it circular */
-    margin-left: 10px;
-    margin-top: 10px;
-  }
-  
-
-  .camera {
-    width: 4rem;           
-    height: 4rem;         
-    background-color: rgb(0, 174, 255); /* Blue center */
-    border: 6px solid white; /* White border */
-    border-radius: 50%; /* Make it circular */
-    margin-left: 10px;
-    margin-top: 10px;
-
-    /* Adding depth with shadow */
-    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2), /* Shadow to the bottom-right */
-                -4px -4px 8px rgba(255, 255, 255, 0.4); /* Highlight to the top-left */
-    
-    /* Optional: Adding gradient to simulate light reflection */
-    background: radial-gradient(circle, rgba(0, 174, 255, 1) 30%, rgba(0, 124, 179, 1) 70%);
+  background-color: #f44336;
+  border-radius: 10px;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  height: 650px;
+  width: 400px;
+  border: 5px solid black;
+  border-right: none;
 }
 
-.light-container{
-    display: flex;
-    margin: 8px;
-    height: 2.2rem;
-  }
-  
-.circle-light {
-    width: 1.2rem;
-    height: 1.2rem;
-    border-radius: 50%;
-    border: 3px solid black;
-    margin-left: 0.3rem;
-} 
-.right-indentation {
-    background-color: rgb(212, 22, 22);
-    height: 3.8rem;
-    width: 13rem;
-    position: absolute;
-    bottom: -1px;   
-    right: 0;
-    clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+.top-section {
+  background-color: rgb(255, 47, 47);
+  height: 110px;
+  width: 100%;
+  display: flex; /* Prevent margin collapse and enable better layout control */
+  position: relative;
+}
 
-    
+.camera {
+  width: 4rem;
+  height: 4rem;
+  background-color: rgb(0, 174, 255); /* Blue center */
+  border: 6px solid white; /* White border */
+  border-radius: 50%; /* Make it circular */
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+.camera {
+  width: 4rem;
+  height: 4rem;
+  background-color: rgb(0, 174, 255); /* Blue center */
+  border: 6px solid white; /* White border */
+  border-radius: 50%; /* Make it circular */
+  margin-left: 10px;
+  margin-top: 10px;
+
+  /* Adding depth with shadow */
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.2),
+    /* Shadow to the bottom-right */ -4px -4px 8px rgba(255, 255, 255, 0.4); /* Highlight to the top-left */
+
+  /* Optional: Adding gradient to simulate light reflection */
+  background: radial-gradient(
+    circle,
+    rgba(0, 174, 255, 1) 30%,
+    rgba(0, 124, 179, 1) 70%
+  );
+}
+
+.light-container {
+  display: flex;
+  margin: 8px;
+  height: 2.2rem;
+}
+
+.circle-light {
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 50%;
+  border: 3px solid black;
+  margin-left: 0.3rem;
+}
+.right-indentation {
+  background-color: rgb(212, 22, 22);
+  height: 3.8rem;
+  width: 13rem;
+  position: absolute;
+  bottom: -1px;
+  right: 0;
+  clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
 }
 
 .bottom-section {
-    background-color: rgb(212, 22, 22);
-    height: 140px;
-    width: 100%;
-    display: flex;
-  }
+  background-color: rgb(212, 22, 22);
+  height: 140px;
+  width: 100%;
+  display: flex;
+}
 
-.button-container{
-    display: flex;
-    align-items: center;
-    height:50px
+.button-container {
+  display: flex;
+  align-items: center;
+  height: 50px;
 }
 .circle-button {
-    width: 2.4rem;
-    height: 2.4rem;
-    border-radius: 50%;
-    margin-left: 10px;
-    background-color: rgb(41, 35, 35);
-    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4); /* Deeper outer shadow */
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  margin-left: 10px;
+  background-color: rgb(41, 35, 35);
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4); /* Deeper outer shadow */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 /* Hover: subtle press */
 .circle-button:hover {
-    transform: translateY(2px);
-    box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.3); /* Slightly deeper inset */
+  transform: translateY(2px);
+  box-shadow: inset 2px 2px 4px rgba(0, 0, 0, 0.3); /* Slightly deeper inset */
 }
 
 /* Clicked: pressed look */
 .circle-button:active {
-    transform: translateY(3px);
-    box-shadow: inset 3px 3px 5px rgba(0, 0, 0, 0.35);
+  transform: translateY(3px);
+  box-shadow: inset 3px 3px 5px rgba(0, 0, 0, 0.35);
 }
 
-.oval-button{
-    width: 3rem;
-    height: 0.4rem;
-    border-radius: 20px;
-    border: solid 2px black;
-    margin-left:10px;
-}   
+.oval-button {
+  width: 3rem;
+  height: 0.4rem;
+  border-radius: 20px;
+  border: solid 2px black;
+  margin-left: 10px;
+}
 
-.green-screen{
-
-    background-color: rgb(68, 140, 68);
-    height:3.5rem;
-    width: 8rem;
-    border: 2px solid black;
-    border-radius: 10px;
-    margin-left: 3rem;
-    
-    
+.green-screen {
+  background-color: rgb(68, 140, 68);
+  height: 3.5rem;
+  width: 8rem;
+  border: 2px solid black;
+  border-radius: 10px;
+  margin-left: 3rem;
 }
 
 .dpad {
-    height: 6rem;
-    width: 6rem;
-    display: flex;
-    flex-direction: column;
-    margin-left: 5rem;
-    margin-top: 1rem;
+  height: 6rem;
+  width: 6rem;
+  display: flex;
+  flex-direction: column;
+  margin-left: 5rem;
+  margin-top: 1rem;
 }
 
-.top-dpad, .middle-dpad, .bottom-dpad {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 2rem;
-    border-bottom-left-radius: 5px;
-    border-top-left-radius: 5px;
-    border-bottom-right-radius: 5px;
-    border-top-right-radius: 5px;
-    cursor: pointer;
+.top-dpad,
+.middle-dpad,
+.bottom-dpad {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 2rem;
+  border-bottom-left-radius: 5px;
+  border-top-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border-top-right-radius: 5px;
+  cursor: pointer;
 }
 .middle-dpad {
-    width: 6rem; /* Stretch across the full width */
-    height: 2rem; /* Middle section height */
-    background-color: #1f1e1e; /* Middle section color */
-    display: flex;
+  width: 6rem; /* Stretch across the full width */
+  height: 2rem; /* Middle section height */
+  background-color: #1f1e1e; /* Middle section color */
+  display: flex;
 }
 
-.dpad-arrow{
-    width: 2rem;
-    height: 2rem;
-    background-color: #1f1e1e;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.dpad-arrow {
+  width: 2rem;
+  height: 2rem;
+  background-color: #1f1e1e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .dpad-center-div {
@@ -175,7 +174,6 @@
   border-radius: 4px; /* subtle rounding */
   box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); /* slight shadow for depth */
 }
-
 
 .nested-dpad-button {
   background-color: #1f1e1e;
@@ -231,229 +229,213 @@
 }
 
 .middle-section {
-    background-color: rgb(212, 22, 22);
-    height: 400px;
-    width: 100%;
-    display: flex;
-    justify-content: center; 
-  }
+  background-color: rgb(212, 22, 22);
+  height: 400px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
 
-  .screen-container {
-    width: 22rem;
-    height: 24.3rem;
-    background-color: #d0c8d1;
-    margin-top: 1rem;
-    border-radius: 7px;
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 10% 100%, 0 90%);
-    align-items: center;
-    display: grid;
-    place-items: center; 
-    row-gap: 1rem;
+.screen-container {
+  width: 22rem;
+  height: 24.3rem;
+  background-color: #d0c8d1;
+  margin-top: 1rem;
+  border-radius: 7px;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 10% 100%, 0 90%);
+  align-items: center;
+  display: grid;
+  place-items: center;
+  row-gap: 1rem;
 }
 
 .red-lights-container {
-    display: flex;
-    justify-content: center;
-    margin-top: 5px;
-    
+  display: flex;
+  justify-content: center;
+  margin-top: 5px;
 }
-.red-light{
-    background-color: red;
-    width: 0.5rem;
-    height: 0.5rem;
-    border-radius: 50%;
-    margin-left: 7px;
-    margin-right: 7px;
-    
+.red-light {
+  background-color: red;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  margin-left: 7px;
+  margin-right: 7px;
 }
-.screen{
-    background-color: #91eafe;
-    height: 17rem;
-    width: 18rem;
-    border-radius: 10px;
-    overflow-y: auto; 
-    border: 1px solid black; 
-    padding: 10px;
-    font-family: Arial, sans-serif;
-    font-size: 16px; 
-    display: block;
-    flex-direction: column;
-    align-items: center;
+.screen {
+  background-color: #91eafe;
+  height: 17rem;
+  width: 18rem;
+  border-radius: 10px;
+  overflow-y: auto;
+  border: 1px solid black;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  display: block;
+  flex-direction: column;
+  align-items: center;
 }
 
 #screen::-webkit-scrollbar {
-    display: none;
+  display: none;
 }
 #screen {
-    scrollbar-width: none; 
+  scrollbar-width: none;
 }
-
-
 
 .bottom-screen-container {
-    display: flex;
-    background-color: #d0c8d1;
-    width: 22rem;
-    justify-content: space-between; 
+  display: flex;
+  background-color: #d0c8d1;
+  width: 22rem;
+  justify-content: space-between;
 }
 
 .bottom-screen-button {
-    background-color: red;
-    height: 1.7rem;
-    width: 1.7rem;
-    border-radius: 50%;
-    margin-left: 2.3rem;
-    border: solid 2px black;
-    margin-bottom: 2.7rem;
+  background-color: red;
+  height: 1.7rem;
+  width: 1.7rem;
+  border-radius: 50%;
+  margin-left: 2.3rem;
+  border: solid 2px black;
+  margin-bottom: 2.7rem;
 }
 
 .bottom-screen-button {
-    background-color: red;
-    height: 1.7rem;
-    width: 1.7rem;
-    border-radius: 50%;
-    margin-left: 2.3rem;
-    border: solid 2px black;
-    margin-bottom: 2.7rem;
-    transition: all 0.3s ease; /* Smooth transition for effects */
+  background-color: red;
+  height: 1.7rem;
+  width: 1.7rem;
+  border-radius: 50%;
+  margin-left: 2.3rem;
+  border: solid 2px black;
+  margin-bottom: 2.7rem;
+  transition: all 0.3s ease; /* Smooth transition for effects */
 }
 
 .bottom-screen-button:hover {
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.1); /* Adds shadow to give depth */
-    transform: translateY(1px); /* Lifts the button slightly */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 1px 3px rgba(0, 0, 0, 0.1); /* Adds shadow to give depth */
+  transform: translateY(1px); /* Lifts the button slightly */
 }
-
-
 
 .pattern-lines {
-    width: 2.6rem; 
-    height: 27px; 
-    background: repeating-linear-gradient(
-        to bottom,        
-        black,            
-        black 0.5px,         
-        transparent 3px,   
-        transparent 8px   
-    );
-    margin-right: 1rem;
-    margin-bottom: 5px;
+  width: 2.6rem;
+  height: 27px;
+  background: repeating-linear-gradient(
+    to bottom,
+    black,
+    black 0.5px,
+    transparent 3px,
+    transparent 8px
+  );
+  margin-right: 1rem;
+  margin-bottom: 5px;
 }
 
-
-
-.middle-left-red-shell{
-    background-color: rgb(212, 22, 22);
-    height: 650px;
-    width: 60px;
-    border-top: 5px solid black;
-    border-bottom: 5px solid black;
-
-
+.middle-left-red-shell {
+  background-color: rgb(212, 22, 22);
+  height: 650px;
+  width: 60px;
+  border-top: 5px solid black;
+  border-bottom: 5px solid black;
 }
-.top-red-block{
-    background-color: rgb(255, 47, 47);
-    height: 50px;
-    width: 100%;
+.top-red-block {
+  background-color: rgb(255, 47, 47);
+  height: 50px;
+  width: 100%;
 }
 
 .red-axis {
-    background-color: rgb(233, 13, 13);
-    height: 600px;
-    width: 100%;
-    border-radius: 20px;
-    position: relative;
-    /* z-index: 10; */
-    box-shadow: inset 0 10px 15px rgba(0, 0, 0, 0.364), /* Inner shadow for depth */
-                0 10px 20px rgba(0, 0, 0, 0.3); /* Outer shadow for 3D effect */
-    display: flex;
-    flex-direction: column;  /* Stack items vertically */
-    gap: 350px;  /* Space between items */
+  background-color: rgb(233, 13, 13);
+  height: 600px;
+  width: 100%;
+  border-radius: 20px;
+  position: relative;
+  /* z-index: 10; */
+  box-shadow: inset 0 10px 15px rgba(0, 0, 0, 0.364),
+    /* Inner shadow for depth */ 0 10px 20px rgba(0, 0, 0, 0.3); /* Outer shadow for 3D effect */
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  gap: 350px; /* Space between items */
 }
-
-
 
 .axis-ring {
-    border: black 6px solid;
-    border-top: none; /* Remove the top border */
-    /* border-radius: 60% 60% 0 0;  */
-    width: 100%; /* Set the width to make it a half-circle */
-    margin-top: 60px;
-    margin-bottom: 60px;
+  border: black 6px solid;
+  border-top: none; /* Remove the top border */
+  /* border-radius: 60% 60% 0 0;  */
+  width: 100%; /* Set the width to make it a half-circle */
+  margin-top: 60px;
+  margin-bottom: 60px;
 }
 
-
-
-.red-right-cover{
-    height: 650px;
-    width: 400px;  
+.red-right-cover {
+  height: 650px;
+  width: 400px;
 }
 .red-right-cover-spacing {
-    height: 53px;
-    width: 100%;
+  height: 53px;
+  width: 100%;
 }
-.red-right-cover-flap{
-    height: 600px;
-    width: 100%;
-    position: relative; 
-
+.red-right-cover-flap {
+  height: 600px;
+  width: 100%;
+  position: relative;
 }
 .left-indentation {
-    background-color: rgb(212, 22, 22);
-    height: 3.9rem;
-    width: 13rem;
-    clip-path: polygon(0 0, 80% 0, 100% 100%, 0 100%);
+  background-color: rgb(212, 22, 22);
+  height: 3.9rem;
+  width: 13rem;
+  clip-path: polygon(0 0, 80% 0, 100% 100%, 0 100%);
 }
 
-.red-right-cover-flap-body{
-    height: 61px;
-    width: 100%;
-
+.red-right-cover-flap-body {
+  height: 61px;
+  width: 100%;
 }
 
-.red-right-cover-gadgets-body{
-    background-color: rgb(212, 22, 22);
-    height: 540px;
-    width: 100%;
-    border: 5px solid black;
-    border-top: none;
-    border-left: none;
-    display: flex;
-    flex-direction: column; 
-    align-items: center;
+.red-right-cover-gadgets-body {
+  background-color: rgb(212, 22, 22);
+  height: 540px;
+  width: 100%;
+  border: 5px solid black;
+  border-top: none;
+  border-left: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .black-screen {
-    background-color: black;
-    color: white;
-    border: 2px solid black;
-    height: 120px;
-    width: 85%;
-    margin-top: 50px;
-    border-radius: 5px;
-    padding: 5px;
-    font-size: 20px;  /* Increases text size */
-    line-height: 1.5;  /* Adjusts the line spacing */
-    resize: none;  /* Optional: prevents resizing */
-    overflow-y: auto; /* Allows vertical scrolling */
-    white-space: pre-wrap; /* Ensure text wraps within the box */
-    word-wrap: break-word; /* Ensure long words wrap as well */
+  background-color: black;
+  color: white;
+  border: 2px solid black;
+  height: 120px;
+  width: 85%;
+  margin-top: 50px;
+  border-radius: 5px;
+  padding: 5px;
+  font-size: 20px; /* Increases text size */
+  line-height: 1.5; /* Adjusts the line spacing */
+  resize: none; /* Optional: prevents resizing */
+  overflow-y: auto; /* Allows vertical scrolling */
+  white-space: pre-wrap; /* Ensure text wraps within the box */
+  word-wrap: break-word; /* Ensure long words wrap as well */
 }
 
 .black-screen::-webkit-scrollbar {
-    display: none;
+  display: none;
 }
 .black-screen {
-    scrollbar-width: none; 
+  scrollbar-width: none;
 }
 
 .blue-button-container {
-    background-color: rgb(41, 35, 35);
-    height: 120px;
-    width: 85%;
-    margin-top: 15px;
-    border: 2px solid black;
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
+  background-color: rgb(41, 35, 35);
+  height: 130px;
+  width: 85%;
+  margin-top: 15px;
+  border: 2px solid black;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
 }
 
 .blue-button {
@@ -467,7 +449,7 @@
   height: 60px;
   overflow: hidden;
   cursor: pointer;
-   user-select: none;
+  user-select: none;
 }
 
 .blue-button span {
@@ -486,141 +468,139 @@
   transform: translateY(2px);
 }
 
-
-.misc-container{
-    height: 120px;
-    width: 85%;
-    margin-top: 10px;
-    display: flex;
-
-   
+.misc-container {
+  height: 120px;
+  width: 85%;
+  margin-top: 10px;
+  display: flex;
 }
 .gray-button-container {
-    display: flex;
-    height: 50%;
-    width: 40%;
-    background-color: rgb(41, 35, 35);
-    border: 2px solid black;
-    margin-top: 20px;
+  display: flex;
+  height: 55%;
+  width: 40%;
+  background-color: rgb(41, 35, 35);
+  border: 2px solid black;
+  margin-top: 20px;
 }
 
 .gray-button {
-    background-color: rgb(186, 186, 186);
-    border: 2px solid black;
-    height: 100%;  
-    width: 100%;  
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.1); 
-    transition: transform 0.1s, box-shadow 0.1s; 
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-    cursor: pointer;
-    overflow: hidden;
-    user-select: none;
+  background-color: rgb(186, 186, 186);
+  border: 2px solid black;
+  height: 100%;
+  width: 100%;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.1s, box-shadow 0.1s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  user-select: none;
 }
 
 /* Fast fade-in for text inside */
 .gray-button span {
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.1s ease-in-out, visibility 0.1s ease-in-out;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.1s ease-in-out, visibility 0.1s ease-in-out;
 }
 
 .gray-button:hover span {
-    opacity: 1;
-    visibility: visible;
+  opacity: 1;
+  visibility: visible;
 }
 
 .gray-button:hover {
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.15); 
-    transform: translateY(2px); 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.15);
+  transform: translateY(2px);
 }
 
-
-.black-buttons-yellow-button{
-    height: 60%;
-    width: 30%;
-    position: relative;
-    margin-left: 30%;
+.black-buttons-yellow-button {
+  height: 60%;
+  width: 30%;
+  position: relative;
+  margin-left: 30%;
 }
 
 .yellow-button {
-    background-color: rgb(232, 232, 96);
-    height: 30px;
-    width: 30px;
-    border-radius: 50%;
-    border: 2px solid black;
-    position: absolute;   /* Use absolute positioning */
-    bottom: 0;            /* Position the child at the bottom of the parent */
-    right: 0;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08); /* Adds 3D effect */
-    transition: all 0.2s ease; /* Smooth transition for hover effect */
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  background-color: rgb(232, 232, 96);
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  border: 2px solid black;
+  position: absolute; /* Use absolute positioning */
+  bottom: 0; /* Position the child at the bottom of the parent */
+  right: 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08); /* Adds 3D effect */
+  transition: all 0.2s ease; /* Smooth transition for hover effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .yellow-button:hover {
-    transform: translateY(2px); /* Moves the button down on hover to simulate pressing */
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.12); /* Darker shadow for pressed effect */
+  transform: translateY(
+    2px
+  ); /* Moves the button down on hover to simulate pressing */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.12); /* Darker shadow for pressed effect */
 }
 
 .yellow-button span {
-    opacity: 0;              /* fully hidden */
-    visibility: hidden;      /* remove from accessibility/flow */
-    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+  opacity: 0; /* fully hidden */
+  visibility: hidden; /* remove from accessibility/flow */
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
 }
 
 .yellow-button:hover span {
-    opacity: 1;              /* fully visible */
-    visibility: visible;     /* show on hover */
+  opacity: 1; /* fully visible */
+  visibility: visible; /* show on hover */
 }
 
 .black-speakers-container {
-    height: 80px;
-    width: 85%;
-    display: flex;
-    justify-content: space-between;
+  height: 80px;
+  width: 85%;
+  display: flex;
+  justify-content: space-between;
 }
-.black-speaker{
-    background-color: black;
-    height: 60px;
-    width: 45%;
-    border-radius: 10px;
+.black-speaker {
+  background-color: black;
+  height: 60px;
+  width: 45%;
+  border-radius: 10px;
 }
 
 .gray-button {
-    background-color: rgb(186, 186, 186);
-    border: 2px solid black;
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.1); 
-    transition: transform 0.1s, box-shadow 0.1s;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 60px;
-    overflow: hidden;
-    cursor: pointer;
+  background-color: rgb(186, 186, 186);
+  border: 2px solid black;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.1s, box-shadow 0.1s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+  overflow: hidden;
+  cursor: pointer;
 }
 
 .gray-button span {
-    opacity: 0;              /* fully hidden */
-    visibility: hidden;      /* remove from accessibility/flow */
-    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+  opacity: 0; /* fully hidden */
+  visibility: hidden; /* remove from accessibility/flow */
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
 }
 
 .gray-button:hover span {
-    opacity: 1;              /* fully visible */
-    visibility: visible;     /* show on hover */
+  opacity: 1; /* fully visible */
+  visibility: visible; /* show on hover */
 }
 
 .gray-button:hover {
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.15); 
-    transform: translateY(2px); 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 1px 2px rgba(0, 0, 0, 0.15);
+  transform: translateY(2px);
 }
 
 body {
   display: flex;
-  justify-content: center; 
-  align-items: center;    
+  justify-content: center;
+  align-items: center;
 }
