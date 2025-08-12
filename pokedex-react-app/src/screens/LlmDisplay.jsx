@@ -4,6 +4,7 @@ export default function LlmDisplay({ AiResponseObject }) {
   const [displayedText, setDisplayedText] = useState("");
   const [showFollowUps, setShowFollowUps] = useState(false);
   const containerRef = useRef(null);
+  const followUpRef = useRef(null);
   const userScrolledUp = useRef(false);
 
   const typingSpeed = 15; // ms per character
@@ -16,8 +17,6 @@ export default function LlmDisplay({ AiResponseObject }) {
     const onScroll = () => {
       const scrollBottom =
         container.scrollHeight - container.scrollTop - container.clientHeight;
-
-      // If user scrolled up more than 20px from bottom, mark as userScrolledUp
       userScrolledUp.current = scrollBottom > 20;
     };
 
@@ -54,19 +53,37 @@ export default function LlmDisplay({ AiResponseObject }) {
   // Auto-scroll while typing unless user scrolled up
   useEffect(() => {
     if (!containerRef.current) return;
-    if (userScrolledUp.current) return; // don't auto-scroll if user scrolled up
+    if (userScrolledUp.current) return;
 
-    // Normal auto scroll during typing:
     if (displayedText.length < (AiResponseObject?.response?.length || 0)) {
       containerRef.current.scrollTop = containerRef.current.scrollHeight;
-    } else {
-      // When typing finished, scroll a bit more down for padding
-      containerRef.current.scrollTop =
-        containerRef.current.scrollHeight -
-        containerRef.current.clientHeight +
-        6000;
     }
   }, [displayedText, AiResponseObject]);
+
+  // Scroll just above follow-ups when they appear
+  useEffect(() => {
+    if (showFollowUps && !userScrolledUp.current) {
+      const container = containerRef.current;
+      const followUpElement = followUpRef.current;
+
+      if (container && followUpElement) {
+        // Get followUpElement's position relative to container
+        const containerRect = container.getBoundingClientRect();
+        const followUpRect = followUpElement.getBoundingClientRect();
+
+        const offset = 20; // Adjust this number to control how far above to stop scrolling
+
+        // Calculate desired scrollTop
+        const targetScrollTop =
+          container.scrollTop + (followUpRect.top - containerRect.top) - offset;
+
+        container.scrollTo({
+          top: targetScrollTop,
+          behavior: "smooth",
+        });
+      }
+    }
+  }, [showFollowUps]);
 
   const followUps = Array.from(
     { length: 10 },
@@ -158,7 +175,7 @@ export default function LlmDisplay({ AiResponseObject }) {
         style={{
           padding: "0 10px",
           height: "100%",
-          overflowY: "auto", // <-- enable scrolling
+          overflowY: "auto",
           display: "flex",
           flexDirection: "column",
           boxSizing: "border-box",
@@ -221,6 +238,7 @@ export default function LlmDisplay({ AiResponseObject }) {
         {/* Follow-up suggestions bubble */}
         {showFollowUps && followUps.length > 0 && (
           <div
+            ref={followUpRef}
             className="followup-bubble"
             style={{
               backgroundColor: "#f5f5f7",
