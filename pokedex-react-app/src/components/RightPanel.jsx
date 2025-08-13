@@ -1,8 +1,7 @@
-import React from "react";
-import { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { queryLlm, queryPokemon } from "../functions/ai_mode";
 
-const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
+const selectScreenClick = (index, setScreenType, isClassic) => {
   switch (index) {
     case 0:
       isClassic && setScreenType("generalInfo");
@@ -35,7 +34,7 @@ const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
       isClassic && setScreenType("cards");
       break;
     default:
-      console.log("Somehow you managed to click a button that doesn't exist");
+      console.log("Clicked a non-existent button");
   }
 };
 
@@ -50,26 +49,8 @@ export default function RightPanel({
 }) {
   const apiColor = isClassicMode ? "green" : "black";
   const llmColor = isClassicMode ? "black" : "green";
-  var buttonLabels = [];
 
-  if (isClassicMode) {
-    buttonLabels = [
-      "General",
-      "Stats",
-      "Defense",
-      "Evolution",
-      "Moves",
-      "Locations",
-      "Training",
-      "Entries",
-      "Sprites",
-      "Cards",
-    ];
-  } else {
-    buttonLabels = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
-  }
-
-  //States and functions for ai mode
+  const [buttonLabels, setButtonLabels] = useState([]);
   const [responseDictionary, setResponseDictionary] = useState({
     response: null,
     1: null,
@@ -84,6 +65,27 @@ export default function RightPanel({
     10: null,
   });
   const [userText, setUserText] = useState("");
+  const [isLoading, setIsLoading] = useState(false); // NEW
+
+  // Update button labels based on mode
+  useEffect(() => {
+    if (isClassicMode) {
+      setButtonLabels([
+        "General",
+        "Stats",
+        "Defense",
+        "Evolution",
+        "Moves",
+        "Locations",
+        "Training",
+        "Entries",
+        "Sprites",
+        "Cards",
+      ]);
+    } else {
+      setButtonLabels(["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]);
+    }
+  }, [isClassicMode]);
 
   function handleKeyDown(e) {
     if (e.key === "Enter" && !e.shiftKey) {
@@ -92,27 +94,28 @@ export default function RightPanel({
     }
   }
 
-  // Handler for yellow button click
   function handleYellowButtonClick() {
     submitText();
   }
 
-  // Function to submit the text of LLM function
+  // Submit text for both modes
   async function submitText() {
     if (userText.trim() === "") return;
     const queryText = userText;
     setUserText("");
+    setIsLoading(true); // show loading
 
     if (isClassicMode) {
-      setScreenType("loading");
       const responseData = await queryPokemon(queryText);
-      if (responseData.detail != "Pokemon not found") {
+      setIsLoading(false);
+
+      if (responseData.detail !== "Pokemon not found") {
         currentPokemonJsonState(responseData);
-        setScreenType("generalInfo");
       }
     } else {
-      setScreenType("loading");
       const responseData = await queryLlm(queryText);
+      setIsLoading(false);
+
       if (responseData != null) {
         setResponseDictionary({
           response: responseData.response,
@@ -127,19 +130,19 @@ export default function RightPanel({
           9: responseData.follow_up_9,
           10: responseData.follow_up_10,
         });
-
-        setScreenType("ai");
       }
     }
   }
 
+  // Submit a follow-up question in AI mode
   async function submitFollowUpQuestion(followUpIndex) {
     const followUpKey = followUpIndex.toString();
     const queryText = responseDictionary[followUpKey];
 
     if (queryText != null && queryText.trim() !== "") {
-      setScreenType("loading");
+      setIsLoading(true);
       const responseData = await queryLlm(queryText);
+      setIsLoading(false);
 
       setResponseDictionary({
         response: responseData.response,
@@ -157,18 +160,23 @@ export default function RightPanel({
     }
   }
 
+  // Push AI responses up
   useEffect(() => {
     setLlmResponse(responseDictionary);
   }, [responseDictionary]);
 
+  // Decide screen based on state
   useEffect(() => {
+    if (isLoading) {
+      setScreenType("loading");
+      return;
+    }
+
     if (!isClassicMode) {
-      if (LlmResponse == null) {
+      if (LlmResponse == null || LlmResponse.response == null) {
         setScreenType("aiHome");
-      } else if (LlmResponse.response != null) {
-        setScreenType("ai");
       } else {
-        setScreenType("aiHome");
+        setScreenType("ai");
       }
     } else {
       if (!pokemonJson) {
@@ -177,7 +185,7 @@ export default function RightPanel({
         setScreenType("generalInfo");
       }
     }
-  }, [isClassicMode, LlmResponse, pokemonJson]);
+  }, [isClassicMode, LlmResponse, pokemonJson, isLoading]);
 
   return (
     <div className="red-right-cover">
@@ -222,7 +230,6 @@ export default function RightPanel({
 
           <div className="misc-container">
             <div className="gray-button-container">
-              {/* allow the user to toggle the mode the pokedex is in */}
               <div
                 className="gray-button"
                 id="api-toggle-button"
