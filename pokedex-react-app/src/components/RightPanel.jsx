@@ -1,6 +1,6 @@
 import React from "react";
 import { useState, useEffect } from "react";
-import { queryLlm, queryPokemon } from "../functions/ai_mode"
+import { queryLlm, queryPokemon } from "../functions/ai_mode";
 
 const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
   switch (index) {
@@ -37,33 +37,61 @@ const selectScreenClick = (index, setScreenType, isClassic, setAIPayload) => {
     default:
       console.log("Somehow you managed to click a button that doesn't exist");
   }
-}
+};
 
-export default function RightPanel({setScreenType, setLlmResponse, currentPokemonJsonState, pokemonJson, LlmResponse, isClassicMode, setIsClassicMode}) {
- 
+export default function RightPanel({
+  setScreenType,
+  setLlmResponse,
+  currentPokemonJsonState,
+  pokemonJson,
+  LlmResponse,
+  isClassicMode,
+  setIsClassicMode,
+}) {
   const apiColor = isClassicMode ? "green" : "black";
   const llmColor = isClassicMode ? "black" : "green";
   var buttonLabels = [];
 
-  if(isClassicMode){
-    buttonLabels = ["General", "Stats", "Defense", "Evolution", "Moves", "Locations", "Training", "Entries", "Sprites", "Cards"];
-
-  }
-  else {
+  if (isClassicMode) {
+    buttonLabels = [
+      "General",
+      "Stats",
+      "Defense",
+      "Evolution",
+      "Moves",
+      "Locations",
+      "Training",
+      "Entries",
+      "Sprites",
+      "Cards",
+    ];
+  } else {
     buttonLabels = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"];
   }
 
   //States and functions for ai mode
-  const [responseDictionary, setResponseDictionary] = useState({"response": null, "1": null, "2": null, "3": null, "4": null, "5": null, "6": null, "7": null, "8": null, "9": null, "10": null})
+  const [responseDictionary, setResponseDictionary] = useState({
+    response: null,
+    1: null,
+    2: null,
+    3: null,
+    4: null,
+    5: null,
+    6: null,
+    7: null,
+    8: null,
+    9: null,
+    10: null,
+  });
   const [userText, setUserText] = useState("");
 
   function handleKeyDown(e) {
     if (e.key === "Enter" && !e.shiftKey) {
-      e.preventDefault();   
+      e.preventDefault();
       submitText();
     }
   }
-  
+
   // Handler for yellow button click
   function handleYellowButtonClick() {
     submitText();
@@ -71,87 +99,85 @@ export default function RightPanel({setScreenType, setLlmResponse, currentPokemo
 
   // Function to submit the text of LLM function
   async function submitText() {
-    if (userText.trim() === "") return; 
+    if (userText.trim() === "") return;
     const queryText = userText;
     setUserText("");
 
-    if (isClassicMode){
-      const responseData = await queryPokemon(queryText);   
-      if (responseData.detail != "Pokemon not found"){
-        currentPokemonJsonState(responseData)
+    if (isClassicMode) {
+      setScreenType("loading");
+      const responseData = await queryPokemon(queryText);
+      if (responseData.detail != "Pokemon not found") {
+        currentPokemonJsonState(responseData);
         setScreenType("generalInfo");
       }
-    }
-    else{      
-      const responseData = await queryLlm(queryText);   
-      if (responseData != null){
-
+    } else {
+      setScreenType("loading");
+      const responseData = await queryLlm(queryText);
+      if (responseData != null) {
         setResponseDictionary({
-          "response": responseData.response,
-          "1": responseData.follow_up_1,
-          "2": responseData.follow_up_2,
-          "3": responseData.follow_up_3,
-          "4": responseData.follow_up_4,
-          "5": responseData.follow_up_5,
-          "6": responseData.follow_up_6,
-          "7": responseData.follow_up_7,
-          "8": responseData.follow_up_8,
-          "9": responseData.follow_up_9,
-          "10": responseData.follow_up_10
-        })
+          response: responseData.response,
+          1: responseData.follow_up_1,
+          2: responseData.follow_up_2,
+          3: responseData.follow_up_3,
+          4: responseData.follow_up_4,
+          5: responseData.follow_up_5,
+          6: responseData.follow_up_6,
+          7: responseData.follow_up_7,
+          8: responseData.follow_up_8,
+          9: responseData.follow_up_9,
+          10: responseData.follow_up_10,
+        });
 
         setScreenType("ai");
       }
     }
   }
 
- async function submitFollowUpQuestion(followUpIndex) {
-  const followUpKey = followUpIndex.toString();
-  const queryText = responseDictionary[followUpKey];
+  async function submitFollowUpQuestion(followUpIndex) {
+    const followUpKey = followUpIndex.toString();
+    const queryText = responseDictionary[followUpKey];
 
-  if (queryText != null && queryText.trim() !== "") {
-    const responseData = await queryLlm(queryText);
+    if (queryText != null && queryText.trim() !== "") {
+      setScreenType("loading");
+      const responseData = await queryLlm(queryText);
 
-    setResponseDictionary({
-      response: responseData.response,
-      "1": responseData.follow_up_1,
-      "2": responseData.follow_up_2,
-      "3": responseData.follow_up_3,
-      "4": responseData.follow_up_4,
-      "5": responseData.follow_up_5,
-      "6": responseData.follow_up_6,
-      "7": responseData.follow_up_7,
-      "8": responseData.follow_up_8,
-      "9": responseData.follow_up_9,
-      "10": responseData.follow_up_10,
-    });
+      setResponseDictionary({
+        response: responseData.response,
+        1: responseData.follow_up_1,
+        2: responseData.follow_up_2,
+        3: responseData.follow_up_3,
+        4: responseData.follow_up_4,
+        5: responseData.follow_up_5,
+        6: responseData.follow_up_6,
+        7: responseData.follow_up_7,
+        8: responseData.follow_up_8,
+        9: responseData.follow_up_9,
+        10: responseData.follow_up_10,
+      });
+    }
   }
-}
 
-useEffect(() => {
-  setLlmResponse(responseDictionary)
-}, [responseDictionary]);
+  useEffect(() => {
+    setLlmResponse(responseDictionary);
+  }, [responseDictionary]);
 
-useEffect(() => {
-  if (!isClassicMode) {
-    if (LlmResponse == null) {
-      setScreenType("aiHome");
-    } else if (LlmResponse.response != null) {
-      setScreenType("ai");
+  useEffect(() => {
+    if (!isClassicMode) {
+      if (LlmResponse == null) {
+        setScreenType("aiHome");
+      } else if (LlmResponse.response != null) {
+        setScreenType("ai");
+      } else {
+        setScreenType("aiHome");
+      }
     } else {
-      setScreenType("aiHome");
+      if (!pokemonJson) {
+        setScreenType("classicHome");
+      } else {
+        setScreenType("generalInfo");
+      }
     }
-  }
-  else{
-    if (!pokemonJson){
-      setScreenType("classicHome")
-    }
-    else{
-      setScreenType("generalInfo");
-    }
-  }
-}, [isClassicMode, LlmResponse, pokemonJson]);
-
+  }, [isClassicMode, LlmResponse, pokemonJson]);
 
   return (
     <div className="red-right-cover">
@@ -166,7 +192,11 @@ useEffect(() => {
             className="black-screen"
             rows="4"
             cols="50"
-            placeholder={isClassicMode ? "Enter in a Pokemon..." : "Got a Pokémon question?..."}
+            placeholder={
+              isClassicMode
+                ? "Enter in a Pokemon..."
+                : "Got a Pokémon question?..."
+            }
             id="text-area"
             value={userText}
             onChange={(e) => setUserText(e.target.value)}
@@ -179,7 +209,11 @@ useEffect(() => {
                 className="blue-button"
                 id={`blue-button-${i + 1}`}
                 key={i}
-                onClick={() => isClassicMode ? selectScreenClick(i, setScreenType, isClassicMode) : submitFollowUpQuestion(i + 1)}
+                onClick={() =>
+                  isClassicMode
+                    ? selectScreenClick(i, setScreenType, isClassicMode)
+                    : submitFollowUpQuestion(i + 1)
+                }
               >
                 <span>{label}</span>
               </div>
@@ -189,8 +223,20 @@ useEffect(() => {
           <div className="misc-container">
             <div className="gray-button-container">
               {/* allow the user to toggle the mode the pokedex is in */}
-              <div className="gray-button" id="api-toggle-button" onClick={()=> setIsClassicMode(true)}><span>Classic</span></div>
-              <div className="gray-button" id="llm-toggle-button" onClick={()=> setIsClassicMode(false)}><span>AI</span></div>
+              <div
+                className="gray-button"
+                id="api-toggle-button"
+                onClick={() => setIsClassicMode(true)}
+              >
+                <span>Classic</span>
+              </div>
+              <div
+                className="gray-button"
+                id="llm-toggle-button"
+                onClick={() => setIsClassicMode(false)}
+              >
+                <span>AI</span>
+              </div>
             </div>
             <div className="black-buttons-yellow-button">
               <div style={{ display: "flex" }}>
@@ -205,7 +251,11 @@ useEffect(() => {
                   style={{ backgroundColor: llmColor, marginLeft: "1px" }}
                 ></div>
               </div>
-              <div className="yellow-button" id="yellow-enter-button" onClick={handleYellowButtonClick}></div>
+              <div
+                className="yellow-button"
+                id="yellow-enter-button"
+                onClick={handleYellowButtonClick}
+              ></div>
             </div>
           </div>
 

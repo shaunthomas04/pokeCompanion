@@ -31,6 +31,7 @@ const screenComponents = {
   ai: LlmDisplay,
   classicHome: ClassicHomeDisplay,
   aiHome: AiHomeDisplay,
+  loading: LoadingDisplay,
 };
 
 export default function LeftPanel({
