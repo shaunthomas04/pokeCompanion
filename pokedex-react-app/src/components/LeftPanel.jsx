@@ -12,6 +12,7 @@ import TrainingDisplay from "../screens/TrainingDisplay";
 import LlmDisplay from "../screens/LlmDisplay";
 import ClassicHomeDisplay from "../screens/ClassicHomeDisplay";
 import AiHomeDisplay from "../screens/AiHomeDisplay";
+import LoadingDisplay from "../screens/LoadingDisplay";
 
 import { useState, useEffect, useRef } from "react";
 
