@@ -34,11 +34,11 @@ export default function ClassicHomeDisplay() {
         }}
       >
         <img
-          src="/logo.png"
+          src="/classic-logo.jpg"
           alt="Pokédex Logo"
           style={{
-            width: "120px",
-            height: "120px",
+            width: "130px",
+            height: "130px",
             objectFit: "contain",
             marginBottom: "10px",
             opacity: 0.95,

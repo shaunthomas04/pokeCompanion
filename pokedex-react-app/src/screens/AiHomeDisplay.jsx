@@ -34,7 +34,7 @@ export default function AiHomeDisplay() {
         }}
       >
         <img
-          src="/ai logo.png"
+          src="/ai-logo.jpg"
           alt="Pokédex Logo"
           style={{
             width: "130px",
@@ -56,7 +56,7 @@ export default function AiHomeDisplay() {
             lineHeight: 1.3,
           }}
         >
-          Begin a conversation to learn about Pokémon
+          Ask any question about Pokémon!
         </div>
       </div>
     </div>
