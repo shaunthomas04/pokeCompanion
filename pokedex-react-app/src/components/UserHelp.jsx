@@ -76,7 +76,7 @@ const PokedexInfo = () => {
       ),
       title: "Red Exit Button",
       description:
-        "Press the red button below the screen to exit selections and return to search.",
+        "Press the red button below the screen to exit selections in locations, entries, and moves",
     },
   ];
 

@@ -71,7 +71,7 @@
   width: 13rem;
   position: absolute;
   bottom: -1px;
-  right: 0;
+  right: -1px;
   clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
 }
 
@@ -382,13 +382,15 @@
 }
 .left-indentation {
   background-color: rgb(212, 22, 22);
-  height: 3.9rem;
+  height: 4rem;
   width: 13rem;
   clip-path: polygon(0 0, 80% 0, 100% 100%, 0 100%);
+  position: relative;
+  top: 2px;
 }
 
 .red-right-cover-flap-body {
-  height: 61px;
+  height: 62px;
   width: 100%;
 }
 
