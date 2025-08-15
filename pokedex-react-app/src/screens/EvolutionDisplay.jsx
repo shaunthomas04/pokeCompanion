@@ -30,22 +30,12 @@ export default function EvolutionDisplay({ pokemonJson, evolutionIndex }) {
       <div
         style={{
           padding: "6px",
-          fontFamily: "Arial, sans-serif",
+          fontFamily: "'Fredoka One', cursive",
           textAlign: "center",
           color: "#212121",
         }}
       >
-        <h1
-          style={{
-            fontSize: "45px",
-            margin: "0",
-            fontFamily: "'Fredoka One', cursive",
-            color: "#212121",
-          }}
-        >
-          Evolution
-        </h1>
-        <div style={{ fontSize: "13px", marginTop: "6px" }}>
+        <div style={{ fontSize: "14px", marginTop: "6px" }}>
           No evolution data available.
         </div>
       </div>
@@ -57,51 +47,56 @@ export default function EvolutionDisplay({ pokemonJson, evolutionIndex }) {
       style={{
         width: "100%",
         height: "100%",
-        padding: "0",
+        padding: "10px",
         boxSizing: "border-box",
-        fontFamily: "Arial, sans-serif",
+        fontFamily: "'Fredoka One', cursive",
         textAlign: "center",
         color: "#212121",
-        overflowY: "auto",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "flex-start",
       }}
     >
-      {/* Header */}
-      <h1
-        style={{
-          fontSize: "45px",
-          margin: "0 0 8px 0",
-          fontFamily: "'Fredoka One', cursive",
-        }}
-      >
-        EVOLUTION
-      </h1>
-
-      {/* Image */}
-      <img
-        src={current.url}
-        alt={current.name}
-        style={{
-          width: "113px",
-          height: "113px",
-          marginBottom: "4px",
-          borderRadius: "6px",
-          border: "1px solid #ccc",
-          backgroundColor: "#f9f9f9",
-        }}
-      />
-
       {/* Name + Number */}
       <div
         style={{
           fontWeight: "bold",
-          fontSize: "25px",
-          marginBottom: "1px",
+          fontSize: "24px",
+          marginBottom: "6px",
         }}
       >
         {current.name}
-        <span style={{ fontSize: "11px", marginLeft: "4px" }}>
-          #{current.number}
+        <span style={{ fontSize: "13px", marginLeft: "4px", color: "#555" }}>
+          {current.number}
         </span>
+      </div>
+
+      {/* Sprite-style Image Box */}
+      <div
+        style={{
+          width: "150px",
+          height: "150px",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          border: "3px solid #999",
+          borderRadius: "12px",
+          backgroundColor: "#fff",
+          marginBottom: "8px",
+          flexShrink: 0,
+        }}
+      >
+        <img
+          src={current.url}
+          alt={current.name}
+          style={{
+            width: "85%",
+            height: "85%",
+            objectFit: "contain",
+            display: "block",
+          }}
+        />
       </div>
 
       {/* Types */}
@@ -110,9 +105,8 @@ export default function EvolutionDisplay({ pokemonJson, evolutionIndex }) {
           display: "flex",
           justifyContent: "center",
           flexWrap: "wrap",
-          gap: "4px",
-          marginBottom: "4px",
-          padding: "0 10px",
+          gap: "5px",
+          marginBottom: "6px",
         }}
       >
         {current.type.map((t, i) => (
@@ -121,11 +115,12 @@ export default function EvolutionDisplay({ pokemonJson, evolutionIndex }) {
             style={{
               backgroundColor: typeColors[t] || "#ccc",
               color: "#fff",
-              padding: "1px 6px",
+              padding: "2px 8px",
               borderRadius: "8px",
-              fontSize: "14px",
+              fontSize: "13px",
               fontWeight: "bold",
-              minWidth: "40px",
+              minWidth: "36px",
+              textAlign: "center",
             }}
           >
             {t}
@@ -136,12 +131,11 @@ export default function EvolutionDisplay({ pokemonJson, evolutionIndex }) {
       {/* Method */}
       <div
         style={{
-          fontSize: "13px",
-          marginBottom: "4px",
-          padding: "0 8px",
+          fontSize: "14px",
+          fontWeight: "bold",
         }}
       >
-        <strong>Method:</strong> {current.method}
+        {current.method}
       </div>
     </div>
   );

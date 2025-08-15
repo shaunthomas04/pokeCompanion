@@ -1,9 +1,14 @@
 import React, { useEffect, useRef } from "react";
 
-export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelectedCategory }) {
+export default function EntriesDisplay({
+  pokemonJson,
+  selectedCategory,
+  setSelectedCategory,
+}) {
   const entries = pokemonJson.pokedexEntries || {};
   const containerRef = useRef(null);
 
+  console.log(entries);
   const gameColors = {
     red: "#FF0000",
     blue: "#3B4CCA",
@@ -33,15 +38,17 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
     moon: "#DDA0DD",
     "ultra sun": "#FFA07A",
     "ultra moon": "#9370DB",
-    "lets go pikachu": "#FFDDC1",
-    "lets go eevee": "#FFE4B5",
+    "let's go pikachu": "#FFDDC1",
+    "let's go eevee": "#FFE4B5",
     sword: "#C0C0C0",
     shield: "#00008B",
     "brilliant diamond": "#B9F2FF",
     "shining pearl": "#E6E6FA",
-    "legends arceus": "#8B4513",
+    "legends: arceus": "#8B4513",
     scarlet: "#FF6347",
     violet: "#8A2BE2",
+    "the isle of armor": "#7BA05B",
+    "the teal mask": "#008080",
   };
 
   const getBgColor = (name) => gameColors[name.toLowerCase()] || "#dbdbdb";
@@ -89,7 +96,7 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
           <h1
             style={{
               textAlign: "center",
-              fontSize: "45px",
+              fontSize: "40px",
               fontWeight: "900",
               marginTop: "0",
               marginBottom: "15px",
@@ -115,10 +122,12 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
                   width: "140px",
                   height: "36px",
                   marginBottom: "15px",
-                  background: getBgColor(key),
+                  background: getBgColor(
+                    key.replaceAll("-", " ").toLowerCase()
+                  ),
                   border: "1px solid rgba(0, 0, 0, 0.2)",
                   borderRadius: "6px",
-                  color: getTextColor(key),
+                  color: getTextColor(key.replaceAll("-", " ").toLowerCase()),
                   fontSize: "0.85rem",
                   fontWeight: "bold",
                   lineHeight: "1.5rem",
@@ -133,7 +142,7 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
                   userSelect: "none",
                 }}
               >
-                {key}
+                {key.replaceAll("-", " ").toLowerCase()}
               </div>
             ))}
           </div>
@@ -190,41 +199,51 @@ export default function EntriesDisplay({ pokemonJson, selectedCategory, setSelec
               overflowY: "auto",
             }}
           >
-            {Array.isArray(entries[selectedCategory]) ? (() => {
-              // Group entries by variant name (extracted from parentheses)
-              const groups = {};
+            {Array.isArray(entries[selectedCategory]) ? (
+              (() => {
+                // Group entries by variant name (extracted from parentheses)
+                const groups = {};
 
-              entries[selectedCategory].forEach(text => {
-                const variantMatch = text.match(/\(([^)]+)\)$/); // match text inside last ()
-                const variant = variantMatch ? variantMatch[1] : null;
-                const cleanText = variantMatch ? text.replace(/\s*\([^)]+\)$/, "") : text;
+                entries[selectedCategory].forEach((text) => {
+                  const variantMatch = text.match(/\(([^)]+)\)$/); // match text inside last ()
+                  const variant = variantMatch ? variantMatch[1] : null;
+                  const cleanText = variantMatch
+                    ? text.replace(/\s*\([^)]+\)$/, "")
+                    : text;
 
-                if (!groups[variant || ""]) groups[variant || ""] = [];
-                groups[variant || ""].push(cleanText);
-              });
+                  if (!groups[variant || ""]) groups[variant || ""] = [];
+                  groups[variant || ""].push(cleanText);
+                });
 
-              return Object.entries(groups).map(([variant, texts], i) => (
-                <div key={i} style={{ marginBottom: "20px", textAlign: "center" }}>
-                  {variant && (
-                    <h3
-                      style={{
-                        marginBottom: "12px",
-                        fontWeight: "bold",
-                        textTransform: "capitalize",
-                        color: "#444",
-                      }}
-                    >
-                      {variant}
-                    </h3>
-                  )}
-                  {texts.map((text, idx) => (
-                    <p key={idx} style={{ marginBottom: "8px", textAlign: "center" }}>
-                      {text}
-                    </p>
-                  ))}
-                </div>
-              ));
-            })() : (
+                return Object.entries(groups).map(([variant, texts], i) => (
+                  <div
+                    key={i}
+                    style={{ marginBottom: "20px", textAlign: "center" }}
+                  >
+                    {variant && (
+                      <h3
+                        style={{
+                          marginBottom: "12px",
+                          fontWeight: "bold",
+                          textTransform: "capitalize",
+                          color: "#444",
+                        }}
+                      >
+                        {variant}
+                      </h3>
+                    )}
+                    {texts.map((text, idx) => (
+                      <p
+                        key={idx}
+                        style={{ marginBottom: "8px", textAlign: "center" }}
+                      >
+                        {text}
+                      </p>
+                    ))}
+                  </div>
+                ));
+              })()
+            ) : (
               <p>{entries[selectedCategory]}</p>
             )}
           </div>
