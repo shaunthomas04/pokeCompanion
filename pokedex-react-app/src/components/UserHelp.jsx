@@ -344,7 +344,7 @@ const PokedexInfo = () => {
       ),
       title: "Backend Hosting",
       description:
-        "AWS hosting for scalable backend infrastructure and reliable API endpoints.",
+        "Firebase Functions for scalable backend infrastructure and reliable API endpoints.",
     },
   ];
 
