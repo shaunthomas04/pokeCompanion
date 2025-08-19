@@ -8,7 +8,6 @@ export default function EntriesDisplay({
   const entries = pokemonJson.pokedexEntries || {};
   const containerRef = useRef(null);
 
-  console.log(entries);
   const gameColors = {
     red: "#FF0000",
     blue: "#3B4CCA",
