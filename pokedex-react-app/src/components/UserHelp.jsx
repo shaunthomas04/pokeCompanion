@@ -33,7 +33,7 @@ const PokedexInfo = () => {
       ),
       title: "Blue Action Buttons",
       description:
-        "Click the blue buttons in the 5x2 grid to reveal detailed Pokémon information including stats and abilities.",
+        "Click the blue buttons in the grid to reveal detailed Pokémon information including stats and abilities.",
     },
     {
       icon: (
@@ -97,16 +97,17 @@ const PokedexInfo = () => {
           style={{
             width: "16px",
             height: "16px",
-            backgroundColor: "#4FC3F7",
+            backgroundColor: "#7eb2e9ff",
             border: "1px solid #333",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
             fontSize: "8px",
             fontWeight: "bold",
+            borderRadius: "50%",
           }}
         >
-          ?
+          1
         </div>
       ),
       title: "Suggested Questions",
@@ -128,12 +129,12 @@ const PokedexInfo = () => {
             fontWeight: "bold",
           }}
         >
-          B
+          1
         </div>
       ),
       title: "Blue Question Buttons",
       description:
-        "Click blue buttons next to suggested questions to instantly ask the AI assistant.",
+        "Click corresponding blue buttons to ask suggested questions and get instant answers.",
     },
     {
       icon: (
@@ -141,9 +142,9 @@ const PokedexInfo = () => {
           style={{
             width: "16px",
             height: "16px",
-            backgroundColor: "#4A5568",
+            backgroundColor: "#333",
             border: "1px solid #333",
-            borderRadius: "2px",
+            borderRadius: "20px",
           }}
         ></div>
       ),
@@ -184,7 +185,7 @@ const PokedexInfo = () => {
           style={{
             width: "16px",
             height: "16px",
-            backgroundColor: "#38B2AC",
+            backgroundColor: "#f5f118ff",
             border: "1px solid #333",
             borderRadius: "2px",
             display: "flex",
@@ -192,15 +193,15 @@ const PokedexInfo = () => {
             justifyContent: "center",
             fontSize: "8px",
             fontWeight: "bold",
-            color: "white",
+            color: "black",
           }}
         >
-          P
+          J
         </div>
       ),
-      title: "Python Backend",
+      title: "Javascript Backend",
       description:
-        "FastAPI backend server handling data processing and API endpoints efficiently.",
+        "Javascript backend server handling data processing and API endpoints efficiently.",
     },
     {
       icon: (
@@ -280,7 +281,7 @@ const PokedexInfo = () => {
           style={{
             width: "16px",
             height: "16px",
-            backgroundColor: "#38A169",
+            backgroundColor: "#ffffffff",
             border: "1px solid #333",
             borderRadius: "2px",
             display: "flex",
@@ -288,7 +289,7 @@ const PokedexInfo = () => {
             justifyContent: "center",
             fontSize: "8px",
             fontWeight: "bold",
-            color: "white",
+            color: "black",
           }}
         >
           AI
