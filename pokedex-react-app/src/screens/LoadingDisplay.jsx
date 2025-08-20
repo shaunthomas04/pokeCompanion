@@ -14,16 +14,17 @@ const PokemonLoading = () => {
 
   // Select a random image once
   useEffect(() => {
-    const images = [
-      GroupDacning,
-      Running,
-      Snorlax,
-      Gengar,
-      Charizard,
-      Mewtwo,
-      Evee,
-      Greninja,
-    ];
+    // const images = [
+    //   GroupDacning,
+    //   Running,
+    //   Snorlax,
+    //   Gengar,
+    //   Charizard,
+    //   Mewtwo,
+    //   Evee,
+    //   Greninja,
+    // ];
+    const images = [GroupDacning];
     setSelectedImage(images[Math.floor(Math.random() * images.length)]);
   }, []);
 

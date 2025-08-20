@@ -13,6 +13,7 @@ import LlmDisplay from "../screens/LlmDisplay";
 import ClassicHomeDisplay from "../screens/ClassicHomeDisplay";
 import AiHomeDisplay from "../screens/AiHomeDisplay";
 import LoadingDisplay from "../screens/LoadingDisplay";
+import InvalidDisplay from "../screens/InvalidDisplay";
 
 import { useState, useEffect, useRef } from "react";
 
@@ -32,6 +33,7 @@ const screenComponents = {
   classicHome: ClassicHomeDisplay,
   aiHome: AiHomeDisplay,
   loading: LoadingDisplay,
+  invalid: InvalidDisplay,
 };
 
 export default function LeftPanel({
@@ -120,11 +122,15 @@ export default function LeftPanel({
             <div className="red-light"></div>
           </div>
           <div className="screen" id="screen">
-            {currentScreen === "aiHome" ? (
+            {currentScreen === "loading" ? (
+              <LoadingDisplay />
+            ) : currentScreen === "aiHome" ? (
               <AiHomeDisplay />
+            ) : currentScreen === "invalid" ? (
+              <InvalidDisplay />
             ) : currentScreen === "ai" ? (
               <LlmDisplay AiResponseObject={LlmResponse} />
-            ) : !pokemonJson ? (
+            ) : currentScreen === "classicHome" ? (
               <ClassicHomeDisplay />
             ) : (
               <ScreenComponent
@@ -138,6 +144,7 @@ export default function LeftPanel({
               />
             )}
           </div>
+
           <div className="bottom-screen-container">
             <div
               className="bottom-screen-button"

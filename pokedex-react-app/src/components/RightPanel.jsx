@@ -66,6 +66,7 @@ export default function RightPanel({
   });
   const [userText, setUserText] = useState("");
   const [isLoading, setIsLoading] = useState(false); // NEW
+  const [isInvalid, setIsInvalid] = useState(false); // NEW
 
   // Update button labels based on mode
   useEffect(() => {
@@ -110,7 +111,11 @@ export default function RightPanel({
       setIsLoading(false);
 
       if (responseData.detail !== "Pokemon not found") {
+        setIsInvalid(false);
         currentPokemonJsonState(responseData);
+      } else {
+        setIsInvalid(true);
+        setScreenType("invalid");
       }
     } else {
       const responseData = await queryLlm(queryText);
@@ -169,6 +174,10 @@ export default function RightPanel({
   useEffect(() => {
     if (isLoading) {
       setScreenType("loading");
+      return;
+    }
+
+    if (isInvalid) {
       return;
     }
 
